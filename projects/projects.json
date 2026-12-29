@@ -4,9 +4,96 @@
     { "id": "all", "en": "All Projects", "zh": "全部項目" },
     { "id": "residential", "en": "Residential & Barndominium", "zh": "現代住宅與谷倉農舍" },
     { "id": "passive", "en": "Passive & Off-Grid", "zh": "被動式與離網生態" },
-    { "id": "hospitality", "en": "Resort & Hospitality", "zh": "度假村與文旅規劃" }
+    { "id": "hospitality", "en": "Resort & Hospitality", "zh": "精品餐飲與文旅空間" }
   ],
   "projects": [
+    {
+      "id": "bar-vespera-orange-county-speakeasy",
+      "featured": true,
+      "category": "hospitality",
+      "year": "2026",
+      "location": {
+        "en": "Orange County, California, USA",
+        "zh": "美國加利福尼亞州 · 橙縣"
+      },
+      "title": {
+        "en": "BAR VÉSPERA — 240 sq ft Orange County Micro-Speakeasy",
+        "zh": "BAR VÉSPERA（暮光微館）— 加州橙縣 240 sq ft 微縮地下酒吧"
+      },
+      "subtitle": {
+        "en": "Full Design Development, California CBC Ch. 11B ADA Compliance, Custom Millwork & 5 Editorial 3D Renders",
+        "zh": "全套室內設計開發、加州 CBC 11B 無障礙合規、定制胡桃木洞石吧台與 5 張寫實 3D 效果圖"
+      },
+      "summary": {
+        "en": "A jewel-box 240 sq ft (12'×20') alley-facing craft cocktail speakeasy plus a 60 sq ft exterior pocket patio in Orange County, California. Marrying California Coastal-Noir warmth with Tokyo Ginza micro-bar precision, the layout integrates a 156 sq ft main lounge, a strictly CBC Chapter 11B ADA-compliant 52.5 sq ft unisex restroom hidden behind a flush fluted-walnut jib door, and a 31.5 sq ft back-of-house mechanical/service core. Highlights include a honed Roman Navona travertine waterfall bar stepping down from 42\" to a 34\" cantilevered ADA seat, backlit honey-onyx apothecary shelving, concealed knife-edge linear HVAC diffusers, and an NRC 0.85 vaulted walnut acoustic ceiling.",
+        "zh": "位於加州橙縣歷史磚牆巷道的 240 平方英尺（12'×20'）微縮地下酒吧與 60 平方英尺口袋外擺區。融合南加州海岸暗調美學與東京銀座微吧精度，在極致尺度內平衡 156 SF 主酒吧、52.5 SF 嚴格符合加州 CBC 11B 規範的無障礙衛浴（藏於豎紋胡桃木隱形暗門之後）及 31.5 SF 後勤機電核。亮點涵蓋 42\" 跌落至 34\" ADA 懸挑吧位的羅馬洞石瀑布吧台、透光蜂蜜瑪瑙藥櫃式後酒架、拱形吸音木格柵頂（NRC 0.85）與無痕線性暖通風口整合。"
+      },
+      "specs": [
+        { "label": { "en": "Interior + Patio", "zh": "室內 + 巷道外擺" }, "value": { "en": "240 sq ft + 60 sq ft Alley", "zh": "240 SF 室內 + 60 SF 外擺" } },
+        { "label": { "en": "ADA Restroom", "zh": "無障礙衛浴" }, "value": { "en": "52.5 sq ft (CBC Ch. 11B)", "zh": "52.5 SF (加州 11B 滿配)" } },
+        { "label": { "en": "Seating Capacity", "zh": "總客容量" }, "value": { "en": "14–16 Guests (10–11 Inside)", "zh": "14–16 位 (室內 10–11 位)" } },
+        { "label": { "en": "Lighting & Acoustics", "zh": "照明與聲學" }, "value": { "en": "2200–2400K / NRC 0.85 Vault", "zh": "2200–2400K / NRC 0.85 拱頂" } }
+      ],
+      "tags": {
+        "en": ["Honed Roman Travertine", "Fluted Smoked Walnut", "Backlit Honey Onyx", "CBC 11B ADA Restroom", "Concealed Linear HVAC", "Custom Millwork CAD"],
+        "zh": ["啞光羅馬洞石", "豎紋煙熏胡桃木", "透光蜂蜜瑪瑙", "加州 CBC 11B 衛浴", "隱形線性暖通", "定制木工節點詳圖"]
+      },
+      "cover": "../assets/orange-county-speakeasy/main-bar-hero.jpg",
+      "interactiveUrl": "../posts/orange-county-speakeasy-design.html?lang=en",
+      "interactiveEmbedUrl": "../posts/orange-county-speakeasy-design.html?lang=en&embed=1",
+      "ctaLabel": {
+        "en": "Open Full Design Package & CAD ↗",
+        "zh": "開啟完整設計開發與 CAD 圖集 ↗"
+      },
+      "blueprintTitle": {
+        "en": "📐 Expand Technical CAD Drawings (A-101, A-102, A-201) & Concept Sketch Sheet",
+        "zh": "📐 展開查看三張建築 CAD 圖紙（A-101 / A-102 / A-201）與初步手繪草圖板"
+      },
+      "gallery": [
+        {
+          "src": "../assets/orange-county-speakeasy/main-bar-hero.jpg",
+          "label": { "en": "Main Bar Room — Hero Entrance Perspective", "zh": "主酒吧區入口縱深全景" }
+        },
+        {
+          "src": "../assets/orange-county-speakeasy/main-bar-detail.jpg",
+          "label": { "en": "Travertine Waterfall Bar & Backlit Onyx Apothecary", "zh": "洞石瀑布吧台、背光瑪瑙酒架與隱藏暗門" }
+        },
+        {
+          "src": "../assets/orange-county-speakeasy/restroom-vanity.jpg",
+          "label": { "en": "CBC 11B ADA Restroom — Floating Travertine Vanity", "zh": "ADA 無障礙衛浴 — 懸挑洞石洗手台" }
+        },
+        {
+          "src": "../assets/orange-county-speakeasy/restroom-wc.jpg",
+          "label": { "en": "ADA Restroom — Knurled Brass Grab Bars & Fluted Walnut", "zh": "ADA 衛浴 — 定制黃銅扶手與豎紋木作" }
+        },
+        {
+          "src": "../assets/orange-county-speakeasy/alley-facade.jpg",
+          "label": { "en": "Orange County Brick Alley Facade & Pocket Patio", "zh": "橙縣歷史磚牆巷道外立面與口袋外擺" }
+        },
+        {
+          "src": "../assets/orange-county-speakeasy/material-board.jpg",
+          "label": { "en": "Materials, Finishes & Custom Hardware Board", "zh": "實體材料、飾面與定制五金情緒板" }
+        }
+      ],
+      "blueprints": [
+        {
+          "src": "../assets/orange-county-speakeasy/drawing-A101-floor-plan-ada.png",
+          "label": { "en": "Sheet A-101 — Dimensioned Floor Plan & California CBC Ch. 11B ADA Diagram", "zh": "Sheet A-101 — 平面佈置與加州 CBC 11B 無障礙合規總圖" }
+        },
+        {
+          "src": "../assets/orange-county-speakeasy/drawing-A102-rcp-hvac-lighting.png",
+          "label": { "en": "Sheet A-102 — Reflected Ceiling Plan, 5-Layer Lighting & Concealed HVAC/MEP", "zh": "Sheet A-102 — 天花照明、聲學與暖通機電整合圖" }
+        },
+        {
+          "src": "../assets/orange-county-speakeasy/drawing-A201-millwork-bar-details.png",
+          "label": { "en": "Sheet A-201 — Bar, Back-Bar & Concealed Jib-Door Millwork Elevations & Sections", "zh": "Sheet A-201 — 吧台、後酒架及定制木工立面與剖面詳圖" }
+        },
+        {
+          "src": "../assets/orange-county-speakeasy/preliminary-sketches.jpg",
+          "label": { "en": "Preliminary Concept Sketch Sheet — Perspective, Bubble Plan & Bar Section", "zh": "初步手繪設計草圖板 — 透視、分區與吧台木工剖面推演" }
+        }
+      ]
+    },
     {
       "id": "montgomery-barndominium-loft",
       "featured": true,

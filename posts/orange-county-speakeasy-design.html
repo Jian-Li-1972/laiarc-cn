@@ -1,0 +1,703 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="dark" />
+  <title>BAR VÉSPERA — 240 sq ft Orange County Micro-Speakeasy Design Development &amp; 3D | LAIARC</title>
+  <meta name="description" content="Complete Design Development package for BAR VÉSPERA, a 240 sq ft Orange County, California micro-speakeasy with 60 sq ft alley patio, California CBC Ch. 11B ADA restroom, custom millwork CAD drawings, MEP/HVAC integration, and 5 photorealistic 3D renderings." />
+  <style>
+    :root {
+      --bg-dark: #0a0b0e;
+      --surface: #11141c;
+      --card-bg: #14171f;
+      --card-border: #222634;
+      --accent-gold: #eab308;
+      --accent-gold-dim: rgba(234, 179, 8, 0.14);
+      --text-main: #f8fafc;
+      --text-sub: #94a3b8;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background-color: var(--bg-dark);
+      color: var(--text-main);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", "Microsoft YaHei", sans-serif;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Bilingual toggle (defaults to English) */
+    .i18n-zh { display: none !important; }
+    body.lang-zh .i18n-en { display: none !important; }
+    body.lang-zh .i18n-zh { display: inline !important; }
+    body.lang-zh .block-zh { display: block !important; }
+    .block-zh { display: none !important; }
+    body.lang-zh .block-en { display: none !important; }
+
+    body.embed-mode header,
+    body.embed-mode .back-row,
+    body.embed-mode footer { display: none !important; }
+
+    header {
+      background: #000000;
+      padding: 16px 32px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #1f2430;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    .logo {
+      font-size: 20px;
+      font-weight: 800;
+      letter-spacing: 2px;
+      color: #fff;
+      text-decoration: none;
+    }
+    nav {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+    nav a {
+      color: var(--text-sub);
+      text-decoration: none;
+      font-size: 14px;
+      transition: color 0.2s;
+    }
+    nav a:hover { color: #fff; }
+    .shop-nav-btn {
+      color: var(--accent-gold) !important;
+      font-weight: 700;
+      border: 1px solid rgba(234, 179, 8, 0.45);
+      padding: 5px 12px;
+      border-radius: 6px;
+      font-size: 13px;
+    }
+    .shop-nav-btn:hover { background: var(--accent-gold); color: #000 !important; }
+
+    .page-wrap {
+      max-width: 1360px;
+      margin: 0 auto;
+      padding: 24px 20px 72px;
+    }
+    .back-row {
+      margin-bottom: 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .back-btn {
+      color: var(--accent-gold);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 600;
+    }
+    .back-btn:hover { text-decoration: underline; }
+
+    .seg-group {
+      display: inline-flex;
+      border: 1px solid var(--card-border);
+      border-radius: 8px;
+      overflow: hidden;
+      background: var(--card-bg);
+    }
+    .seg-btn {
+      border: none;
+      background: transparent;
+      color: var(--text-sub);
+      padding: 7px 14px;
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .seg-btn + .seg-btn { border-left: 1px solid var(--card-border); }
+    .seg-btn.active { background: var(--accent-gold); color: #0a0b0e; }
+
+    .hero-head {
+      padding-bottom: 22px;
+      border-bottom: 1px solid var(--card-border);
+      margin-bottom: 28px;
+    }
+    .eyebrow {
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--accent-gold);
+      margin-bottom: 8px;
+    }
+    h1 {
+      font-size: clamp(24px, 3.2vw, 38px);
+      font-weight: 800;
+      color: #fff;
+      line-height: 1.22;
+      margin-bottom: 10px;
+    }
+    .lead {
+      font-size: 15px;
+      color: var(--text-sub);
+      max-width: 920px;
+    }
+
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 12px;
+      margin-top: 20px;
+    }
+    @media (max-width: 820px) {
+      .kpi-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    .kpi-card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 12px;
+      padding: 14px 16px;
+    }
+    .kpi-label { font-size: 12px; color: var(--text-sub); }
+    .kpi-val { font-size: 16px; font-weight: 800; color: #fff; margin-top: 4px; }
+    .kpi-sub { font-size: 12px; color: var(--accent-gold); margin-top: 2px; }
+
+    section.sec {
+      margin-top: 42px;
+    }
+    .sec-title {
+      font-size: clamp(19px, 2.2vw, 24px);
+      font-weight: 800;
+      color: #fff;
+      margin-bottom: 6px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .sec-num {
+      color: var(--accent-gold);
+      font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+      font-size: 15px;
+    }
+    .sec-desc {
+      color: var(--text-sub);
+      font-size: 14px;
+      margin-bottom: 18px;
+      max-width: 920px;
+    }
+
+    .hero-feature {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 16px;
+      overflow: hidden;
+      margin-bottom: 18px;
+    }
+    .hero-feature img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+    .fig-cap {
+      padding: 12px 18px;
+      background: var(--surface);
+      border-top: 1px solid var(--card-border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      font-size: 13px;
+      color: #cbd5e1;
+    }
+    .fig-cap a {
+      color: var(--accent-gold);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 12.5px;
+    }
+    .fig-cap a:hover { text-decoration: underline; }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+    }
+    @media (max-width: 860px) {
+      .grid-2 { grid-template-columns: 1fr; }
+    }
+    .media-card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 14px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+    .media-card img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+    .media-card .fig-cap { flex: 1; align-items: flex-end; }
+
+    .cad-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 14px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13.5px;
+    }
+    th, td {
+      padding: 13px 16px;
+      text-align: left;
+      border-bottom: 1px solid var(--card-border);
+      vertical-align: top;
+    }
+    th {
+      background: var(--surface);
+      color: var(--accent-gold);
+      font-weight: 700;
+      font-size: 12.5px;
+      letter-spacing: 0.4px;
+    }
+    tr:last-child td { border-bottom: none; }
+    td strong { color: #fff; }
+
+    .sol-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+    }
+    @media (max-width: 960px) {
+      .sol-grid { grid-template-columns: 1fr; }
+    }
+    .sol-card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 14px;
+      padding: 18px 20px;
+    }
+    .sol-card h3 {
+      font-size: 15px;
+      color: var(--accent-gold);
+      margin-bottom: 8px;
+    }
+    .sol-card p {
+      font-size: 13.5px;
+      color: var(--text-sub);
+    }
+
+    .cta-box {
+      margin-top: 48px;
+      background: linear-gradient(135deg, #14171f 0%, #1b202d 100%);
+      border: 1px solid var(--card-border);
+      border-radius: 16px;
+      padding: 26px 28px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+    }
+    .cta-box h3 { font-size: 18px; color: #fff; margin-bottom: 4px; }
+    .cta-box p { font-size: 13.5px; color: var(--text-sub); }
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--accent-gold);
+      color: #0a0b0e;
+      font-weight: 700;
+      font-size: 14px;
+      padding: 11px 18px;
+      border-radius: 8px;
+      text-decoration: none;
+    }
+    .btn-primary:hover { filter: brightness(1.08); }
+
+    footer {
+      border-top: 1px solid #1f2430;
+      padding: 28px 20px;
+      text-align: center;
+      color: var(--text-sub);
+      font-size: 13px;
+    }
+    footer a { color: var(--accent-gold); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <header>
+    <a class="logo" href="../">LAIARC</a>
+    <nav>
+      <a href="https://www.laiarc.com/">Main Site (EN)</a>
+      <a href="../projects/?lang=en">Projects</a>
+      <a href="../#blog">Blog</a>
+      <a class="shop-nav-btn" href="mailto:contact@laiarc.com?subject=BAR%20VESPERA%20Inquiry">Contact Studio</a>
+    </nav>
+  </header>
+
+  <main class="page-wrap">
+    <div class="back-row">
+      <a class="back-btn" href="../projects/?lang=en">
+        <span class="i18n-en">← Back to All LAIARC Projects</span>
+        <span class="i18n-zh">← 返回全部 LAIARC 項目專欄</span>
+      </a>
+      <div class="seg-group" role="group" aria-label="Language Switch">
+        <button type="button" id="lang-en" class="seg-btn active" onclick="setLang('en')">EN</button>
+        <button type="button" id="lang-zh" class="seg-btn" onclick="setLang('zh')">中文</button>
+      </div>
+    </div>
+
+    <div class="hero-head">
+      <div class="eyebrow">
+        <span class="i18n-en">HOSPITALITY DESIGN DEVELOPMENT • ORANGE COUNTY, CALIFORNIA • 2026</span>
+        <span class="i18n-zh">精品餐飲設計開發 • 美國加州橙縣 • 2026</span>
+      </div>
+      <h1>
+        <span class="i18n-en">BAR VÉSPERA — 240 sq ft Orange County Micro-Speakeasy</span>
+        <span class="i18n-zh">BAR VÉSPERA（暮光微館）— 加州橙縣 240 sq ft 微縮地下酒吧</span>
+      </h1>
+      <p class="lead">
+        <span class="i18n-en">Complete spatial Design Development, custom millwork engineering, California CBC Chapter 11B ADA compliance, concealed HVAC/lighting integration, and 5 photorealistic 3D visualizations for an intimate alley-facing cocktail sanctuary in Orange County.</span>
+        <span class="i18n-zh">針對加州橙縣歷史紅磚巷道 240 平方英尺微空間打造的完整設計開發方案：涵蓋空間動線、加州 CBC Chapter 11B 無障礙合規、定制胡桃木與羅馬洞石吧台木作、暖通照明隱蔽整合及 5 張寫實 3D 靜態效果圖。</span>
+      </p>
+
+      <div class="kpi-grid">
+        <div class="kpi-card">
+          <div class="kpi-label"><span class="i18n-en">Interior Footprint</span><span class="i18n-zh">室內淨面積</span></div>
+          <div class="kpi-val">240.0 sq ft (22.3 m²)</div>
+          <div class="kpi-sub">12'-0" × 20'-0" Clear</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label"><span class="i18n-en">Spatial Zoning</span><span class="i18n-zh">空間面積配比</span></div>
+          <div class="kpi-val">156 / 52.5 / 31.5 SF</div>
+          <div class="kpi-sub">Main Bar / ADA WC / BOH Core</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label"><span class="i18n-en">Alley Pocket Patio</span><span class="i18n-zh">巷道口袋外擺</span></div>
+          <div class="kpi-val">60.0 sq ft (12' × 5')</div>
+          <div class="kpi-sub">14–16 Total Guests Capacity</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label"><span class="i18n-en">MEP &amp; Acoustics</span><span class="i18n-zh">機電與聲學指標</span></div>
+          <div class="kpi-val">NRC 0.85 / STC 52</div>
+          <div class="kpi-sub">24 dBA Ducted Split + ERV</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- SECTION 01: 5 FINAL 3D RENDERINGS -->
+    <section class="sec">
+      <h2 class="sec-title">
+        <span class="sec-num">01</span>
+        <span class="i18n-en">Final 3D Visualizations (5 High-Resolution Views)</span>
+        <span class="i18n-zh">五張最終高品質靜態效果圖</span>
+      </h2>
+      <p class="sec-desc">
+        <span class="i18n-en">Replacing cliché 1920s speakeasy tropes with California Coastal-Noir warmth, historic citrus-grove craft materials, and Tokyo Ginza micro-bar ergonomics. Click any image to inspect full resolution.</span>
+        <span class="i18n-zh">摒棄刻板的復古黑幫酒吧套路，以南加州海岸暗調美學、歷史柑橘莊園自然材感與東京銀座微吧精度重塑 240 平方英尺「珠寶盒」體驗。點擊任意圖片可檢視高清大圖。</span>
+      </p>
+
+      <figure class="hero-feature">
+        <a href="../assets/orange-county-speakeasy/main-bar-hero.jpg" target="_blank" rel="noopener noreferrer">
+          <img src="../assets/orange-county-speakeasy/main-bar-hero.jpg" alt="BAR VÉSPERA Main Bar Room Hero View" />
+        </a>
+        <figcaption class="fig-cap">
+          <span>
+            <strong class="i18n-en">Render 01 — Main Bar Room (Entrance Perspective):</strong>
+            <strong class="i18n-zh">效果圖 01 — 主酒吧區入口縱深全景：</strong>
+            <span class="i18n-en">12'×13' intimate cocktail lounge featuring the 42"-to-34" honed Roman travertine ADA waterfall bar, three backlit honey-onyx apothecary arches, terracotta velvet corner banquette, 44" clear terrazzo walkway, and vaulted acoustic walnut ribs.</span>
+            <span class="i18n-zh">12'×13' 主客區呈現 42" 跌落至 34" 懸挑 ADA 吧位的洞石瀑布吧台、三連背光蜂蜜瑪瑙酒龕、紅陶絲絨卡座、44" 無障礙通道與拱形吸音胡桃木格柵頂。</span>
+          </span>
+          <a href="../assets/orange-county-speakeasy/main-bar-hero.jpg" target="_blank" rel="noopener noreferrer">Full Resolution ↗</a>
+        </figcaption>
+      </figure>
+
+      <div class="grid-2">
+        <figure class="media-card">
+          <a href="../assets/orange-county-speakeasy/main-bar-detail.jpg" target="_blank" rel="noopener noreferrer">
+            <img src="../assets/orange-county-speakeasy/main-bar-detail.jpg" alt="Main Bar Craftsmanship & Concealed Jib Door" loading="lazy" />
+          </a>
+          <figcaption class="fig-cap">
+            <span>
+              <strong class="i18n-en">Render 02 — Bar Craftsmanship &amp; Concealed Jib-Door:</strong>
+              <strong class="i18n-zh">效果圖 02 — 吧台工藝、後酒架與隱藏暗門特寫：</strong>
+              <span class="i18n-en">Bullnose travertine top with brass inlay, recessed stainless cocktail well, blackened-bronze HVAC return mesh crown, and flush fluted-walnut restroom door with glowing pinhole occupancy indicator.</span>
+              <span class="i18n-zh">2.5" 羅馬洞石牛鼻倒角與黃銅嵌線、內嵌保溫冰槽、頂部黑古銅回風網柵，以及門縫藏於木柵波谷的無障礙衛浴隱形暗門。</span>
+            </span>
+            <a href="../assets/orange-county-speakeasy/main-bar-detail.jpg" target="_blank" rel="noopener noreferrer">Zoom ↗</a>
+          </figcaption>
+        </figure>
+
+        <figure class="media-card">
+          <a href="../assets/orange-county-speakeasy/restroom-vanity.jpg" target="_blank" rel="noopener noreferrer">
+            <img src="../assets/orange-county-speakeasy/restroom-vanity.jpg" alt="ADA Restroom Floating Travertine Vanity" loading="lazy" />
+          </a>
+          <figcaption class="fig-cap">
+            <span>
+              <strong class="i18n-en">Render 03 — ADA Restroom (Floating Vanity View):</strong>
+              <strong class="i18n-zh">效果圖 03 — ADA 無障礙衛浴（懸挑洞石洗手台）：</strong>
+              <span class="i18n-en">52.5 sq ft jewel-box unisex restroom meeting strict California CBC Ch. 11B clearances: cantilevered 34"H travertine trough basin with angled fluted-walnut P-trap shroud, halo-lit arched mirror, and flush linear ceiling slot vent.</span>
+              <span class="i18n-zh">52.5 SF 珠寶盒衛浴嚴格符合加州 CBC 11B 淨距規範：34"H 懸挑洞石槽盆、斜切胡桃木管線護罩、背光拱形銅框鏡與無邊框線性排風槽。</span>
+            </span>
+            <a href="../assets/orange-county-speakeasy/restroom-vanity.jpg" target="_blank" rel="noopener noreferrer">Zoom ↗</a>
+          </figcaption>
+        </figure>
+
+        <figure class="media-card">
+          <a href="../assets/orange-county-speakeasy/restroom-wc.jpg" target="_blank" rel="noopener noreferrer">
+            <img src="../assets/orange-county-speakeasy/restroom-wc.jpg" alt="ADA Restroom Wall-Hung WC & Brass Grab Bars" loading="lazy" />
+          </a>
+          <figcaption class="fig-cap">
+            <span>
+              <strong class="i18n-en">Render 04 — ADA Restroom (WC &amp; Architectural Grab Bars):</strong>
+              <strong class="i18n-zh">效果圖 04 — ADA 衛浴（掛牆馬桶與定制黃銅扶手）：</strong>
+              <span class="i18n-en">Matte-charcoal wall-hung concealed-tank WC paired with unlacquered brass 42" &amp; 36" ADA grab bars harmonized with fluted smoked walnut wainscoting, recessed brass TP/trash niches, and warm umber limewash plaster.</span>
+              <span class="i18n-zh">啞光炭黑掛牆暗箱馬桶配 42"/36" 原色做舊黃銅 ADA 扶手，與豎紋胡桃木護牆板、嵌入式黃銅紙巾垃圾盒及暖陶土石灰灰泥一體融合。</span>
+            </span>
+            <a href="../assets/orange-county-speakeasy/restroom-wc.jpg" target="_blank" rel="noopener noreferrer">Zoom ↗</a>
+          </figcaption>
+        </figure>
+
+        <figure class="media-card">
+          <a href="../assets/orange-county-speakeasy/alley-facade.jpg" target="_blank" rel="noopener noreferrer">
+            <img src="../assets/orange-county-speakeasy/alley-facade.jpg" alt="Orange County Historic Alley Facade & Pocket Patio" loading="lazy" />
+          </a>
+          <figcaption class="fig-cap">
+            <span>
+              <strong class="i18n-en">Render 05 — Alley Exterior Facade &amp; Pocket Patio (Dusk):</strong>
+              <strong class="i18n-zh">效果圖 05 — 橙縣歷史巷道外立面與口袋外擺（暮色）：</strong>
+              <span class="i18n-en">Charred-timber &amp; dark bronze storefront inset into weathered California red brick, ribbed amber glass glow, understated brass "VÉSPERA" plaque, built-in slatted bench, travertine bistro tables, and potted olive trees &amp; night-blooming jasmine.</span>
+              <span class="i18n-zh">黑古銅與炭化木門套精準嵌入斑駁紅磚牆，琥珀長虹玻璃透出暖光，搭配格栅木石長凳、洞石小圓桌及素陶盆栽加州橄欖樹與夜來香。</span>
+            </span>
+            <a href="../assets/orange-county-speakeasy/alley-facade.jpg" target="_blank" rel="noopener noreferrer">Zoom ↗</a>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- SECTION 02: PRELIMINARY SKETCHES & MATERIAL BOARD -->
+    <section class="sec">
+      <h2 class="sec-title">
+        <span class="sec-num">02</span>
+        <span class="i18n-en">Preliminary Concept Sketches &amp; Tactile Material Palette</span>
+        <span class="i18n-zh">初步手繪設計草圖與實體材料情緒板</span>
+      </h2>
+      <p class="sec-desc">
+        <span class="i18n-en">Early architectural massing studies, spatial zoning bubble diagrams, and curated physical finish samples engineered for coastal-noir intimacy and commercial bar durability.</span>
+        <span class="i18n-zh">從手繪透視與剖面推演，到兼具商業防酸耐磨性能與高密度觸覺包裹感的實體材料選樣。</span>
+      </p>
+      <div class="grid-2">
+        <figure class="media-card">
+          <a href="../assets/orange-county-speakeasy/preliminary-sketches.jpg" target="_blank" rel="noopener noreferrer">
+            <img src="../assets/orange-county-speakeasy/preliminary-sketches.jpg" alt="Preliminary Architectural Concept Sketches" loading="lazy" />
+          </a>
+          <figcaption class="fig-cap">
+            <span><span class="i18n-en">Hand-Drawn Concept Sketch Sheet — Perspective, 12'×20' Zoning &amp; Bar Millwork Section</span><span class="i18n-zh">初步手繪設計草圖板 — 透視、12'×20' 分區與吧台木工剖面推演</span></span>
+            <a href="../assets/orange-county-speakeasy/preliminary-sketches.jpg" target="_blank" rel="noopener noreferrer">Zoom ↗</a>
+          </figcaption>
+        </figure>
+        <figure class="media-card">
+          <a href="../assets/orange-county-speakeasy/material-board.jpg" target="_blank" rel="noopener noreferrer">
+            <img src="../assets/orange-county-speakeasy/material-board.jpg" alt="Materials, Finishes & Hardware Flat-Lay Board" loading="lazy" />
+          </a>
+          <figcaption class="fig-cap">
+            <span><span class="i18n-en">Materials &amp; Fixtures Board — Fluted Walnut, Roman Travertine, Honey Onyx, Patinated Brass, Mohair Velvet &amp; Terrazzo</span><span class="i18n-zh">實體材料情緒板 — 豎紋胡桃木、羅馬洞石、蜂蜜瑪瑙、做舊黃銅、紅陶絲絨與洞石水磨石</span></span>
+            <a href="../assets/orange-county-speakeasy/material-board.jpg" target="_blank" rel="noopener noreferrer">Zoom ↗</a>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- SECTION 03: ARCHITECTURAL CAD DRAWINGS -->
+    <section class="sec">
+      <h2 class="sec-title">
+        <span class="sec-num">03</span>
+        <span class="i18n-en">Dimensioned Architectural CAD Drawings (Sheets A-101, A-102, A-201)</span>
+        <span class="i18n-zh">精准建築與定制木工 CAD 圖紙（A-101 / A-102 / A-201）</span>
+      </h2>
+      <p class="sec-desc">
+        <span class="i18n-en">Full Design Development technical sheets coordinating California CBC Chapter 11B accessibility, 5-layer dim-to-warm lighting, whisper-quiet concealed HVAC/ERV ductwork, and 1:10 bar &amp; jib-door millwork joinery.</span>
+        <span class="i18n-zh">完整涵蓋加州 CBC 11B 無障礙合規尺寸、五層劇院式微光照明、24 dBA 超靜音暗藏暖通新風路由，以及 1:10 吧台/後酒架與 1:3 隱藏暗門木工節點。</span>
+      </p>
+      <div class="cad-stack">
+        <figure class="hero-feature">
+          <a href="../assets/orange-county-speakeasy/drawing-A101-floor-plan-ada.png" target="_blank" rel="noopener noreferrer">
+            <img src="../assets/orange-county-speakeasy/drawing-A101-floor-plan-ada.png" alt="Sheet A-101 Dimensioned Floor Plan & ADA Diagram" loading="lazy" />
+          </a>
+          <figcaption class="fig-cap">
+            <span><strong>Sheet A-101</strong> — <span class="i18n-en">Dimensioned Floor Plan (240 sq ft Interior + 60 sq ft Alley Patio) &amp; California CBC Chapter 11B Accessibility Compliance</span><span class="i18n-zh">平面佈置與加州 CBC Chapter 11B 無障礙合規總圖</span></span>
+            <a href="../assets/orange-county-speakeasy/drawing-A101-floor-plan-ada.png" target="_blank" rel="noopener noreferrer">Open Full-Res PNG ↗</a>
+          </figcaption>
+        </figure>
+        <figure class="hero-feature">
+          <a href="../assets/orange-county-speakeasy/drawing-A102-rcp-hvac-lighting.png" target="_blank" rel="noopener noreferrer">
+            <img src="../assets/orange-county-speakeasy/drawing-A102-rcp-hvac-lighting.png" alt="Sheet A-102 Reflected Ceiling Plan, Lighting & HVAC Integration" loading="lazy" />
+          </a>
+          <figcaption class="fig-cap">
+            <span><strong>Sheet A-102</strong> — <span class="i18n-en">Reflected Ceiling Plan, 5-Layer 2200K–2700K Lighting, Vaulted Acoustic Plenum &amp; Concealed HVAC/ERV Integration</span><span class="i18n-zh">天花照明、聲學木拱頂與暖通機電整合圖</span></span>
+            <a href="../assets/orange-county-speakeasy/drawing-A102-rcp-hvac-lighting.png" target="_blank" rel="noopener noreferrer">Open Full-Res PNG ↗</a>
+          </figcaption>
+        </figure>
+        <figure class="hero-feature">
+          <a href="../assets/orange-county-speakeasy/drawing-A201-millwork-bar-details.png" target="_blank" rel="noopener noreferrer">
+            <img src="../assets/orange-county-speakeasy/drawing-A201-millwork-bar-details.png" alt="Sheet A-201 Bar, Back-Bar & Concealed Jib-Door Millwork Details" loading="lazy" />
+          </a>
+          <figcaption class="fig-cap">
+            <span><strong>Sheet A-201</strong> — <span class="i18n-en">Bar Counter &amp; Back-Bar Apothecary Elevations, 1:10 Ergonomic &amp; Heat-Exhaust Section, and 1:3 Concealed Restroom Jib-Door Detail</span><span class="i18n-zh">吧台、後酒架及隱藏式 ADA 暗門定制木工立面與剖面詳圖</span></span>
+            <a href="../assets/orange-county-speakeasy/drawing-A201-millwork-bar-details.png" target="_blank" rel="noopener noreferrer">Open Full-Res PNG ↗</a>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- SECTION 04: MICRO-SPACE ENGINEERING SOLUTIONS -->
+    <section class="sec">
+      <h2 class="sec-title">
+        <span class="sec-num">04</span>
+        <span class="i18n-en">Six Micro-Space Architectural &amp; Technical Solutions</span>
+        <span class="i18n-zh">240 平方英尺微空間六大精細化痛點解決方案</span>
+      </h2>
+      <div class="sol-grid">
+        <div class="sol-card">
+          <h3><span class="i18n-en">1. Strict California CBC 11B Compliance</span><span class="i18n-zh">1. 破解加州嚴苛 CBC 11B 衛浴淨距</span></h3>
+          <p><span class="i18n-en">By swinging the flush 36" fluted-walnut jib door outward into the 44" main aisle and placing the floating travertine vanity on the east wall (72" clear of the west-wall WC), the 7'-6"×7'-0" restroom satisfies California's strict non-overlapping fixture clearance and full 60" turning circle.</span><span class="i18n-zh">36" 豎紋胡桃木暗門向外開啟進入主通道，掛牆馬桶與東牆懸挑洞石洗手盆完全錯開，徹底滿足加州禁止洗手盆侵入馬桶 60"×56" 淨空的嚴苛法規，並留足 Ø60" 輪椅回轉圓。</span></p>
+        </div>
+        <div class="sol-card">
+          <h3><span class="i18n-en">2. Sculpted 42" → 34" ADA Waterfall Bar</span><span class="i18n-zh">2. 雕塑化 42"→34" ADA 瀑布降高吧台</span></h3>
+          <p><span class="i18n-en">Rather than tacking on a clunky lowered table, a crisp 45° mitered Roman travertine waterfall steps the bar down to a cantilevered 34"H×36"W ADA seat with 27"+ open legroom right at the north entrance pivot.</span><span class="i18n-zh">以 45° 斜切羅馬洞石瀑布轉角將 42" 主吧台自然跌落至北端 34"H×36"W 懸挑 ADA 吧位，底部 27"+ 淨空，使規範要求成為進門第一眼的雕塑焦點。</span></p>
+        </div>
+        <div class="sol-card">
+          <h3><span class="i18n-en">3. Undercounter Chiller Heat Extraction</span><span class="i18n-zh">3. 吧台冷櫃廢熱專項抽排與後勤隔離</span></h3>
+          <p><span class="i18n-en">High-heat equipment (ice maker, glasswasher) is isolated inside the 31.5 sq ft BOH core behind an acoustic velvet curtain, while under-bar chillers draw intake air through slotted brass toe-kick louvers and exhaust heat directly to the rear duct.</span><span class="i18n-zh">高產熱製冰機與洗杯機物理隔離至 31.5 SF 後勤核；吧台下冷櫃經黃銅踢腳沖孔槽進風，背部熱廢氣由暗管抽排至後勤總管，杜絕微空間悶熱。</span></p>
+        </div>
+        <div class="sol-card">
+          <h3><span class="i18n-en">4. Invisible Coanda-Effect HVAC &amp; ERV</span><span class="i18n-zh">4. 無痕康達效應線性送風與全熱新風</span></h3>
+          <p><span class="i18n-en">An ultra-quiet 18k BTU slim-ducted mini-split (24 dBA) + ERV hides inside the BOH +8'-0" soffit, feeding a knife-edge linear slot diffuser above the back-bar that glides conditioned air gently across the ceiling vault with zero draft on seated guests.</span><span class="i18n-zh">24 dBA 超靜音風管機 + ERV 藏於後勤吊頂夾層，刀鋒線性送風口隱入後酒架頂部陰影縫，借康達效應貼拱頂柔送，零直吹冷風且保證高密度客流空氣清新。</span></p>
+        </div>
+        <div class="sol-card">
+          <h3><span class="i18n-en">5. Jewel-Box Acoustic Tuning (NRC 0.85)</span><span class="i18n-zh">5. 240 SF 立體聲學降噪（NRC 0.85）</span></h3>
+          <p><span class="i18n-en">Longitudinal smoked-walnut ceiling ribs backed with 1" charcoal acoustic felt, fluted vertical wall diffusers, heavy mohair velvet upholstery, and an STC 52 restroom wall with automatic drop-bottom door seal ensure intimate conversation privacy.</span><span class="i18n-zh">拱頂木格柵滿鋪 1" 炭黑吸音氈、牆面豎紋木柵散射、紅陶馬海毛絲絨吸聲，輔以衛生間 STC 52 隔聲牆與門底自動升降密封條，徹底消除小空間回聲與私密尷尬。</span></p>
+        </div>
+        <div class="sol-card">
+          <h3><span class="i18n-en">6. Acid-Protected Stone &amp; 5-Layer Lighting</span><span class="i18n-zh">6. 洞石防柑橘酸工藝與五層微光控制</span></h3>
+          <p><span class="i18n-en">Filled honed travertine receives commercial acid-resistant impregnating sealer against lime/citrus spills, while 1" trimless 10° 2400K pinspots (CRI 97+) spotlight cocktail crystal without blinding guests.</span><span class="i18n-zh">密實填孔羅馬洞石施作三遍商用抗酸滲透封閉防止青檸汁腐蝕；Ø1" 無邊框 10° 窄角 2400K 微射燈精準鎖焦酒杯，營造極具戲劇張力的光影對比。</span></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 05: MATERIALS & EQUIPMENT SPEC TABLE -->
+    <section class="sec">
+      <h2 class="sec-title">
+        <span class="sec-num">05</span>
+        <span class="i18n-en">Key Materials, Fixtures &amp; Commercial Equipment Schedule</span>
+        <span class="i18n-zh">核心材料、燈具潔具與商用設備選型表</span>
+      </h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Code</th>
+              <th><span class="i18n-en">Element</span><span class="i18n-zh">項目部位</span></th>
+              <th><span class="i18n-en">Specification</span><span class="i18n-zh">材料與設備規格</span></th>
+              <th><span class="i18n-en">Design Intent</span><span class="i18n-zh">設計與工程要點</span></th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>WD-01</strong></td>
+              <td>Bar Front / Wainscoting / Jib-Door</td>
+              <td>Fluted Smoked American Walnut Tambour (1.25" O.C. half-round reeds, matte oil)</td>
+              <td>Conceals 3mm door kerf inside reed valley; SOSS #218 invisible hinges + acoustic perimeter seal</td>
+            </tr>
+            <tr>
+              <td><strong>ST-01</strong></td>
+              <td>Bar Top / Vanity / Bistro Tables</td>
+              <td>2.5" Honed Roman Navona Travertine, bullnose edge + 3mm brass inlay</td>
+              <td>Commercial citrus-acid resistant penetrating sealer; mitered 45° waterfall drop to 34" ADA seat</td>
+            </tr>
+            <tr>
+              <td><strong>ST-02</strong></td>
+              <td>Back-Bar Apothecary Niches</td>
+              <td>12mm Translucent Honey Onyx + 1.5" diffused 2200K LED lightbox</td>
+              <td>Warm amber beacon behind three arched walnut bays with Ø3/8" solid brass bottle guard rails</td>
+            </tr>
+            <tr>
+              <td><strong>FL-01</strong></td>
+              <td>Continuous Interior Flooring</td>
+              <td>Matte Honed Venetian Travertine Terrazzo (wet DCOF ≥ 0.42)</td>
+              <td>Seamless visual continuity across Main Bar and ADA Restroom; commercial stain &amp; slip resistance</td>
+            </tr>
+            <tr>
+              <td><strong>MT-01</strong></td>
+              <td>Hardware / ADA Grab Bars / Kickplate</td>
+              <td>Unlacquered Patinated Solid Brass (knurled pulls &amp; Ø1.25" ADA bars)</td>
+              <td>Elevates 42"/36" ADA grab bars and slotted chiller ventilation toe-kick into bespoke jewelry</td>
+            </tr>
+            <tr>
+              <td><strong>MEP-01</strong></td>
+              <td>HVAC / ERV / Micro-Bar Core</td>
+              <td>18k BTU 24 dBA Slim-Ducted Mini-Split + ERV, 24" Hoshizaki Ice Maker, Hobart Glasswasher, 3-Comp Micro Sink</td>
+              <td>Zero visible grilles (knife-edge slot supply + blackened-bronze crown return mesh); OC HCA compliant</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="cta-box">
+      <div>
+        <h3>
+          <span class="i18n-en">Planning a boutique bar, speakeasy, or compact hospitality interior?</span>
+          <span class="i18n-zh">正在規劃精品酒吧、地下微館或小型商業餐飲空間？</span>
+        </h3>
+        <p>
+          <span class="i18n-en">Available for full Design Development, ADA/code space planning, custom millwork CAD packages, and editorial 3D visualization.</span>
+          <span class="i18n-zh">承接精品餐飲室內設計開發、無障礙合規平面、定制木工 CAD 圖集與寫實 3D 效果圖定制。</span>
+        </p>
+      </div>
+      <a class="btn-primary" href="mailto:contact@laiarc.com?subject=Project%20Inquiry%3A%20BAR%20VESPERA%20%2F%20Boutique%20Bar%20Design">
+        <span class="i18n-en">Inquire With LAIARC Studio →</span>
+        <span class="i18n-zh">聯絡 LAIARC 工作室 →</span>
+      </a>
+    </section>
+  </main>
+
+  <footer>
+    © 2026 LAIARC Studio · <a href="https://www.laiarc.com/projects">www.laiarc.com/projects</a> · <a href="mailto:contact@laiarc.com">contact@laiarc.com</a>
+  </footer>
+
+  <script>
+    (function () {
+      var params = new URLSearchParams(window.location.search);
+      function applyLang(l) {
+        var isZh = l === 'zh';
+        document.body.classList.toggle('lang-zh', isZh);
+        document.documentElement.lang = isZh ? 'zh-CN' : 'en';
+        var enBtn = document.getElementById('lang-en');
+        var zhBtn = document.getElementById('lang-zh');
+        if (enBtn) enBtn.classList.toggle('active', !isZh);
+        if (zhBtn) zhBtn.classList.toggle('active', isZh);
+      }
+      window.setLang = applyLang;
+      if (params.get('lang') === 'zh') applyLang('zh');
+      if (params.get('embed') === '1') document.body.classList.add('embed-mode');
+    })();
+  </script>
+</body>
+</html>

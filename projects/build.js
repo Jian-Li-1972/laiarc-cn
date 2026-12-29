@@ -80,10 +80,16 @@ const projectCardsHtml = data.projects.map((p, pIdx) => {
   const tagsEn = (p.tags?.en || []).map(tg => `<span class="tag">${esc(tg)}</span>`).join('');
   const tagsZh = (p.tags?.zh || []).map(tg => `<span class="tag">${esc(tg)}</span>`).join('');
 
-  // Find floorplan PNGs for native <details> viewer
-  const planImages = gallery.filter(item => /floorplan/i.test(item.src));
+  // Find floorplan/blueprint boards for native <details> viewer
+  const planImages = (p.blueprints && p.blueprints.length)
+    ? p.blueprints
+    : gallery.filter(item => /floorplan/i.test(item.src));
   const fullInteractiveUrl = toAbsUrl(p.interactiveUrl);
   const fullInteractiveUrlZh = fullInteractiveUrl.replace('lang=en', 'lang=zh');
+  const ctaEn = (p.ctaLabel && p.ctaLabel.en) ? p.ctaLabel.en : 'Open Interactive Floor Plan ↗';
+  const ctaZh = (p.ctaLabel && p.ctaLabel.zh) ? p.ctaLabel.zh : '開啟互動式建築平面圖 ↗';
+  const bpTitleEn = (p.blueprintTitle && p.blueprintTitle.en) ? p.blueprintTitle.en : '📐 Expand High-Resolution Architectural Floor Plans (1F & 2F Loft)';
+  const bpTitleZh = (p.blueprintTitle && p.blueprintTitle.zh) ? p.blueprintTitle.zh : '📐 展開查看一層與二層觀星閣樓高清建築平面圖';
 
   return `
       <article class="project-card" data-category="${esc(p.category)}" id="project-${esc(p.id)}">
@@ -131,8 +137,8 @@ const projectCardsHtml = data.projects.map((p, pIdx) => {
             <div class="tags-wrap i18n-zh">${tagsZh}</div>
 
             <div class="cta-row">
-              <a class="btn-primary i18n-en" href="${esc(fullInteractiveUrl)}" target="_blank" rel="noopener noreferrer">Open Interactive Floor Plan ↗</a>
-              <a class="btn-primary i18n-zh" href="${esc(fullInteractiveUrlZh)}" target="_blank" rel="noopener noreferrer">開啟互動式建築平面圖 ↗</a>
+              <a class="btn-primary i18n-en" href="${esc(fullInteractiveUrl)}" target="_blank" rel="noopener noreferrer">${esc(ctaEn)}</a>
+              <a class="btn-primary i18n-zh" href="${esc(fullInteractiveUrlZh)}" target="_blank" rel="noopener noreferrer">${esc(ctaZh)}</a>
               <a class="btn-secondary" href="mailto:contact@laiarc.com?subject=${encodeURIComponent('Project Inquiry: ' + p.title.en)}">
                 <span class="i18n-en">Inquire About This Design</span>
                 <span class="i18n-zh">諮詢此設計方案</span>
@@ -145,8 +151,8 @@ const projectCardsHtml = data.projects.map((p, pIdx) => {
         <details class="blueprint-details">
           <summary class="blueprint-summary">
             <span>
-              <span class="i18n-en">📐 Expand High-Resolution Architectural Floor Plans (1F &amp; 2F Loft)</span>
-              <span class="i18n-zh">📐 展開查看一層與二層觀星閣樓高清建築平面圖</span>
+              <span class="i18n-en">${esc(bpTitleEn)}</span>
+              <span class="i18n-zh">${esc(bpTitleZh)}</span>
             </span>
             <span class="summary-chevron">▼</span>
           </summary>
@@ -157,8 +163,8 @@ const projectCardsHtml = data.projects.map((p, pIdx) => {
                   <img src="${esc(pl.src)}" alt="${esc(pl.label.en)}" loading="lazy" />
                 </a>
                 <figcaption>
-                  <span class="i18n-en">${esc(pl.label.en)} — Click to open full 2880×2030 PNG ↗</span>
-                  <span class="i18n-zh">${esc(pl.label.zh)} — 點擊查看 2880×2030 高清原圖 ↗</span>
+                  <span class="i18n-en">${esc(pl.label.en)} — Click to open full-resolution drawing ↗</span>
+                  <span class="i18n-zh">${esc(pl.label.zh)} — 點擊查看高清原圖 ↗</span>
                 </figcaption>
               </figure>
             `).join('')}
@@ -615,8 +621,8 @@ const finalHtml = `<!DOCTYPE html>
           <span class="i18n-zh">精選建築設計項目與互動圖紙</span>
         </h1>
         <p class="hub-desc">
-          <span class="i18n-en">Design-led residential architecture, modern barndominiums, passive eco-homes, interactive CAD floor plans, and photorealistic 3D visualization—continuously updated with new case studies.</span>
-          <span class="i18n-zh">聚焦現代住宅、谷倉農舍、被動式生態建築與互動式建築平面圖，持續更新更多原創落地與概念項目。</span>
+          <span class="i18n-en">Design-led residential architecture, boutique hospitality &amp; speakeasy interiors, modern barndominiums, passive eco-homes, technical CAD drawings, and photorealistic 3D visualization—continuously updated with new case studies.</span>
+          <span class="i18n-zh">聚焦精品商業餐飲酒吧、現代住宅與谷倉農舍、被動式生態建築、工程級 CAD 圖紙與寫實 3D 視覺化，持續更新原創設計開發案例。</span>
         </p>
       </div>
       <div class="toolbar-right">
