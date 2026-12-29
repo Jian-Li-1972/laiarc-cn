@@ -1,0 +1,1600 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>得州蒙哥馬利谷倉農舍 + 觀星閣樓套房：互動式建築平面圖與 3D 效果圖 | LAIARC</title>
+  <meta name="description" content="得克薩斯州蒙哥馬利 2,060 sq ft（1,800 sq ft 一層 + 260 sq ft 觀星閣樓 + 105 sq ft 露天觀星露台）谷倉農舍互動式建築平面設計圖、家具家電布置與寫實 3D 效果圖。" />
+  <style>
+    :root {
+      --bg-dark: #0a0b0e;
+      --surface: #11141c;
+      --card-bg: #14171f;
+      --card-border: #222634;
+      --accent-gold: #eab308;
+      --accent-gold-dim: rgba(234, 179, 8, 0.14);
+      --accent-blue: #00aeec;
+      --text-main: #f8fafc;
+      --text-sub: #94a3b8;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background-color: var(--bg-dark);
+      color: var(--text-main);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", "Microsoft YaHei", sans-serif;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Embed mode (?embed=1 for Google Sites / iframe) */
+    body.embed-mode header,
+    body.embed-mode .back-row,
+    body.embed-mode footer {
+      display: none !important;
+    }
+    body.embed-mode .page-wrap {
+      padding-top: 12px;
+      padding-bottom: 18px;
+    }
+
+    /* LAIARC Header */
+    header {
+      background: #000000;
+      padding: 16px 32px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #1f2430;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    .logo {
+      font-size: 20px;
+      font-weight: 800;
+      letter-spacing: 2px;
+      color: #fff;
+      text-decoration: none;
+    }
+    nav {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+    nav a {
+      color: var(--text-sub);
+      text-decoration: none;
+      font-size: 14px;
+      transition: color 0.2s;
+    }
+    nav a:hover { color: #fff; }
+    .shop-nav-btn {
+      color: var(--accent-gold) !important;
+      font-weight: 700;
+      border: 1px solid rgba(234, 179, 8, 0.45);
+      padding: 5px 12px;
+      border-radius: 6px;
+      font-size: 13px;
+    }
+    .shop-nav-btn:hover {
+      background: var(--accent-gold);
+      color: #000 !important;
+    }
+
+    .page-wrap {
+      max-width: 1560px;
+      margin: 0 auto;
+      padding: 20px 18px 60px;
+    }
+
+    .back-row {
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .back-btn {
+      color: var(--accent-gold);
+      text-decoration: none;
+      font-size: 14px;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+    .back-btn:hover { text-decoration: underline; }
+
+    /* Title & Toolbar */
+    .plan-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 14px;
+      padding-bottom: 16px;
+      margin-bottom: 18px;
+      border-bottom: 1px solid var(--card-border);
+    }
+    .title-group h1 {
+      font-size: clamp(18px, 2.2vw, 24px);
+      font-weight: 700;
+      color: #fff;
+      display: inline;
+      margin-right: 10px;
+    }
+    .badge {
+      display: inline-block;
+      font-size: 12px;
+      color: var(--accent-gold);
+      background: var(--accent-gold-dim);
+      border: 1px solid rgba(234, 179, 8, 0.35);
+      padding: 2px 9px;
+      border-radius: 999px;
+      vertical-align: middle;
+    }
+    .subtitle {
+      margin-top: 6px;
+      font-size: 13px;
+      color: var(--text-sub);
+    }
+    .subtitle strong { color: #fff; }
+
+    .controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+    .seg-group {
+      display: inline-flex;
+      border: 1px solid var(--card-border);
+      border-radius: 8px;
+      overflow: hidden;
+      background: var(--card-bg);
+    }
+    .seg-btn {
+      border: none;
+      background: transparent;
+      color: var(--text-sub);
+      padding: 7px 12px;
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .seg-btn + .seg-btn { border-left: 1px solid var(--card-border); }
+    .seg-btn.active {
+      background: var(--accent-gold);
+      color: #0a0b0e;
+    }
+    .ctrl-btn {
+      border: 1px solid var(--card-border);
+      background: var(--card-bg);
+      color: var(--text-sub);
+      padding: 7px 11px;
+      border-radius: 8px;
+      font-size: 12.5px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .ctrl-btn:hover { border-color: var(--accent-gold); color: #fff; }
+    .ctrl-btn[data-active="true"] {
+      background: var(--accent-gold);
+      color: #0a0b0e;
+      border-color: var(--accent-gold);
+      font-weight: 600;
+    }
+
+    /* Main Workspace Grid */
+    .workspace-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 360px;
+      gap: 18px;
+      align-items: start;
+    }
+    @media (max-width: 1180px) {
+      .workspace-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .panel {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 14px;
+      overflow: hidden;
+    }
+
+    .canvas-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 10px 14px;
+      border-bottom: 1px solid var(--card-border);
+      font-size: 12px;
+      color: var(--text-sub);
+      background: var(--surface);
+    }
+    .legend-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 14px;
+    }
+    .legend-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .swatch {
+      width: 12px;
+      height: 12px;
+      border-radius: 3px;
+      display: inline-block;
+    }
+    .zoom-bar {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+    .zoom-btn {
+      min-width: 28px;
+      height: 26px;
+      padding: 0 7px;
+      border-radius: 6px;
+      border: 1px solid var(--card-border);
+      background: var(--bg-dark);
+      color: #fff;
+      font-size: 12px;
+      cursor: pointer;
+    }
+    .zoom-btn:hover { border-color: var(--accent-gold); }
+    .zoom-readout {
+      width: 44px;
+      text-align: center;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      color: #fff;
+    }
+
+    .svg-viewport {
+      width: 100%;
+      overflow-x: auto;
+      background: #faf8f4;
+      padding: 12px;
+    }
+    #svg-wrapper {
+      transform-origin: top left;
+      transition: transform 0.15s ease;
+    }
+    #floorplan-svg {
+      width: 100%;
+      min-width: 900px;
+      height: auto;
+      display: block;
+    }
+    .room-hit {
+      cursor: pointer;
+      transition: fill-opacity 0.18s ease, stroke-width 0.18s ease;
+    }
+    .room-hit:hover { fill-opacity: 0.22; }
+    .room-hit.active { fill-opacity: 0.26; stroke-width: 2.5; }
+    svg text { user-select: none; }
+
+    /* Summary Strip */
+    .summary-strip {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      border-top: 1px solid var(--card-border);
+      background: var(--surface);
+    }
+    @media (max-width: 640px) {
+      .summary-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    .sum-cell {
+      padding: 11px 14px;
+      border-right: 1px solid var(--card-border);
+      border-bottom: 1px solid var(--card-border);
+    }
+    .sum-cell:last-child { border-right: none; }
+    .sum-label { font-size: 12px; color: var(--text-sub); }
+    .sum-val {
+      font-size: 14px;
+      font-weight: 700;
+      color: #fff;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      margin-top: 2px;
+    }
+
+    /* Sidebar Inspector */
+    .side-tabs {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      border-bottom: 1px solid var(--card-border);
+      background: var(--surface);
+    }
+    .side-tab {
+      background: transparent;
+      border: none;
+      border-bottom: 2px solid transparent;
+      padding: 11px 8px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text-sub);
+      cursor: pointer;
+    }
+    .side-tab.active {
+      color: var(--accent-gold);
+      border-bottom-color: var(--accent-gold);
+    }
+    .side-body { padding: 15px; }
+    .hidden { display: none !important; }
+
+    .room-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 8px;
+    }
+    .room-head h2 { font-size: 16px; color: #fff; line-height: 1.35; }
+    .room-en { font-size: 12px; color: var(--text-sub); margin-top: 2px; }
+    .area-pill {
+      shrink: 0;
+      padding: 3px 8px;
+      border-radius: 6px;
+      background: var(--bg-dark);
+      border: 1px solid var(--card-border);
+      color: var(--accent-gold);
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 12px;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+    .stat-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      margin: 12px 0;
+    }
+    .stat-box {
+      background: var(--bg-dark);
+      border: 1px solid var(--card-border);
+      border-radius: 8px;
+      padding: 8px 10px;
+      font-size: 12px;
+    }
+    .stat-k { color: var(--text-sub); }
+    .stat-v { color: #fff; font-weight: 600; margin-top: 2px; }
+
+    .list-block { margin-top: 12px; }
+    .list-title { font-size: 12.5px; font-weight: 700; color: #fff; margin-bottom: 5px; }
+    .list-block ul {
+      padding-left: 16px;
+      font-size: 12.5px;
+      color: #cbd5e1;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+    .note-box {
+      margin-top: 12px;
+      padding: 10px 12px;
+      border-radius: 8px;
+      background: var(--bg-dark);
+      border: 1px solid var(--card-border);
+      font-size: 12.5px;
+      color: var(--text-sub);
+      line-height: 1.6;
+    }
+    .note-box strong { color: var(--accent-gold); }
+
+    .pills-section {
+      margin-top: 14px;
+      padding-top: 12px;
+      border-top: 1px solid var(--card-border);
+    }
+    .pills-title { font-size: 12px; color: var(--text-sub); margin-bottom: 8px; }
+    .pills-wrap { display: flex; flex-wrap: wrap; gap: 6px; }
+    .room-pill {
+      padding: 4px 9px;
+      border-radius: 6px;
+      border: 1px solid var(--card-border);
+      background: var(--bg-dark);
+      color: var(--text-sub);
+      font-size: 12px;
+      cursor: pointer;
+    }
+    .room-pill:hover { border-color: var(--accent-gold); color: #fff; }
+    .room-pill.active {
+      background: var(--accent-gold);
+      border-color: var(--accent-gold);
+      color: #0a0b0e;
+      font-weight: 600;
+    }
+
+    .app-card {
+      padding: 10px 11px;
+      border-radius: 8px;
+      background: var(--bg-dark);
+      border: 1px solid var(--card-border);
+      margin-bottom: 8px;
+      font-size: 12.5px;
+    }
+    .app-top {
+      display: flex;
+      justify-content: space-between;
+      gap: 8px;
+      color: #fff;
+      font-weight: 600;
+    }
+    .app-code {
+      color: var(--accent-gold);
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      margin-right: 5px;
+    }
+    .app-loc { color: var(--text-sub); font-weight: 400; font-size: 12px; white-space: nowrap; }
+    .app-spec { color: var(--text-sub); font-size: 12px; margin-top: 3px; }
+
+    /* 3D Renderings Gallery */
+    .gallery-section {
+      margin-top: 28px;
+    }
+    .section-heading {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 18px;
+      font-weight: 700;
+      color: #fff;
+      margin-bottom: 14px;
+    }
+    .section-heading::before {
+      content: "";
+      width: 4px;
+      height: 18px;
+      background: var(--accent-gold);
+      border-radius: 2px;
+      display: inline-block;
+    }
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 16px;
+    }
+    .gallery-card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 12px;
+      overflow: hidden;
+      cursor: pointer;
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+    .gallery-card:hover {
+      transform: translateY(-3px);
+      border-color: var(--accent-gold);
+    }
+    .gallery-card img {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      object-fit: cover;
+      display: block;
+    }
+    .gallery-cap {
+      padding: 12px 14px;
+    }
+    .gallery-cap h3 { font-size: 14px; color: #fff; margin-bottom: 3px; }
+    .gallery-cap p { font-size: 12px; color: var(--text-sub); }
+
+    /* Lightbox */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.9);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      padding: 20px;
+      z-index: 999;
+    }
+    .lightbox.open { display: flex; }
+    .lightbox img {
+      max-width: 94vw;
+      max-height: 82vh;
+      border-radius: 10px;
+      border: 1px solid #334155;
+    }
+    .lightbox-cap {
+      color: #e2e8f0;
+      font-size: 14px;
+      margin-top: 12px;
+      text-align: center;
+    }
+    .lightbox-close {
+      position: absolute;
+      top: 18px;
+      right: 24px;
+      background: #1e293b;
+      color: #fff;
+      border: 1px solid #475569;
+      border-radius: 8px;
+      padding: 6px 14px;
+      font-size: 14px;
+      cursor: pointer;
+    }
+
+    footer {
+      border-top: 1px solid #1c202a;
+      padding: 28px 20px;
+      text-align: center;
+      color: #64748b;
+      font-size: 13px;
+    }
+    footer a { color: var(--text-sub); text-decoration: none; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <a href="../index.html" class="logo">LAIARC</a>
+    <nav>
+      <a href="../index.html">首頁</a>
+      <a href="https://www.laiarc.com" target="_blank" rel="noopener noreferrer">EN 主站</a>
+      <a href="https://shop.laiarc.com" target="_blank" rel="noopener noreferrer" class="shop-nav-btn">官方商城 SHOP ↗</a>
+      <a href="mailto:contact@laiarc.com">聯絡合作</a>
+    </nav>
+  </header>
+
+  <main class="page-wrap">
+    <div class="back-row">
+      <a href="../index.html" class="back-btn">← 返回 LAIARC 首頁</a>
+      <span style="font-size: 12px; color: var(--text-sub);">支援互動點擊查閱尺寸、英/公制實時換算、圖層疊加與 SVG 匯出</span>
+    </div>
+
+    <!-- Plan Header & Controls -->
+    <section class="plan-header">
+      <div class="title-group">
+        <h1>得州蒙哥馬利谷倉農舍 + 觀星閣樓套房</h1>
+        <span class="badge">Montgomery, TX · 互動平面圖</span>
+        <p class="subtitle">
+          總套內空調面積 <strong id="hdr-conditioned">2,060 sq ft</strong>（一層 <span id="hdr-f1">1,800 sq ft</span> + 閣樓 <span id="hdr-f2">260 sq ft</span>）· 3 室 + 觀星閣樓 / 3.5 衛 · 露天觀星露台 <strong id="hdr-terrace">105 sq ft</strong>
+        </p>
+      </div>
+
+      <div class="controls">
+        <div class="seg-group" role="group" aria-label="樓層切換">
+          <button id="floor-1" class="seg-btn" onclick="setFloor('ground')">一層平面 (1F)</button>
+          <button id="floor-2" class="seg-btn active" onclick="setFloor('loft')">二層觀星閣樓 (Loft)</button>
+        </div>
+
+        <div class="seg-group" role="group" aria-label="單位切換">
+          <button id="unit-imp" class="seg-btn active" onclick="setUnit('imperial')">英制 ft</button>
+          <button id="unit-met" class="seg-btn" onclick="setUnit('metric')">公制 m</button>
+        </div>
+
+        <button id="btn-furn" class="ctrl-btn" data-active="true" onclick="toggleLayer('furn')">家具家電</button>
+        <button id="btn-dims" class="ctrl-btn" data-active="true" onclick="toggleLayer('dims')">尺寸標註</button>
+        <button id="btn-struct" class="ctrl-btn" data-active="false" onclick="toggleLayer('struct')">屋面/雪松梁</button>
+        <button id="btn-flow" class="ctrl-btn" data-active="false" onclick="toggleLayer('flow')">動線與濕區</button>
+        <button class="ctrl-btn" onclick="downloadSVG()">匯出 SVG</button>
+      </div>
+    </section>
+
+    <!-- Blueprint + Sidebar -->
+    <section class="workspace-grid">
+      <div class="panel">
+        <div class="canvas-bar">
+          <div class="legend-row">
+            <span class="legend-item"><span class="swatch" style="background:#7d8e79;border:1px solid #4b5b48;"></span>鼠尾草綠定制櫃/中島</span>
+            <span class="legend-item"><span class="swatch" style="background:#b47b48;border:1px solid #6c3f1a;"></span>西部紅雪松柱/書桌/露台</span>
+            <span class="legend-item"><span class="swatch" style="background:#cbd5e1;border:1px solid #475569;"></span>家電與衛浴設備</span>
+            <span class="legend-item"><span class="swatch" style="background:#bae6fd;border:1px solid #0284c7;"></span>天窗/玻璃推拉門</span>
+          </div>
+          <div class="zoom-bar">
+            <button class="zoom-btn" onclick="adjustZoom(-0.15)">−</button>
+            <span id="zoom-label" class="zoom-readout">100%</span>
+            <button class="zoom-btn" onclick="adjustZoom(0.15)">+</button>
+            <button class="zoom-btn" onclick="resetZoom()">重置</button>
+          </div>
+        </div>
+
+        <div class="svg-viewport">
+          <div id="svg-wrapper">
+            <svg id="floorplan-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1320 860"></svg>
+          </div>
+        </div>
+
+        <div class="summary-strip">
+          <div class="sum-cell">
+            <div class="sum-label">一層套內面積 (1F Conditioned)</div>
+            <div class="sum-val" id="sum-f1">1,800 sq ft</div>
+          </div>
+          <div class="sum-cell">
+            <div class="sum-label">二層閣樓套內 (Loft Suite)</div>
+            <div class="sum-val" id="sum-f2">260 sq ft</div>
+          </div>
+          <div class="sum-cell">
+            <div class="sum-label">露天觀星小露台 (Stargazing Deck)</div>
+            <div class="sum-val" id="sum-deck">105 sq ft</div>
+          </div>
+          <div class="sum-cell">
+            <div class="sum-label">全屋總空調面積 (Total Living)</div>
+            <div class="sum-val" id="sum-total">2,060 sq ft</div>
+          </div>
+        </div>
+      </div>
+
+      <aside class="panel">
+        <div class="side-tabs">
+          <button id="tab-room" class="side-tab active" onclick="setSideTab('room')">空間與家具明細</button>
+          <button id="tab-appliances" class="side-tab" onclick="setSideTab('appliances')">全屋家電清單</button>
+        </div>
+        <div id="panel-room" class="side-body">
+          <div id="room-detail-card"></div>
+          <div class="pills-section">
+            <div class="pills-title" id="pills-heading">快速選擇空間</div>
+            <div id="room-pills" class="pills-wrap"></div>
+          </div>
+        </div>
+        <div id="panel-appliances" class="side-body hidden">
+          <div id="appliance-list"></div>
+        </div>
+      </aside>
+    </section>
+
+    <!-- 3D Renderings Gallery -->
+    <section class="gallery-section">
+      <h2 class="section-heading">配套寫實 3D 效果圖（點擊放大預覽）</h2>
+      <div class="gallery-grid">
+        <div class="gallery-card" onclick="openLightbox('../assets/montgomery-barndo/exterior-loft.jpg', '外觀升級版：鼠尾草綠板條掛板、啞光黑一體式屋面，車棚上方無痕嵌入老虎窗與雪松觀星露台')">
+          <img src="../assets/montgomery-barndo/exterior-loft.jpg" alt="帶觀星閣樓外觀 3D 效果圖" loading="lazy" />
+          <div class="gallery-cap">
+            <h3>外觀效果圖（含車棚上方觀星閣樓）</h3>
+            <p>一體式黑金屬直立鎖邊屋面無痕嵌入平坡老虎窗與雪松露台</p>
+          </div>
+        </div>
+
+        <div class="gallery-card" onclick="openLightbox('../assets/montgomery-barndo/loft-interior.jpg', '二層緊湊觀星閣樓套房：外露雪松桁架、老虎窗書桌、帶天窗浸泡浴缸衛浴、鼠尾草綠矮檐收納床位與露天星空露台')">
+          <img src="../assets/montgomery-barndo/loft-interior.jpg" alt="二層觀星閣樓室內 3D 效果圖" loading="lazy" />
+          <div class="gallery-cap">
+            <h3>二層觀星閣樓室內（床 + 書桌 + 天窗浴缸 + 星空露台）</h3>
+            <p>260 sq ft 緊湊實用套房，直通 105 sq ft 無頂松林觀星露台</p>
+          </div>
+        </div>
+
+        <div class="gallery-card" onclick="openLightbox('../assets/montgomery-barndo/great-room.jpg', '一層大客廳 Great Room：10 英尺層高雪松木假梁、微水泥壁爐、鼠尾草綠定制矮櫃與開放式廚房中島')">
+          <img src="../assets/montgomery-barndo/great-room.jpg" alt="一層大客廳室內 3D 效果圖" loading="lazy" />
+          <div class="gallery-cap">
+            <h3>一層大客廳 Great Room（10 ft 層高）</h3>
+            <p>西部紅雪松假梁與鼠尾草綠中島、壁爐定制櫃形成室內外色彩呼應</p>
+          </div>
+        </div>
+
+        <div class="gallery-card" onclick="openLightbox('../assets/montgomery-barndo/exterior-base.jpg', '單層基礎版外觀（1,800 sq ft）：一體式屋面貫通主體、雪松前門廊與開放式雙車棚')">
+          <img src="../assets/montgomery-barndo/exterior-base.jpg" alt="單層基礎版外觀 3D 效果圖" loading="lazy" />
+          <div class="gallery-cap">
+            <h3>單層標準版外觀（對照參考）</h3>
+            <p>1,800 sq ft 3 室 2.5 衛標準單層谷倉農舍立面比例</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="lightbox" class="lightbox" onclick="closeLightbox(event)">
+    <button class="lightbox-close" onclick="closeLightbox(event, true)">關閉 ✕</button>
+    <img id="lightbox-img" src="" alt="" />
+    <div id="lightbox-cap" class="lightbox-cap"></div>
+  </div>
+
+  <footer>
+    <p>© 2026 LAIARC. 版權所有 | <a href="https://www.laiarc.com" target="_blank" rel="noopener noreferrer">LAIARC 主站</a> | <a href="https://shop.laiarc.com" target="_blank" rel="noopener noreferrer" style="color: var(--accent-gold);">官方商城</a> | <a href="mailto:contact@laiarc.com">contact@laiarc.com</a></p>
+  </footer>
+
+  <script>
+    // Enable clean iframe embed mode when loaded with ?embed=1 (e.g. inside Google Sites)
+    if (new URLSearchParams(window.location.search).get('embed') === '1') {
+      document.body.classList.add('embed-mode');
+    }
+
+    const S = 14;
+    const OX = 88;
+    const OY = 86;
+
+    const fx = (x) => OX + x * S;
+    const fy = (y) => OY + (40 - y) * S;
+    const fw = (w) => w * S;
+    const fh = (h) => h * S;
+
+    let currentFloor = 'loft';
+    let currentUnit = 'imperial';
+    let selectedRoomId = 'loft_main';
+    let zoomLevel = 1.0;
+    const layers = { furn: true, dims: true, struct: false, flow: false };
+
+    function fmtLen(ft) {
+      if (currentUnit === 'imperial') {
+        const whole = Math.floor(ft);
+        const inches = Math.round((ft - whole) * 12);
+        if (inches === 12) return `${whole + 1}'-0"`;
+        return `${whole}'-${inches}"`;
+      }
+      return `${(ft * 0.3048).toFixed(2)} m`;
+    }
+
+    function fmtArea(sqft) {
+      if (currentUnit === 'imperial') return `${sqft.toLocaleString('en-US')} sq ft`;
+      return `${(sqft * 0.092903).toFixed(1)} m²`;
+    }
+
+    const GROUND_ROOMS = [
+      {
+        id: 'great_room', floor: 'ground', name: '大客廳 · 開放式客餐廚', en: 'Great Room (Living / Dining / Kitchen)',
+        rect: [15, 0, 40.5, 30], w: 25.5, d: 30, area: 765,
+        ceiling: '10 ft (3.05 m) 平頂 + 4道西部紅雪松假梁',
+        furniture: [
+          '燕麥色亞麻 L 型轉角沙發（10\'×7\'）+ 干邑色真皮單人椅',
+          '實木白橡木茶几 + 8\'×10\' 編織麻毛地毯',
+          '通頂微水泥質感壁爐 + 懸浮雪松木壁爐架 + 線性燃氣壁爐',
+          '壁爐兩側定制鼠尾草綠矮櫃 + 懸浮雪松木層板',
+          '6–8 人位實木餐桌配 6 張餐椅 + 11\' 石英石中島配 4 吧椅'
+        ],
+        appliances: [
+          '36" 嵌入式六頭燃氣灶/烤箱 + 灰泥雪松木抽油煙機',
+          '36" 零嵌雙開門法式冰箱 + 中島主水槽 + 隱藏垃圾抽屜',
+          '後窗下 24" 洗碗機 + 副備餐水槽 + 嵌入式抽屜微波爐'
+        ],
+        note: '新增閣樓位於東側車棚上方，大客廳完全保留原有 10 英尺層高與 4 道雪松木假梁，不受樓梯或結構柱干擾。'
+      },
+      {
+        id: 'primary_bed', floor: 'ground', name: '主臥', en: 'Primary Bedroom',
+        rect: [0, 15.5, 15, 30], w: 15, d: 14.5, area: 217.5, ceiling: '10 ft (3.05 m) 平頂',
+        furniture: ['King Size 大床（6\'-4"×6\'-8"）+ 雙床頭櫃', '東側斗櫃 / 電視壁掛區 + 北窗下閱讀單椅'],
+        appliances: ['65" 智慧電視暗裝線管 + 56" 啞光黑直流吊扇燈'],
+        note: '安靜面向北側松林，分體式主臥布局保證充分私密性。'
+      },
+      {
+        id: 'primary_bath', floor: 'ground', name: '主衛（4件套）', en: 'Primary Bathroom',
+        rect: [0, 0, 10, 15.5], w: 10, d: 15.5, area: 155, ceiling: '10 ft (3.05 m)',
+        furniture: ['7\'-6" 雙台盆浴室櫃 + 布草高櫃 + 獨立馬桶間'],
+        appliances: ['66" 獨立浸泡浴缸 + 無框玻璃步入式淋浴房 + 靜音排風扇'],
+        note: '浴缸居中於前立面成對窗下，洗浴後直通步入式衣帽間。'
+      },
+      {
+        id: 'primary_wic', floor: 'ground', name: '主臥衣帽間', en: 'Primary Walk-In Closet',
+        rect: [10, 0, 15, 15.5], w: 5, d: 15.5, area: 77.5, ceiling: '10 ft (3.05 m)',
+        furniture: ['L 型雙層實木掛衣區 + 抽屜鞋櫃 + 全身鏡'],
+        appliances: ['人體感應線性 LED 照明'],
+        note: '充分利用 10 英尺層高做三層立體換季收納。'
+      },
+      {
+        id: 'bed_2', floor: 'ground', name: '次臥 2', en: 'Bedroom 2',
+        rect: [49, 0, 60, 11], w: 11, d: 11, area: 121, ceiling: '10 ft (3.05 m)',
+        furniture: ['Queen 雙人床 + 雙床頭櫃 + 窗下書桌 + 嵌入式衣櫃'],
+        appliances: ['52" 啞光黑現代吊扇燈'],
+        note: '朝向南側前院，採光通透。'
+      },
+      {
+        id: 'bed_3', floor: 'ground', name: '次臥 3', en: 'Bedroom 3',
+        rect: [49, 19, 60, 30], w: 11, d: 11, area: 121, ceiling: '10 ft (3.05 m)',
+        furniture: ['Full/Queen 雙人床 + 辦公桌 + 步入式衣帽間'],
+        appliances: ['52" 靜音吊扇燈 + 千兆網口預留'],
+        note: '面向北側安靜松林，適合兒童房或客房。'
+      },
+      {
+        id: 'mud_laundry', floor: 'ground', name: '洗衣房 · 玄關 & 閣樓樓梯', en: 'Mudroom, Laundry & Loft Stair',
+        rect: [49, 11, 60, 19], w: 11, d: 8, area: 88, ceiling: '10 ft (3.05 m) · 南側設直跑樓梯通往二層閣樓',
+        furniture: [
+          '南側緊湊直跑鋼木樓梯（寬 3\'-0"，15 級踏步 UP → 東側二層閣樓）',
+          '樓梯高段下方（淨高 5\'–9\'）巧妙內嵌 6\' 雪松木換鞋卡座與掛衣鉤',
+          '北側疊衣檯面與頂部收納吊櫃'
+        ],
+        appliances: ['並排 27" 滾筒洗衣機 + 烘乾機（北牆布置）', '嵌入式不鏽鋼洗衣池（Utility Sink）'],
+        note: '將通往二層觀星閣樓的直跑樓梯緊湊整合在玄關南側，梯下做換鞋收納，零浪費且完全不侵佔一層客廳與臥室。'
+      },
+      {
+        id: 'pantry', floor: 'ground', name: '步入式食品儲藏間', en: 'Walk-In Pantry',
+        rect: [40.5, 10, 45.5, 17], w: 5, d: 7, area: 35, ceiling: '10 ft (3.05 m)',
+        furniture: ['U 型 16" 深實木擱板 + 小家電操作台'],
+        appliances: ['20A 專用小家電插座'],
+        note: '緊貼廚房後牆並正對車棚玄關，卸載採購物資僅需 3 步。'
+      },
+      {
+        id: 'bath_2', floor: 'ground', name: '次衛（全衛）', en: 'Full Bath 2',
+        rect: [40.5, 21.5, 45.5, 30], w: 5, d: 8.5, area: 42.5, ceiling: '10 ft (3.05 m)',
+        furniture: ['36" 單台盆浴室櫃 + 鏡櫃'],
+        appliances: ['60"×30" 浴缸淋浴組合 + 馬桶 + 排風扇'],
+        note: '北牆設自然採光通風窗，服務次臥 2 與次臥 3。'
+      },
+      {
+        id: 'powder', floor: 'ground', name: '客衛（0.5 衛）', en: 'Half Bath / Powder Room',
+        rect: [40.5, 0, 46.5, 6.5], w: 6, d: 6.5, area: 39, ceiling: '10 ft (3.05 m)',
+        furniture: ['30" 懸空木質洗手台 + 圓形黑框鏡'],
+        appliances: ['節水馬桶 + 靜音排風扇'],
+        note: '緊鄰大客廳與餐廳入口，賓客使用不打擾臥室區。'
+      },
+      {
+        id: 'mech', floor: 'ground', name: '設備間（空調/熱水器）', en: 'HVAC & Mechanical Closet',
+        rect: [40.5, 17, 45.5, 21.5], w: 5, d: 4.5, area: 22.5, ceiling: '10 ft (3.05 m)',
+        furniture: ['側向布草擱架'],
+        appliances: ['4 噸雙溫區變頻中央空調主機（兼顧二層閣樓獨立溫區）+ 即熱熱水器'],
+        note: '處於全屋濕區核心，同時透過樓板桁架空腔就近為二層閣樓衛浴提供給排水與風道。'
+      },
+      {
+        id: 'carport', floor: 'ground', name: '開放式雙車棚（上方承托閣樓）', en: 'Open-Air 2-Car Carport (Below Loft)',
+        rect: [60, 0, 82, 30], w: 22, d: 30, area: 660, ceiling: '10 ft 西部紅雪松企口板吊頂',
+        furniture: ['後側 8\' 工具工作台 + 8×8 雪松木結構承重方柱與斜撐'],
+        appliances: ['50A 電動車充電接口 + 6 盞 2700K 嵌入式防水筒燈'],
+        note: '採用閣樓專用工程桁架（Attic Trusses），在不抬高屋脊的前提下於車棚上方無縫創造出二層觀星閣樓。'
+      },
+      {
+        id: 'front_porch', floor: 'ground', name: '前門廊', en: 'Covered Front Porch',
+        rect: [4.5, -8, 47, 0], w: 42.5, d: 8, area: 340, ceiling: '西部紅雪松企口板吊頂',
+        furniture: ['雙人實木搖椅 + 邊几 + 戶外休閒長椅'],
+        appliances: ['啞光黑上下打光戶外壁燈 + 門廊筒燈'],
+        note: '保持原外觀效果圖的 4 跨雪松木柱比例。'
+      },
+      {
+        id: 'back_porch', floor: 'ground', name: '後院有頂休閒露台', en: 'Covered Back Porch',
+        rect: [15, 30, 40.5, 40], w: 25.5, d: 10, area: 255, ceiling: '西部紅雪松企口板吊頂 + 戶外吊扇',
+        furniture: ['6 人位戶外餐桌椅 + 雙人藤椅'],
+        appliances: ['嵌入式不鏽鋼 BBQ 燃氣燒烤台 + 56" 戶外吊扇'],
+        note: '與大客廳 12 英尺推拉門直接連通。'
+      }
+    ];
+
+    const LOFT_ROOMS = [
+      {
+        id: 'loft_main', floor: 'loft', name: '閣樓睡眠區（Queen 床 + 矮檐收納）', en: 'Loft Sleeping Nook',
+        rect: [62.5, 7.5, 74.5, 16.5], w: 12.0, d: 9.0, area: 108,
+        ceiling: '9\'-6" 坡屋頂白漆企口板 + 外露雪松木人字桁架',
+        furniture: [
+          'Queen Size 實木床（5\'-0"×6\'-8"）緊貼南側低檐布置，釋放中央通行空間',
+          '床頭左右對稱定制鼠尾草綠矮檐衣櫃 + 內嵌床頭置物壁龕',
+          '床尾寬闊通道直對東側 9 英尺黑框玻璃推拉門與星空露台'
+        ],
+        appliances: ['雙側啞光黑壁掛式閱讀燈（帶 USB-C 快充口）', '屋脊隱藏式 2700K 暖光洗牆燈帶 + 獨立溫控空調風口'],
+        note: '嚴格延續一層「暖白 + 西部紅雪松 + 鼠尾草綠 + 啞光黑」美學，巧妙利用斜頂低檐做滿牆定制衣櫃與壁龕。'
+      },
+      {
+        id: 'loft_study', floor: 'loft', name: '閣樓學習與工作區（老虎窗採光）', en: 'Loft Study & Work Desk Nook',
+        rect: [59.5, 16.5, 66.5, 22.5], w: 7.0, d: 6.0, area: 42,
+        ceiling: '8\'-2" 平坡老虎窗（Shed Dormer）充足淨高',
+        furniture: ['6\'-0" 寬定制西部紅雪松實木工作台（帶雙側文件抽屜）', '3 層懸浮雪松木書架 + 干邑色皮革辦公椅'],
+        appliances: ['桌面隱藏式排插（AC + USB-C）與千兆有線網口', '啞光黑/黃銅護眼工作檯燈'],
+        note: '置於北側老虎窗正下方，兼具完整站立淨高與均勻無眩光的北向自然光線，是安靜獨立的居家辦公角落。'
+      },
+      {
+        id: 'loft_bath', floor: 'loft', name: '閣樓獨立衛浴（含天窗浸泡浴缸）', en: 'Loft Compact Full Bath w/ Soaking Tub',
+        rect: [66.5, 16.5, 74.5, 22.5], w: 8.0, d: 6.0, area: 48,
+        ceiling: '坡頂內嵌觀星斜天窗（Skylight）+ 老虎窗淨高',
+        furniture: ['啞光黑細框玻璃口袋推拉門（零開門佔地）', '30" 緊湊型鼠尾草綠定制洗手台 + 圓形黑框鏡'],
+        appliances: ['60" 獨立式深泡浴缸，正上方開可開啟式坡頂觀星斜天窗', '啞光黑入牆式浴缸龍頭 + 手持花灑 + 節水馬桶 + 靜音排風扇'],
+        note: '僅用 8\'×6\'（4.5 m²）即可容納獨立深泡浴缸、洗手台與馬桶三大功能，實現「邊泡澡邊看星空」體驗。'
+      },
+      {
+        id: 'loft_stair', floor: 'loft', name: '樓梯到達廳 & 矮檐儲物', en: 'Stair Landing & Eaves Storage',
+        rect: [56.5, 7.5, 62.5, 16.5], w: 6.0, d: 9.0, area: 62,
+        ceiling: '坡屋頂挑高淨空（滿足 ≥ 6\'-8" 規範淨高）',
+        furniture: ['啞光黑細鋼條極簡安全護欄', '南側低檐內嵌行李/換季儲物暗櫃（3\'×6\'）'],
+        appliances: ['人體感應樓梯踏步暖光夜燈（2700K）'],
+        note: '從一層洗衣玄關順暢上行至二層中央屋脊高點區域，進出完全不碰頭。'
+      },
+      {
+        id: 'loft_terrace', floor: 'loft', name: '露天觀星小露台（屋面內嵌退台）', en: 'Open-Sky Stargazing Terrace',
+        rect: [74.5, 8.0, 82.0, 22.0], w: 7.5, d: 14.0, area: 105,
+        ceiling: '完全露天無頂（Open-to-Sky 屋面切口，零遮擋觀星視野）',
+        furniture: ['防腐西部紅雪松實木甲板地板（下方 TPO 防水與隱形排水）', '2 張可調角度戶外觀星躺椅 + 雪松木邊几 + 黑鋼拉索護欄'],
+        appliances: ['天文望遠鏡專屬觀測點位 + 戶外防雨插座', '符合暗夜保護標準的 2200K 超暖低位踏步微光照明'],
+        note: '嚴格嵌入原建築東側車棚上方坡屋面輪廓內，從外部看與黑金屬屋頂嚴絲合縫；仰望即為無遮擋的松林星空。'
+      }
+    ];
+
+    const APPLIANCE_SCHEDULE = [
+      { code: 'L-B1', name: '60" 獨立浸泡浴缸 + 觀星斜天窗', loc: '二層閣樓衛浴', spec: '配啞光黑入牆龍頭及手持花灑，天窗帶電動遮光簾' },
+      { code: 'L-S1', name: '暗夜級 2200K 低位觀星地腳燈', loc: '二層觀星露台', spec: '防眩光下照，配防雨戶外插座支援天文望遠鏡供電' },
+      { code: 'L-W1', name: '書桌隱藏電源 + 千兆有線網路', loc: '二層工作台', spec: '獨立雙溫區空調送風，安靜高效居家辦公' },
+      { code: 'K1', name: '36" 六頭燃氣灶 + 烤箱', loc: '一層開放廚房', spec: '不鏽鋼專業級，配灰泥雪松木定制油煙機' },
+      { code: 'K2', name: '36" 雙開門法式冰箱', loc: '一層開放廚房', spec: '零嵌平嵌深度（Counter-Depth），帶製冰機' },
+      { code: 'K3', name: '24" 全嵌式洗碗機 + 微波抽屜', loc: '一層開放廚房', spec: '靜音不鏽鋼內膽，緊鄰後窗備餐區' },
+      { code: 'W1', name: '27" 滾筒洗衣機 + 烘乾機', loc: '一層洗衣玄關', spec: '並排布置於北牆，避讓南側閣樓直跑樓梯' },
+      { code: 'M1', name: '4 噸雙溫區中央空調 + 熱水器', loc: '一層設備間', spec: '1F 與 Loft 獨立溫控，樓板空腔走管' },
+      { code: 'G1', name: '60" 現代線性壁爐', loc: '一層大客廳', spec: '微水泥通頂煙囪 + 懸浮雪松木壁爐架' },
+      { code: 'O1', name: '戶外 BBQ 燒烤台 + 50A 車棚電樁', loc: '後露台 / 車棚', spec: '天然氣直連燒烤爐 + NEMA 14-50 EV 預留' }
+    ];
+
+    // =========================================================================
+    // SVG RENDERER
+    // =========================================================================
+    const NS = 'http://www.w3.org/2000/svg';
+    function el(tag, attrs = {}, parent = null) {
+      const node = document.createElementNS(NS, tag);
+      for (const [k, v] of Object.entries(attrs)) node.setAttribute(k, String(v));
+      if (parent) parent.appendChild(node);
+      return node;
+    }
+
+    function addText(parent, x, y, text, attrs = {}) {
+      const t = el('text', {
+        x, y, 'text-anchor': 'middle', 'dominant-baseline': 'middle',
+        'font-family': 'system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif',
+        ...attrs
+      }, parent);
+      t.textContent = text;
+      return t;
+    }
+
+    function rectFt(parent, x, y, w, h, attrs = {}) {
+      return el('rect', { x: fx(x), y: fy(y + h), width: fw(w), height: fh(h), ...attrs }, parent);
+    }
+
+    function lineFt(parent, x1, y1, x2, y2, attrs = {}) {
+      return el('line', { x1: fx(x1), y1: fy(y1), x2: fx(x2), y2: fy(y2), ...attrs }, parent);
+    }
+
+    function drawDoor(parent, hx, hy, r, closedDeg, openDeg, isExterior = false) {
+      const g = el('g', {}, parent);
+      const rad = (d) => (d * Math.PI) / 180;
+      const x1 = fx(hx), y1 = fy(hy);
+      const cx = fx(hx + r * Math.cos(rad(closedDeg)));
+      const cy = fy(hy + r * Math.sin(rad(closedDeg)));
+      const ox = fx(hx + r * Math.cos(rad(openDeg)));
+      const oy = fy(hy + r * Math.sin(rad(openDeg)));
+      el('line', { x1, y1, x2: cx, y2: cy, stroke: '#faf8f4', 'stroke-width': isExterior ? 9 : 6 }, g);
+      el('line', { x1, y1, x2: ox, y2: oy, stroke: isExterior ? '#9a6337' : '#334155', 'stroke-width': isExterior ? 3.2 : 2.2, 'stroke-linecap': 'round' }, g);
+      let diff = ((openDeg - closedDeg) % 360 + 360) % 360;
+      const sweep = diff <= 180 ? 0 : 1;
+      el('path', { d: `M ${cx} ${cy} A ${r * S} ${r * S} 0 0 ${sweep} ${ox} ${oy}`, fill: 'none', stroke: '#64748b', 'stroke-width': 1, 'stroke-dasharray': '3,2' }, g);
+    }
+
+    function drawPocketDoor(parent, x1, y1, x2, y2, accent = '#475569') {
+      lineFt(parent, x1, y1, x2, y2, { stroke: '#faf8f4', 'stroke-width': 6 });
+      lineFt(parent, x1, y1, x2, y2, { stroke: accent, 'stroke-width': 2.4, 'stroke-dasharray': '6,3' });
+    }
+
+    function drawWindow(parent, x1, y1, x2, y2, thickness = 7) {
+      const g = el('g', {}, parent);
+      lineFt(g, x1, y1, x2, y2, { stroke: '#ffffff', 'stroke-width': thickness });
+      lineFt(g, x1, y1, x2, y2, { stroke: '#1e293b', 'stroke-width': thickness + 1.5, 'stroke-linecap': 'butt' });
+      lineFt(g, x1, y1, x2, y2, { stroke: '#e0f2fe', 'stroke-width': thickness - 2.5 });
+      lineFt(g, x1, y1, x2, y2, { stroke: '#0f172a', 'stroke-width': 1.2 });
+    }
+
+    function drawDimH(parent, x1, x2, y, label, tickDir = 1) {
+      const g = el('g', { stroke: '#475569', 'stroke-width': 1 }, parent);
+      lineFt(g, x1, y, x2, y);
+      lineFt(g, x1, y - 0.55 * tickDir, x1, y + 0.55 * tickDir);
+      lineFt(g, x2, y - 0.55 * tickDir, x2, y + 0.55 * tickDir);
+      const t = 4;
+      [fx(x1), fx(x2)].forEach(px => {
+        const py = fy(y);
+        el('line', { x1: px - t, y1: py + t, x2: px + t, y2: py - t, stroke: '#334155', 'stroke-width': 1.4 }, g);
+      });
+      const mx = fx((x1 + x2) / 2), my = fy(y);
+      const bw = Math.max(60, label.length * 9 + 14);
+      el('rect', { x: mx - bw / 2, y: my - 8, width: bw, height: 16, fill: '#faf8f4', rx: 2, stroke: 'none' }, g);
+      addText(g, mx, my, label, { 'font-size': 12, fill: '#1e293b', 'font-weight': 600, stroke: 'none' });
+    }
+
+    function drawDimV(parent, x, y1, y2, label) {
+      const g = el('g', { stroke: '#475569', 'stroke-width': 1 }, parent);
+      lineFt(g, x, y1, x, y2);
+      lineFt(g, x - 0.55, y1, x + 0.55, y1);
+      lineFt(g, x - 0.55, y2, x + 0.55, y2);
+      const t = 4;
+      [fy(y1), fy(y2)].forEach(py => {
+        const px = fx(x);
+        el('line', { x1: px - t, y1: py + t, x2: px + t, y2: py - t, stroke: '#334155', 'stroke-width': 1.4 }, g);
+      });
+      const mx = fx(x), my = fy((y1 + y2) / 2);
+      el('rect', { x: mx - 30, y: my - 9, width: 60, height: 18, fill: '#faf8f4', rx: 2, stroke: 'none' }, g);
+      addText(g, mx, my, label, { 'font-size': 12, fill: '#1e293b', 'font-weight': 600, stroke: 'none' });
+    }
+
+    function drawStairRun(parent, xStart, xEnd, yBot, yTop, directionText) {
+      const g = el('g', {}, parent);
+      rectFt(g, xStart, yBot, xEnd - xStart, yTop - yBot, { fill: '#f3ece0', stroke: '#475569', 'stroke-width': 1.5 });
+      const steps = 14, stepW = (xEnd - xStart) / steps;
+      for (let i = 1; i < steps; i++) lineFt(g, xStart + i * stepW, yBot, xStart + i * stepW, yTop, { stroke: '#94a3b8', 'stroke-width': 1 });
+      const midY = (yBot + yTop) / 2;
+      lineFt(g, xStart + 0.8, midY, xEnd - 0.8, midY, { stroke: '#0f172a', 'stroke-width': 1.6, 'marker-end': 'url(#arrow-stair)' });
+      const mx = fx((xStart + xEnd) / 2), my = fy(midY);
+      el('rect', { x: mx - 38, y: my - 9, width: 76, height: 18, fill: '#f3ece0', 'fill-opacity': 0.92, rx: 3 }, g);
+      addText(g, mx, my, directionText, { 'font-size': 12, fill: '#0f172a', 'font-weight': 700 });
+    }
+
+    function drawBed(parent, x, y, w, h, headSide = 'west') {
+      const g = el('g', {}, parent);
+      rectFt(g, x, y, w, h, { fill: '#ffffff', stroke: '#64748b', 'stroke-width': 1.3, rx: 3 });
+      if (headSide === 'west') {
+        rectFt(g, x + 2.0, y + 0.15, w - 2.15, h - 0.3, { fill: '#f1ece4', stroke: '#94a3b8', 'stroke-width': 0.9, rx: 2 });
+        rectFt(g, x + 0.3, y + 0.4, 1.3, h / 2 - 0.6, { fill: '#ffffff', stroke: '#94a3b8', 'stroke-width': 1, rx: 3 });
+        rectFt(g, x + 0.3, y + h / 2 + 0.2, 1.3, h / 2 - 0.6, { fill: '#ffffff', stroke: '#94a3b8', 'stroke-width': 1, rx: 3 });
+      } else if (headSide === 'east') {
+        rectFt(g, x + 0.15, y + 0.15, w - 2.15, h - 0.3, { fill: '#f1ece4', stroke: '#94a3b8', 'stroke-width': 0.9, rx: 2 });
+        rectFt(g, x + w - 1.6, y + 0.4, 1.3, h / 2 - 0.6, { fill: '#ffffff', stroke: '#94a3b8', 'stroke-width': 1, rx: 3 });
+        rectFt(g, x + w - 1.6, y + h / 2 + 0.2, 1.3, h / 2 - 0.6, { fill: '#ffffff', stroke: '#94a3b8', 'stroke-width': 1, rx: 3 });
+      } else if (headSide === 'south') {
+        rectFt(g, x + 0.15, y + 2.0, w - 0.3, h - 2.15, { fill: '#f1ece4', stroke: '#94a3b8', 'stroke-width': 0.9, rx: 2 });
+        rectFt(g, x + 0.35, y + 0.3, w / 2 - 0.55, 1.3, { fill: '#ffffff', stroke: '#94a3b8', 'stroke-width': 1, rx: 3 });
+        rectFt(g, x + w / 2 + 0.2, y + 0.3, w / 2 - 0.55, 1.3, { fill: '#ffffff', stroke: '#94a3b8', 'stroke-width': 1, rx: 3 });
+      }
+    }
+
+    function drawToilet(parent, cx, cy, dir = 'east') {
+      const g = el('g', {}, parent);
+      const px = fx(cx), py = fy(cy);
+      if (dir === 'east') {
+        el('rect', { x: px - 13, y: py - 9, width: 7, height: 18, fill: '#f8fafc', stroke: '#475569', 'stroke-width': 1.1, rx: 1.5 }, g);
+        el('ellipse', { cx: px + 2, cy: py, rx: 9, ry: 7, fill: '#ffffff', stroke: '#475569', 'stroke-width': 1.1 }, g);
+      } else if (dir === 'west') {
+        el('rect', { x: px + 6, y: py - 9, width: 7, height: 18, fill: '#f8fafc', stroke: '#475569', 'stroke-width': 1.1, rx: 1.5 }, g);
+        el('ellipse', { cx: px - 2, cy: py, rx: 9, ry: 7, fill: '#ffffff', stroke: '#475569', 'stroke-width': 1.1 }, g);
+      } else if (dir === 'north') {
+        el('rect', { x: px - 9, y: py + 6, width: 18, height: 7, fill: '#f8fafc', stroke: '#475569', 'stroke-width': 1.1, rx: 1.5 }, g);
+        el('ellipse', { cx: px, cy: py - 2, rx: 7, ry: 9, fill: '#ffffff', stroke: '#475569', 'stroke-width': 1.1 }, g);
+      }
+    }
+
+    function drawSink(parent, cx, cy, rw = 1.5, rh = 1.1) {
+      el('rect', { x: fx(cx - rw / 2), y: fy(cy + rh / 2), width: fw(rw), height: fh(rh), fill: '#ffffff', stroke: '#475569', 'stroke-width': 1.1, rx: 4 }, parent);
+      el('circle', { cx: fx(cx), cy: fy(cy), r: 2, fill: '#64748b' }, parent);
+    }
+
+    function drawCar(parent, x, y, w, h, label, isTruck = false) {
+      const g = el('g', {}, parent);
+      rectFt(g, x, y, w, h, { fill: '#e2e8f0', stroke: '#475569', 'stroke-width': 1.3, rx: 7 });
+      if (isTruck) {
+        rectFt(g, x + 0.5, y + 4.8, w - 1.0, 5.2, { fill: '#cbd5e1', stroke: '#64748b', 'stroke-width': 1, rx: 3 });
+        rectFt(g, x + 0.5, y + 10.6, w - 1.0, h - 11.4, { fill: '#d8dee6', stroke: '#64748b', 'stroke-width': 1, rx: 2 });
+      } else {
+        rectFt(g, x + 0.6, y + 3.8, w - 1.2, h - 6.5, { fill: '#cbd5e1', stroke: '#64748b', 'stroke-width': 1, rx: 4 });
+      }
+      addText(g, fx(x + w / 2), fy(y + h / 2), label, { 'font-size': 12, fill: '#334155', 'font-weight': 500 });
+    }
+
+    function estTextWidth(str, fs) {
+      let w = 0;
+      for (const ch of str) w += /[\u4e00-\u9fff]/.test(ch) ? fs * 1.05 : fs * 0.58;
+      return w;
+    }
+
+    function drawLabelPill(g, xFt, yFt, zh, subStr = '') {
+      const px = fx(xFt), py = fy(yFt);
+      const txtW = Math.max(estTextWidth(zh, 12.5), estTextWidth(subStr, 12)) + 14;
+      el('rect', { x: px - txtW / 2, y: py - 10, width: txtW, height: subStr ? 33 : 20, fill: '#faf8f4', 'fill-opacity': 0.9, rx: 4 }, g);
+      addText(g, px, py, zh, { 'font-size': 12.5, fill: '#0f172a', 'font-weight': 700 });
+      if (subStr) addText(g, px, py + 15, subStr, { 'font-size': 12, fill: '#475569', 'font-weight': 500 });
+    }
+
+    function initDefs(svg) {
+      const defs = el('defs', {}, svg);
+      const woodPat = el('pattern', { id: 'pat-wood', width: 28, height: 14, patternUnits: 'userSpaceOnUse' }, defs);
+      el('rect', { width: 28, height: 14, fill: '#f6efe4' }, woodPat);
+      el('path', { d: 'M0 0 L28 0 M0 7 L28 7', stroke: '#e8dccb', 'stroke-width': 0.7 }, woodPat);
+
+      const cedarDeckPat = el('pattern', { id: 'pat-cedar-deck', width: 10, height: 28, patternUnits: 'userSpaceOnUse' }, defs);
+      el('rect', { width: 10, height: 28, fill: '#dfbe96' }, cedarDeckPat);
+      el('path', { d: 'M0 0 L0 28 M5 0 L5 28', stroke: '#c59d6d', 'stroke-width': 0.9 }, cedarDeckPat);
+
+      const tilePat = el('pattern', { id: 'pat-tile', width: 14, height: 14, patternUnits: 'userSpaceOnUse' }, defs);
+      el('rect', { width: 14, height: 14, fill: '#edf1f2' }, tilePat);
+      el('path', { d: 'M14 0 L0 0 0 14', fill: 'none', stroke: '#dce3e6', 'stroke-width': 0.7 }, tilePat);
+
+      const concPat = el('pattern', { id: 'pat-conc', width: 42, height: 42, patternUnits: 'userSpaceOnUse' }, defs);
+      el('rect', { width: 42, height: 42, fill: '#ecebe7' }, concPat);
+      el('path', { d: 'M42 0 L0 0 0 42', fill: 'none', stroke: '#dfddd6', 'stroke-width': 0.8 }, concPat);
+
+      const roofPat = el('pattern', { id: 'pat-roof', width: 16, height: 16, patternUnits: 'userSpaceOnUse' }, defs);
+      el('rect', { width: 16, height: 16, fill: '#e5e7eb' }, roofPat);
+      el('path', { d: 'M0 0 L0 16 M8 0 L8 16', stroke: '#cbd5e1', 'stroke-width': 1 }, roofPat);
+
+      const eavePat = el('pattern', { id: 'pat-eave', width: 10, height: 10, patternUnits: 'userSpaceOnUse', patternTransform: 'rotate(45)' }, defs);
+      el('rect', { width: 10, height: 10, fill: '#ecebe7' }, eavePat);
+      el('line', { x1: 0, y1: 0, x2: 0, y2: 10, stroke: '#cbd5e1', 'stroke-width': 1.2 }, eavePat);
+
+      const arrowFlow = el('marker', { id: 'arrow-flow', viewBox: '0 0 10 10', refX: 8, refY: 5, markerWidth: 6, markerHeight: 6, orient: 'auto-start-reverse' }, defs);
+      el('path', { d: 'M 0 1 L 10 5 L 0 9 z', fill: '#0284c7' }, arrowFlow);
+
+      const arrowStair = el('marker', { id: 'arrow-stair', viewBox: '0 0 10 10', refX: 8, refY: 5, markerWidth: 6, markerHeight: 6, orient: 'auto' }, defs);
+      el('path', { d: 'M 0 1 L 10 5 L 0 9 z', fill: '#0f172a' }, arrowStair);
+    }
+
+    function renderSVG() {
+      const svg = document.getElementById('floorplan-svg');
+      svg.innerHTML = '';
+      initDefs(svg);
+      el('rect', { x: 0, y: 0, width: 1320, height: 860, fill: '#faf8f4' }, svg);
+      if (currentFloor === 'ground') renderGroundFloor(svg);
+      else renderLoftFloor(svg);
+      drawCompassAndScale(svg);
+    }
+
+    function renderGroundFloor(svg) {
+      const gFloors = el('g', {}, svg);
+      rectFt(gFloors, 60, 0, 22, 30, { fill: 'url(#pat-conc)', stroke: '#cbd5e1', 'stroke-width': 1 });
+      rectFt(gFloors, 4.5, -8, 42.5, 8, { fill: 'url(#pat-conc)', stroke: '#cbd5e1', 'stroke-width': 1 });
+      rectFt(gFloors, 15, 30, 25.5, 10, { fill: 'url(#pat-conc)', stroke: '#cbd5e1', 'stroke-width': 1 });
+      rectFt(gFloors, 23, -9.6, 5, 1.6, { fill: '#e6e4de', stroke: '#d6d3cb', 'stroke-width': 1 });
+      rectFt(gFloors, 60, -9.6, 22, 9.6, { fill: '#e6e4de', stroke: '#d6d3cb', 'stroke-width': 1 });
+
+      rectFt(gFloors, 0, 0, 60, 30, { fill: 'url(#pat-wood)' });
+      rectFt(gFloors, 0, 0, 10, 15.5, { fill: 'url(#pat-tile)' });
+      rectFt(gFloors, 40.5, 0, 6, 6.5, { fill: 'url(#pat-tile)' });
+      rectFt(gFloors, 40.5, 21.5, 5, 8.5, { fill: 'url(#pat-tile)' });
+      rectFt(gFloors, 49, 11, 11, 8, { fill: 'url(#pat-tile)' });
+      rectFt(gFloors, 40.5, 17, 5, 4.5, { fill: '#e7e5e4' });
+      rectFt(gFloors, 40.5, 10, 5, 7, { fill: '#f4efe6' });
+      rectFt(gFloors, 0, 15.5, 15, 14.5, { fill: '#f8f2e9' });
+      rectFt(gFloors, 49, 0, 11, 11, { fill: '#f8f2e9' });
+      rectFt(gFloors, 49, 19, 11, 11, { fill: '#f8f2e9' });
+
+      const gHits = el('g', {}, svg);
+      GROUND_ROOMS.forEach(rm => {
+        const [x0, y0, x1, y1] = rm.rect;
+        const isSel = rm.id === selectedRoomId;
+        const r = rectFt(gHits, x0, y0, x1 - x0, y1 - y0, {
+          fill: '#5e765a', 'fill-opacity': isSel ? 0.16 : 0,
+          stroke: isSel ? '#4b6347' : 'none', 'stroke-width': isSel ? 2.5 : 0,
+          class: `room-hit ${isSel ? 'active' : ''}`
+        });
+        r.addEventListener('click', () => selectRoom(rm.id));
+      });
+
+      const g = el('g', { display: layers.furn ? 'inline' : 'none' }, svg);
+      rectFt(g, 18.0, 12.0, 8.6, 10.6, { fill: '#ebe4d6', stroke: '#c8bca6', 'stroke-width': 1.2, 'stroke-dasharray': '4,2', rx: 2 });
+      rectFt(g, 15.0, 14.5, 1.8, 5.5, { fill: '#f5f2eb', stroke: '#475569', 'stroke-width': 1.4 });
+      rectFt(g, 16.0, 15.6, 0.7, 3.3, { fill: '#1e293b', stroke: '#0f172a', 'stroke-width': 1 });
+      lineFt(g, 16.9, 14.8, 16.9, 19.7, { stroke: '#a96f3e', 'stroke-width': 3.5 });
+      rectFt(g, 15.0, 10.0, 1.5, 4.5, { fill: '#7d8e79', stroke: '#4b5b48', 'stroke-width': 1.2 });
+      rectFt(g, 15.0, 20.0, 1.5, 4.5, { fill: '#7d8e79', stroke: '#4b5b48', 'stroke-width': 1.2 });
+      rectFt(g, 24.4, 13.0, 3.0, 9.6, { fill: '#f8f5ef', stroke: '#64748b', 'stroke-width': 1.3, rx: 3 });
+      rectFt(g, 19.2, 19.6, 5.4, 3.0, { fill: '#f8f5ef', stroke: '#64748b', 'stroke-width': 1.3, rx: 3 });
+      rectFt(g, 26.6, 13.2, 0.7, 9.2, { fill: '#e8e0d2', stroke: '#94a3b8', 'stroke-width': 0.8, rx: 2 });
+      rectFt(g, 19.4, 21.8, 7.2, 0.7, { fill: '#e8e0d2', stroke: '#94a3b8', 'stroke-width': 0.8, rx: 2 });
+      const chX = fx(19.6), chY = fy(13.8);
+      const chG = el('g', { transform: `rotate(-32 ${chX} ${chY})` }, g);
+      el('rect', { x: chX - 18, y: chY - 17, width: 36, height: 34, fill: '#b9723c', stroke: '#7c451c', 'stroke-width': 1.3, rx: 5 }, chG);
+      rectFt(g, 20.6, 15.7, 2.5, 3.2, { fill: '#d6b68d', stroke: '#8c6b43', 'stroke-width': 1.2, rx: 2 });
+      rectFt(g, 23.5, 0.8, 4.0, 2.2, { fill: '#e5dfd3', stroke: '#bfb5a2', 'stroke-width': 1, rx: 1 });
+
+      rectFt(g, 31.8, 3.0, 6.8, 3.3, { fill: '#d6b68d', stroke: '#8c6b43', 'stroke-width': 1.3, rx: 2 });
+      [32.9, 35.2, 37.5].forEach(cx => {
+        rectFt(g, cx - 0.7, 1.8, 1.4, 1.0, { fill: '#f8fafc', stroke: '#64748b', 'stroke-width': 1, rx: 2 });
+        rectFt(g, cx - 0.7, 6.5, 1.4, 1.0, { fill: '#f8fafc', stroke: '#64748b', 'stroke-width': 1, rx: 2 });
+      });
+      rectFt(g, 38.5, 11.0, 2.0, 19.0, { fill: '#ffffff', stroke: '#64748b', 'stroke-width': 1.2 });
+      rectFt(g, 34.8, 28.0, 3.7, 2.0, { fill: '#ffffff', stroke: '#64748b', 'stroke-width': 1.2 });
+      rectFt(g, 37.9, 11.4, 2.5, 3.2, { fill: '#cbd5e1', stroke: '#334155', 'stroke-width': 1.4, rx: 2 });
+      addText(g, fx(39.15), fy(13.0), 'REF', { 'font-size': 12, fill: '#1e293b', 'font-weight': 700 });
+      rectFt(g, 38.2, 17.5, 2.2, 3.2, { fill: '#e2e8f0', stroke: '#334155', 'stroke-width': 1.4 });
+      [18.2, 19.1, 20.0].forEach(by => {
+        el('circle', { cx: fx(38.85), cy: fy(by), r: 3.5, fill: '#334155' }, g);
+        el('circle', { cx: fx(39.75), cy: fy(by), r: 3.5, fill: '#334155' }, g);
+      });
+      rectFt(g, 35.1, 28.0, 2.0, 1.9, { fill: '#cbd5e1', stroke: '#475569', 'stroke-width': 1.2 });
+      addText(g, fx(36.1), fy(28.95), 'DW', { 'font-size': 12, fill: '#1e293b', 'font-weight': 600 });
+      drawSink(g, 38.3, 29.0, 1.4, 1.1);
+      rectFt(g, 31.4, 12.6, 3.6, 10.8, { fill: '#ffffff', stroke: '#556952', 'stroke-width': 2.2, rx: 2 });
+      rectFt(g, 31.55, 12.75, 0.55, 10.5, { fill: '#7d8e79', stroke: 'none' });
+      drawSink(g, 33.4, 18.0, 1.7, 2.4);
+      [14.0, 16.6, 19.2, 21.8].forEach(sy => el('circle', { cx: fx(30.65), cy: fy(sy), r: 8.5, fill: '#c89b6e', stroke: '#5c4028', 'stroke-width': 1.2 }, g));
+
+      drawBed(g, 0.5, 19.4, 6.6, 6.4, 'west');
+      rectFt(g, 0.5, 17.2, 1.8, 1.8, { fill: '#d6b68d', stroke: '#8c6b43', 'stroke-width': 1.1, rx: 1 });
+      rectFt(g, 0.5, 26.2, 1.8, 1.8, { fill: '#d6b68d', stroke: '#8c6b43', 'stroke-width': 1.1, rx: 1 });
+      rectFt(g, 13.0, 18.0, 1.8, 5.5, { fill: '#d6b68d', stroke: '#8c6b43', 'stroke-width': 1.1 });
+      rectFt(g, 8.6, 26.6, 2.4, 2.4, { fill: '#e8e0d2', stroke: '#64748b', 'stroke-width': 1.1, rx: 4 });
+      rectFt(g, 1.4, 1.0, 5.4, 2.7, { fill: '#ffffff', stroke: '#475569', 'stroke-width': 1.5, rx: 12 });
+      rectFt(g, 1.85, 1.35, 4.5, 2.0, { fill: '#f1f5f9', stroke: '#94a3b8', 'stroke-width': 0.9, rx: 9 });
+      rectFt(g, 0.2, 10.5, 4.4, 4.8, { fill: '#e2eff5', stroke: '#475569', 'stroke-width': 1.3 });
+      lineFt(g, 0.2, 10.5, 4.6, 15.3, { stroke: '#94a3b8', 'stroke-width': 0.7 });
+      lineFt(g, 0.2, 15.3, 4.6, 10.5, { stroke: '#94a3b8', 'stroke-width': 0.7 });
+      drawToilet(g, 1.2, 8.2, 'east');
+      rectFt(g, 7.9, 3.0, 2.0, 7.6, { fill: '#ffffff', stroke: '#475569', 'stroke-width': 1.2 });
+      drawSink(g, 8.9, 4.8, 1.2, 1.6); drawSink(g, 8.9, 8.8, 1.2, 1.6);
+      rectFt(g, 7.9, 0.4, 2.0, 2.3, { fill: '#e2e8f0', stroke: '#64748b', 'stroke-width': 1 });
+      rectFt(g, 13.4, 0.3, 1.5, 14.9, { fill: '#efe7dc', stroke: '#94a3b8', 'stroke-width': 1 });
+      rectFt(g, 10.2, 0.3, 3.2, 1.6, { fill: '#efe7dc', stroke: '#94a3b8', 'stroke-width': 1 });
+      rectFt(g, 10.2, 3.2, 1.5, 6.2, { fill: '#d6b68d', stroke: '#8c6b43', 'stroke-width': 1 });
+
+      rectFt(g, 40.7, 0.3, 2.8, 1.8, { fill: '#ffffff', stroke: '#475569', 'stroke-width': 1.2 });
+      drawSink(g, 42.1, 1.2, 1.4, 1.0); drawToilet(g, 45.0, 1.6, 'north');
+      rectFt(g, 40.6, 10.2, 1.3, 6.6, { fill: '#efe7dc', stroke: '#94a3b8', 'stroke-width': 1 });
+      rectFt(g, 41.9, 10.2, 3.4, 1.2, { fill: '#efe7dc', stroke: '#94a3b8', 'stroke-width': 1 });
+      rectFt(g, 41.9, 15.6, 3.4, 1.2, { fill: '#efe7dc', stroke: '#94a3b8', 'stroke-width': 1 });
+      rectFt(g, 40.8, 17.5, 2.4, 2.4, { fill: '#cbd5e1', stroke: '#334155', 'stroke-width': 1.2 });
+      addText(g, fx(42.0), fy(18.7), 'HVAC', { 'font-size': 12, fill: '#1e293b', 'font-weight': 700 });
+      el('circle', { cx: fx(44.2), cy: fy(19.9), r: 12, fill: '#cbd5e1', stroke: '#334155', 'stroke-width': 1.2 }, g);
+      addText(g, fx(44.2), fy(19.9), 'WH', { 'font-size': 12, fill: '#1e293b', 'font-weight': 700 });
+      rectFt(g, 40.7, 27.3, 4.6, 2.5, { fill: '#ffffff', stroke: '#475569', 'stroke-width': 1.3, rx: 3 });
+      rectFt(g, 41.1, 27.6, 3.8, 1.9, { fill: '#f1f5f9', stroke: '#94a3b8', 'stroke-width': 0.9, rx: 6 });
+      drawToilet(g, 41.8, 25.5, 'east');
+      rectFt(g, 40.7, 21.8, 1.9, 3.0, { fill: '#ffffff', stroke: '#475569', 'stroke-width': 1.2 });
+      drawSink(g, 41.65, 23.3, 1.1, 1.5);
+
+      drawBed(g, 53.1, 3.0, 6.5, 5.2, 'east');
+      rectFt(g, 58.0, 1.2, 1.6, 1.5, { fill: '#d6b68d', stroke: '#8c6b43', 'stroke-width': 1 });
+      rectFt(g, 58.0, 8.5, 1.6, 1.5, { fill: '#d6b68d', stroke: '#8c6b43', 'stroke-width': 1 });
+      rectFt(g, 49.4, 0.4, 3.4, 1.7, { fill: '#d6b68d', stroke: '#8c6b43', 'stroke-width': 1 });
+
+      rectFt(g, 50.0, 16.5, 2.3, 2.3, { fill: '#cbd5e1', stroke: '#334155', 'stroke-width': 1.3, rx: 2 });
+      addText(g, fx(51.15), fy(17.65), 'W', { 'font-size': 12, fill: '#1e293b', 'font-weight': 700 });
+      rectFt(g, 52.5, 16.5, 2.3, 2.3, { fill: '#cbd5e1', stroke: '#334155', 'stroke-width': 1.3, rx: 2 });
+      addText(g, fx(53.65), fy(17.65), 'D', { 'font-size': 12, fill: '#1e293b', 'font-weight': 700 });
+      rectFt(g, 55.0, 16.9, 3.8, 1.9, { fill: '#ffffff', stroke: '#475569', 'stroke-width': 1.2 });
+      drawSink(g, 56.9, 17.85, 1.5, 1.1);
+      drawStairRun(g, 49.0, 59.8, 11.1, 14.0, 'UP → 閣樓');
+
+      drawBed(g, 53.1, 21.4, 6.5, 5.2, 'east');
+      rectFt(g, 58.0, 19.6, 1.6, 1.5, { fill: '#d6b68d', stroke: '#8c6b43', 'stroke-width': 1 });
+      rectFt(g, 49.6, 27.9, 3.6, 1.7, { fill: '#d6b68d', stroke: '#8c6b43', 'stroke-width': 1 });
+      rectFt(g, 45.7, 24.7, 1.2, 5.0, { fill: '#efe7dc', stroke: '#94a3b8', 'stroke-width': 1 });
+
+      drawCar(g, 61.8, 4.5, 7.0, 19.2, '皮卡 Pickup', true);
+      drawCar(g, 72.5, 6.0, 6.6, 16.5, 'SUV', false);
+      rectFt(g, 61.5, 27.6, 8.0, 2.0, { fill: '#d6b68d', stroke: '#8c6b43', 'stroke-width': 1.2 });
+      rectFt(g, 8.8, -6.2, 2.4, 2.4, { fill: '#e8e0d2', stroke: '#64748b', 'stroke-width': 1.1, rx: 4 });
+      rectFt(g, 13.0, -6.2, 2.4, 2.4, { fill: '#e8e0d2', stroke: '#64748b', 'stroke-width': 1.1, rx: 4 });
+      rectFt(g, 35.5, -5.8, 5.0, 2.2, { fill: '#c89b6e', stroke: '#7c4e26', 'stroke-width': 1.1, rx: 2 });
+      rectFt(g, 29.0, 33.2, 7.2, 3.4, { fill: '#c89b6e', stroke: '#7c4e26', 'stroke-width': 1.2, rx: 2 });
+      rectFt(g, 16.5, 37.2, 6.2, 2.2, { fill: '#cbd5e1', stroke: '#334155', 'stroke-width': 1.3 });
+      addText(g, fx(21.2), fy(38.3), 'BBQ', { 'font-size': 12, fill: '#1e293b', 'font-weight': 700 });
+      rectFt(g, 16.8, 32.0, 2.5, 2.5, { fill: '#e8e0d2', stroke: '#64748b', 'stroke-width': 1.1, rx: 4 });
+      rectFt(g, 20.4, 32.0, 2.5, 2.5, { fill: '#e8e0d2', stroke: '#64748b', 'stroke-width': 1.1, rx: 4 });
+
+      const gW = el('g', {}, svg);
+      rectFt(gW, 0, 0, 60, 30, { fill: 'none', stroke: '#1e293b', 'stroke-width': 8 });
+      [[15,0,15,25.5],[0,15.5,15,15.5],[10,0,10,15.5],[0,10.5,4.6,10.5],[0,5.8,3.8,5.8],[3.8,5.8,3.8,10.5],
+       [40.5,0,40.5,6.5],[40.5,10,40.5,30],[40.5,6.5,49,6.5],[46.5,0,46.5,6.5],[45.5,10,45.5,30],[40.5,10,45.5,10],
+       [40.5,17,45.5,17],[40.5,21.5,45.5,21.5],[45.5,24.5,49,24.5],[49,0,49,11.0],[49,14.0,49,30],[49,11,60,11],[49,19,60,19]
+      ].forEach(([x1, y1, x2, y2]) => lineFt(gW, x1, y1, x2, y2, { stroke: '#334155', 'stroke-width': 4.5, 'stroke-linecap': 'square' }));
+
+      rectFt(gW, 60, 0, 22, 30, { fill: 'none', stroke: '#94a3b8', 'stroke-width': 1.5, 'stroke-dasharray': '6,4' });
+      rectFt(gW, 4.5, -8, 42.5, 8, { fill: 'none', stroke: '#94a3b8', 'stroke-width': 1.5 });
+      rectFt(gW, 15, 30, 25.5, 10, { fill: 'none', stroke: '#94a3b8', 'stroke-width': 1.5 });
+      [[4.8,-7.7],[15.4,-7.7],[25.8,-7.7],[36.2,-7.7],[46.6,-7.7],[71.0,0.3],[81.6,0.3],[81.6,15.0],[71.0,29.7],[81.6,29.7],[15.4,39.6],[23.6,39.6],[32.0,39.6],[40.1,39.6]].forEach(([px, py]) => {
+        rectFt(gW, px - 0.45, py - 0.45, 0.9, 0.9, { fill: '#b47b48', stroke: '#6c3f1a', 'stroke-width': 1.5 });
+      });
+
+      drawWindow(gW, 1.8, 0, 6.6, 0); drawWindow(gW, 17.5, 0, 20.5, 0); drawWindow(gW, 31.8, 0, 38.2, 0);
+      drawWindow(gW, 42.4, 0, 44.4, 0); drawWindow(gW, 52.4, 0, 56.6, 0);
+      drawWindow(gW, 3.2, 30, 9.6, 30); drawWindow(gW, 17.0, 30, 21.0, 30);
+      drawWindow(gW, 22.0, 30, 32.5, 30, 8.5); drawWindow(gW, 34.8, 30, 39.2, 30);
+      drawWindow(gW, 41.8, 30, 44.2, 30); drawWindow(gW, 52.4, 30, 56.6, 30);
+
+      drawDoor(gW, 24.0, 0, 3.0, 0, 90, true); drawDoor(gW, 60.0, 16.8, 2.8, 270, 180, true);
+      drawDoor(gW, 15.0, 28.8, 2.8, 270, 180); drawPocketDoor(gW, 6.2, 15.5, 8.8, 15.5);
+      drawPocketDoor(gW, 10.0, 11.4, 10.0, 14.0); drawDoor(gW, 3.8, 6.4, 2.3, 90, 0);
+      drawDoor(gW, 43.0, 6.5, 2.4, 0, 270); drawPocketDoor(gW, 45.5, 12.2, 45.5, 14.8);
+      drawDoor(gW, 45.5, 20.5, 2.4, 270, 0); drawDoor(gW, 45.5, 22.0, 2.4, 90, 180);
+      drawDoor(gW, 49.0, 10.4, 2.6, 270, 0); drawPocketDoor(gW, 49.0, 1.2, 49.0, 5.4);
+      drawDoor(gW, 49.0, 16.8, 2.6, 270, 0); drawDoor(gW, 49.0, 20.0, 2.6, 90, 0); drawDoor(gW, 49.0, 25.4, 2.4, 90, 180);
+
+      const gSt = el('g', { display: layers.struct ? 'inline' : 'none' }, svg);
+      lineFt(gSt, -1.5, 15, 83.5, 15, { stroke: '#b45309', 'stroke-width': 2.5, 'stroke-dasharray': '10,5' });
+      rectFt(gSt, 59.5, 7.5, 22.5, 15.0, { fill: '#b45309', 'fill-opacity': 0.12, stroke: '#b45309', 'stroke-width': 2, 'stroke-dasharray': '6,3' });
+      addText(gSt, fx(71), fy(15), '上方：二層觀星閣樓與露台投影 (Loft Above)', { 'font-size': 12, fill: '#92400e', 'font-weight': 700 });
+      [18.2, 24.5, 30.8, 37.2].forEach(bx => rectFt(gSt, bx - 0.35, 0.5, 0.7, 29.0, { fill: '#b47b48', 'fill-opacity': 0.25, stroke: '#92400e', 'stroke-width': 1.2, 'stroke-dasharray': '4,2' }));
+
+      const gFl = el('g', { display: layers.flow ? 'inline' : 'none' }, svg);
+      rectFt(gFl, 39.8, 0, 6.2, 30, { fill: '#0ea5e9', 'fill-opacity': 0.12, stroke: '#0284c7', 'stroke-width': 1.5, 'stroke-dasharray': '5,3' });
+      rectFt(gFl, 0, 0, 10, 15.5, { fill: '#0ea5e9', 'fill-opacity': 0.10, stroke: '#0284c7', 'stroke-width': 1.5, 'stroke-dasharray': '5,3' });
+      el('path', { d: `M ${fx(66)} ${fy(15.4)} L ${fx(55)} ${fy(15.4)} L ${fx(47.2)} ${fy(14.5)} L ${fx(43.5)} ${fy(13.5)}`, fill: 'none', stroke: '#0284c7', 'stroke-width': 2.5, 'stroke-dasharray': '6,4', 'marker-end': 'url(#arrow-flow)' }, gFl);
+      el('path', { d: `M ${fx(25.5)} ${fy(-9)} L ${fx(25.5)} ${fy(9)} L ${fx(27.5)} ${fy(33)}`, fill: 'none', stroke: '#059669', 'stroke-width': 2.5, 'stroke-dasharray': '6,4', 'marker-end': 'url(#arrow-flow)' }, gFl);
+
+      const gL = el('g', { 'pointer-events': 'none' }, svg);
+      drawLabelPill(gL, 9.2, 21.8, '主臥 Primary Bed', `${fmtLen(15)} × ${fmtLen(14.5)}`);
+      drawLabelPill(gL, 6.9, 13.0, '主衛 Bath 1', `${fmtLen(10)} × ${fmtLen(15.5)}`);
+      drawLabelPill(gL, 12.1, 12.2, '衣帽間 WIC');
+      drawLabelPill(gL, 22.8, 8.6, '大客廳 Great Room', '10 ft 層高 · 開放式客餐廚');
+      drawLabelPill(gL, 35.2, 8.8, '餐廳 Dining');
+      drawLabelPill(gL, 35.4, 25.4, '廚房 Kitchen');
+      drawLabelPill(gL, 43.5, 4.5, '客衛 0.5衛');
+      drawLabelPill(gL, 43.0, 13.5, '儲藏間', 'Pantry');
+      drawLabelPill(gL, 43.2, 24.4, '次衛', 'Bath 2');
+      drawLabelPill(gL, 54.4, 9.8, '次臥 2 Bed 2', `${fmtLen(11)} × ${fmtLen(11)}`);
+      drawLabelPill(gL, 54.5, 15.2, '洗衣/玄關 Mudroom');
+      drawLabelPill(gL, 54.4, 20.5, '次臥 3 Bed 3', `${fmtLen(11)} × ${fmtLen(11)}`);
+      drawLabelPill(gL, 71.0, 25.8, '開放式雙車棚（上方閣樓）', `${fmtLen(22)} × ${fmtLen(30)}`);
+      drawLabelPill(gL, 25.6, -4.2, '前門廊 Covered Front Porch', `${fmtLen(42.5)} × ${fmtLen(8)}`);
+      drawLabelPill(gL, 27.2, 38.2, '後院休閒露台 Back Porch', `${fmtLen(25.5)} × ${fmtLen(10)}`);
+
+      const gD = el('g', { display: layers.dims ? 'inline' : 'none' }, svg);
+      drawDimH(gD, 0, 60, 44.2, `主體 ${fmtLen(60)}`, 1);
+      drawDimH(gD, 60, 82, 44.2, `車棚 ${fmtLen(22)}`, 1);
+      drawDimH(gD, 0, 82, 42.0, `總寬 ${fmtLen(82)}`, 1);
+      drawDimH(gD, 0, 15, -10.8, fmtLen(15), 1);
+      drawDimH(gD, 15, 40.5, -10.8, fmtLen(25.5), 1);
+      drawDimH(gD, 40.5, 60, -10.8, fmtLen(19.5), 1);
+      drawDimH(gD, 60, 82, -10.8, fmtLen(22), 1);
+      drawDimV(gD, -3.2, 0, 30, fmtLen(30));
+      drawDimV(gD, -3.2, -8, 0, fmtLen(8));
+      drawDimV(gD, -3.2, 30, 40, fmtLen(10));
+      drawDimV(gD, 84.8, 0, 30, fmtLen(30));
+    }
+
+    function renderLoftFloor(svg) {
+      const gRoof = el('g', {}, svg);
+      rectFt(gRoof, 4.5, -8, 42.5, 8, { fill: '#f1f0ec', stroke: '#cbd5e1', 'stroke-width': 1, 'stroke-dasharray': '4,3' });
+      rectFt(gRoof, 15, 30, 25.5, 10, { fill: '#f1f0ec', stroke: '#cbd5e1', 'stroke-width': 1, 'stroke-dasharray': '4,3' });
+      addText(gRoof, fx(25.5), fy(-4), '一層前門廊屋面（下方）', { 'font-size': 12, fill: '#94a3b8' });
+      addText(gRoof, fx(27.5), fy(35), '一層後露台屋面（下方）', { 'font-size': 12, fill: '#94a3b8' });
+
+      rectFt(gRoof, 0, 0, 82, 30, { fill: 'url(#pat-roof)', stroke: '#64748b', 'stroke-width': 2 });
+      lineFt(gRoof, 0, 15, 56.5, 15, { stroke: '#64748b', 'stroke-width': 1.8, 'stroke-dasharray': '8,4' });
+      addText(gRoof, fx(28), fy(19), '一層主體上方直立鎖邊黑金屬坡屋面', { 'font-size': 13, fill: '#475569', 'font-weight': 600 });
+      addText(gRoof, fx(28), fy(16.6), 'Standing-Seam Metal Roof · 維持原有單層輪廓，內部保留工程桁架空間', { 'font-size': 12, fill: '#64748b' });
+      lineFt(gRoof, 28, 12, 28, 4, { stroke: '#94a3b8', 'stroke-width': 1.3, 'marker-end': 'url(#arrow-stair)' });
+      lineFt(gRoof, 28, 22, 28, 28, { stroke: '#94a3b8', 'stroke-width': 1.3, 'marker-end': 'url(#arrow-stair)' });
+
+      lineFt(gRoof, 60, 0, 60, 30, { stroke: '#94a3b8', 'stroke-width': 1.2, 'stroke-dasharray': '5,5' });
+      addText(gRoof, fx(60), fy(2.2), '一層主體/車棚分界線 (x=60\')', { 'font-size': 12, fill: '#64748b' });
+
+      rectFt(gRoof, 56.5, 0, 25.5, 7.5, { fill: 'url(#pat-eave)', stroke: '#94a3b8', 'stroke-width': 1 });
+      rectFt(gRoof, 56.5, 22.5, 25.5, 7.5, { fill: 'url(#pat-eave)', stroke: '#94a3b8', 'stroke-width': 1 });
+      addText(gRoof, fx(69), fy(4.5), '南坡低矮屋檐（內嵌定制衣櫃與儲物暗櫃）', { 'font-size': 12, fill: '#64748b' });
+      addText(gRoof, fx(69), fy(26.2), '北坡屋面 + 平坡老虎窗（Shed Dormer 採光增高）', { 'font-size': 12, fill: '#64748b' });
+
+      const gFlr = el('g', {}, svg);
+      rectFt(gFlr, 56.5, 7.5, 18.0, 15.0, { fill: 'url(#pat-wood)' });
+      rectFt(gFlr, 66.5, 16.5, 8.0, 6.0, { fill: 'url(#pat-tile)' });
+      rectFt(gFlr, 74.5, 8.0, 7.5, 14.0, { fill: 'url(#pat-cedar-deck)', stroke: '#8c5a32', 'stroke-width': 1.5 });
+
+      const gHits = el('g', {}, svg);
+      LOFT_ROOMS.forEach(rm => {
+        const [x0, y0, x1, y1] = rm.rect;
+        const isSel = rm.id === selectedRoomId;
+        const r = rectFt(gHits, x0, y0, x1 - x0, y1 - y0, {
+          fill: rm.id === 'loft_terrace' ? '#1d4ed8' : '#5e765a',
+          'fill-opacity': isSel ? 0.16 : 0,
+          stroke: isSel ? (rm.id === 'loft_terrace' ? '#1e40af' : '#4b6347') : 'none',
+          'stroke-width': isSel ? 2.5 : 0,
+          class: `room-hit ${isSel ? 'active' : ''}`
+        });
+        r.addEventListener('click', () => selectRoom(rm.id));
+      });
+
+      const g = el('g', { display: layers.furn ? 'inline' : 'none' }, svg);
+      drawStairRun(g, 49.0, 59.8, 11.1, 14.0, 'DN → 一層');
+      lineFt(g, 49.0, 14.1, 59.8, 14.1, { stroke: '#0f172a', 'stroke-width': 2.5 });
+      lineFt(g, 49.0, 11.0, 59.8, 11.0, { stroke: '#0f172a', 'stroke-width': 2.5 });
+      rectFt(g, 56.7, 7.7, 5.5, 2.3, { fill: '#7d8e79', stroke: '#4b5b48', 'stroke-width': 1.2 });
+      addText(g, fx(59.45), fy(8.85), '矮檐儲物櫃', { 'font-size': 12, fill: '#ffffff', 'font-weight': 600 });
+
+      rectFt(g, 60.0, 20.1, 6.2, 2.2, { fill: '#c89b6e', stroke: '#7c4e26', 'stroke-width': 1.4, rx: 1.5 });
+      rectFt(g, 62.4, 20.8, 1.4, 0.9, { fill: '#334155', stroke: '#0f172a', 'stroke-width': 1, rx: 1 });
+      el('circle', { cx: fx(60.9), cy: fy(21.4), r: 5, fill: '#f59e0b', stroke: '#78350f', 'stroke-width': 1 }, g);
+      rectFt(g, 62.1, 18.0, 2.0, 1.9, { fill: '#b9723c', stroke: '#7c451c', 'stroke-width': 1.2, rx: 4 });
+      rectFt(g, 56.8, 17.0, 1.3, 5.2, { fill: '#d6b68d', stroke: '#8c6b43', 'stroke-width': 1.1 });
+
+      rectFt(g, 67.0, 17.2, 2.7, 5.0, { fill: '#ffffff', stroke: '#334155', 'stroke-width': 1.6, rx: 12 });
+      rectFt(g, 67.35, 17.6, 2.0, 4.2, { fill: '#f0f9ff', stroke: '#64748b', 'stroke-width': 0.9, rx: 9 });
+      rectFt(g, 66.9, 18.2, 2.9, 3.8, { fill: '#bae6fd', 'fill-opacity': 0.25, stroke: '#0284c7', 'stroke-width': 1.4, 'stroke-dasharray': '4,2' });
+      addText(g, fx(68.35), fy(20.1), '天窗浴缸', { 'font-size': 12, fill: '#0369a1', 'font-weight': 700 });
+      rectFt(g, 71.1, 20.5, 3.1, 1.8, { fill: '#7d8e79', stroke: '#4b5b48', 'stroke-width': 1.2 });
+      drawSink(g, 72.65, 21.4, 1.5, 1.0);
+      drawToilet(g, 73.1, 18.0, 'west');
+
+      rectFt(g, 62.8, 7.6, 2.4, 2.1, { fill: '#7d8e79', stroke: '#4b5b48', 'stroke-width': 1.2 });
+      rectFt(g, 71.8, 7.6, 2.4, 2.1, { fill: '#7d8e79', stroke: '#4b5b48', 'stroke-width': 1.2 });
+      rectFt(g, 65.2, 7.6, 0.9, 1.4, { fill: '#c89b6e', stroke: '#7c4e26', 'stroke-width': 1 });
+      rectFt(g, 70.9, 7.6, 0.9, 1.4, { fill: '#c89b6e', stroke: '#7c4e26', 'stroke-width': 1 });
+      drawBed(g, 66.0, 7.7, 5.0, 6.6, 'south');
+      rectFt(g, 64.8, 13.8, 7.4, 2.2, { fill: '#ebe4d6', stroke: '#c8bca6', 'stroke-width': 1, 'stroke-dasharray': '3,2', rx: 2 });
+
+      const l1x = fx(77.5), l1y = fy(18.5);
+      const lg1 = el('g', { transform: `rotate(14 ${l1x} ${l1y})` }, g);
+      el('rect', { x: l1x - 14, y: l1y - 34, width: 28, height: 68, fill: '#f5f0e6', stroke: '#7c4e26', 'stroke-width': 1.3, rx: 4 }, lg1);
+      el('rect', { x: l1x - 11, y: l1y - 30, width: 22, height: 14, fill: '#d6b68d', stroke: '#8c6b43', 'stroke-width': 0.9, rx: 2 }, lg1);
+
+      const l2x = fx(77.5), l2y = fy(11.5);
+      const lg2 = el('g', { transform: `rotate(-14 ${l2x} ${l2y})` }, g);
+      el('rect', { x: l2x - 14, y: l2y - 34, width: 28, height: 68, fill: '#f5f0e6', stroke: '#7c4e26', 'stroke-width': 1.3, rx: 4 }, lg2);
+      el('rect', { x: l2x - 11, y: l2y + 16, width: 22, height: 14, fill: '#d6b68d', stroke: '#8c6b43', 'stroke-width': 0.9, rx: 2 }, lg2);
+
+      el('circle', { cx: fx(77.6), cy: fy(15.0), r: 10, fill: '#b47b48', stroke: '#6c3f1a', 'stroke-width': 1.2 }, g);
+      const tx = fx(80.4), ty = fy(15.0);
+      el('circle', { cx: tx, cy: ty, r: 11, fill: '#1e293b', 'fill-opacity': 0.12, stroke: '#1e293b', 'stroke-width': 1, 'stroke-dasharray': '2,2' }, g);
+      el('line', { x1: tx - 9, y1: ty + 6, x2: tx + 9, y2: ty - 6, stroke: '#92400e', 'stroke-width': 3.5, 'stroke-linecap': 'round' }, g);
+      el('circle', { cx: tx, cy: ty, r: 2.5, fill: '#0f172a' }, g);
+      addText(g, tx, ty + 18, '望遠鏡位', { 'font-size': 12, fill: '#1e293b', 'font-weight': 600 });
+      [9.5, 13.5, 16.5, 20.5].forEach(ly => el('circle', { cx: fx(75.0), cy: fy(ly), r: 3.5, fill: '#f59e0b', stroke: '#92400e', 'stroke-width': 0.8 }, g));
+
+      const gW = el('g', {}, svg);
+      rectFt(gW, 56.5, 7.5, 18.0, 15.0, { fill: 'none', stroke: '#1e293b', 'stroke-width': 7 });
+      lineFt(gW, 66.5, 16.5, 74.5, 16.5, { stroke: '#334155', 'stroke-width': 4.5 });
+      lineFt(gW, 66.5, 16.5, 66.5, 22.5, { stroke: '#334155', 'stroke-width': 4.5 });
+      drawPocketDoor(gW, 66.5, 17.4, 66.5, 20.0, '#0f172a');
+      drawWindow(gW, 60.5, 22.5, 65.8, 22.5, 7.5);
+      drawWindow(gW, 71.2, 22.5, 73.8, 22.5, 6.5);
+      drawWindow(gW, 74.5, 10.2, 74.5, 16.2, 8.5);
+      lineFt(gW, 74.1, 13.2, 74.9, 13.2, { stroke: '#0f172a', 'stroke-width': 2.5 });
+      lineFt(gW, 74.5, 8.0, 82.0, 8.0, { stroke: '#0f172a', 'stroke-width': 4 });
+      lineFt(gW, 82.0, 8.0, 82.0, 22.0, { stroke: '#0f172a', 'stroke-width': 4 });
+      lineFt(gW, 74.5, 22.0, 82.0, 22.0, { stroke: '#0f172a', 'stroke-width': 4 });
+      [[81.8, 8.2], [81.8, 15.0], [81.8, 21.8]].forEach(([px, py]) => rectFt(gW, px - 0.35, py - 0.35, 0.7, 0.7, { fill: '#b47b48', stroke: '#0f172a', 'stroke-width': 1.4 }));
+
+      const gSt = el('g', { display: layers.struct ? 'inline' : 'none' }, svg);
+      lineFt(gSt, 56.5, 15.0, 74.5, 15.0, { stroke: '#b45309', 'stroke-width': 2.6, 'stroke-dasharray': '10,5' });
+      [62.5, 68.5, 74.2].forEach(tx2 => rectFt(gSt, tx2 - 0.3, 7.6, 0.6, 14.8, { fill: '#b47b48', 'fill-opacity': 0.3, stroke: '#92400e', 'stroke-width': 1.2, 'stroke-dasharray': '4,2' }));
+      addText(gSt, fx(66), fy(15.0), '外露西部紅雪松人字桁架與屋脊梁 (Exposed Cedar Trusses)', { 'font-size': 12, fill: '#92400e', 'font-weight': 700 });
+      lineFt(gSt, 74.8, 8.3, 81.7, 21.7, { stroke: '#0284c7', 'stroke-width': 1.2, 'stroke-dasharray': '5,5' });
+      lineFt(gSt, 74.8, 21.7, 81.7, 8.3, { stroke: '#0284c7', 'stroke-width': 1.2, 'stroke-dasharray': '5,5' });
+      addText(gSt, fx(78.3), fy(20.6), '無頂露天星空切口 (OPEN TO SKY)', { 'font-size': 12, fill: '#0369a1', 'font-weight': 700 });
+
+      const gFl = el('g', { display: layers.flow ? 'inline' : 'none' }, svg);
+      rectFt(gFl, 66.5, 16.5, 8.0, 6.0, { fill: '#0ea5e9', 'fill-opacity': 0.14, stroke: '#0284c7', 'stroke-width': 1.5, 'stroke-dasharray': '5,3' });
+      el('path', { d: `M ${fx(66.5)} ${fy(19.5)} L ${fx(59.8)} ${fy(19.5)} L ${fx(45.5)} ${fy(19.5)}`, fill: 'none', stroke: '#0284c7', 'stroke-width': 2.2, 'stroke-dasharray': '4,3', 'marker-end': 'url(#arrow-flow)' }, gFl);
+      addText(gFl, fx(53), fy(20.7), '樓板桁架空腔給排水回接一層濕區', { 'font-size': 12, fill: '#0369a1', 'font-weight': 700 });
+      el('path', { d: `M ${fx(59.8)} ${fy(12.5)} L ${fx(63.5)} ${fy(15.2)} L ${fx(76.2)} ${fy(14.0)}`, fill: 'none', stroke: '#059669', 'stroke-width': 2.5, 'stroke-dasharray': '6,4', 'marker-end': 'url(#arrow-flow)' }, gFl);
+
+      const gL = el('g', { 'pointer-events': 'none' }, svg);
+      drawLabelPill(gL, 63.0, 16.0, '學習工作區 Study', `${fmtLen(7)} × ${fmtLen(6)}`);
+      drawLabelPill(gL, 71.2, 19.6, '閣樓衛浴 Bath', `${fmtLen(8)} × ${fmtLen(6)}`);
+      drawLabelPill(gL, 68.5, 15.0, '睡眠區 Sleeping Nook', `${fmtLen(12)} × ${fmtLen(9)}`);
+      drawLabelPill(gL, 78.2, 23.6, '露天觀星小露台 Stargazing Terrace', `${fmtLen(7.5)} × ${fmtLen(14)} · Open to Sky`);
+      drawLabelPill(gL, 58.6, 15.4, '樓梯到達廳');
+
+      const gD = el('g', { display: layers.dims ? 'inline' : 'none' }, svg);
+      drawDimH(gD, 56.5, 74.5, 33.2, `閣樓室內 ${fmtLen(18)}`, 1);
+      drawDimH(gD, 74.5, 82.0, 33.2, `露台 ${fmtLen(7.5)}`, 1);
+      drawDimH(gD, 0, 82.0, 42.0, `原建築一體式總寬 ${fmtLen(82)}（輪廓零外擴）`, 1);
+      drawDimH(gD, 59.5, 66.5, 24.4, fmtLen(7), 1);
+      drawDimH(gD, 66.5, 74.5, 24.4, fmtLen(8), 1);
+      drawDimV(gD, 84.8, 8.0, 22.0, fmtLen(14));
+      drawDimV(gD, 53.5, 7.5, 22.5, fmtLen(15));
+      drawDimV(gD, -3.2, 0, 30, fmtLen(30));
+    }
+
+    function drawCompassAndScale(svg) {
+      const cx = 1265, cy = 72, g = el('g', {}, svg);
+      el('circle', { cx, cy, r: 22, fill: '#ffffff', stroke: '#94a3b8', 'stroke-width': 1.2 }, g);
+      el('polygon', { points: `${cx},${cy - 17} ${cx + 6},${cy + 4} ${cx},${cy - 1} ${cx - 6},${cy + 4}`, fill: '#1e293b' }, g);
+      addText(g, cx, cy + 12, 'N', { 'font-size': 12, fill: '#1e293b', 'font-weight': 700 });
+
+      const sx = 1090, sy = 838;
+      const barLen = currentUnit === 'imperial' ? 10 * S : (3 / 0.3048) * S;
+      const barLbl = currentUnit === 'imperial' ? '0          5 ft        10 ft' : '0          1.5 m       3 m';
+      el('rect', { x: sx, y: sy - 5, width: barLen / 2, height: 5, fill: '#1e293b' }, g);
+      el('rect', { x: sx + barLen / 2, y: sy - 5, width: barLen / 2, height: 5, fill: '#ffffff', stroke: '#1e293b', 'stroke-width': 1 }, g);
+      addText(g, sx + barLen / 2, sy - 14, barLbl, { 'font-size': 12, fill: '#475569', 'font-weight': 500 });
+    }
+
+    // =========================================================================
+    // UI INTERACTION
+    // =========================================================================
+    function getActiveRooms() { return currentFloor === 'ground' ? GROUND_ROOMS : LOFT_ROOMS; }
+
+    function renderInspector() {
+      const list = getActiveRooms();
+      const rm = list.find(r => r.id === selectedRoomId) || list[0];
+      selectedRoomId = rm.id;
+
+      document.getElementById('room-detail-card').innerHTML = `
+        <div class="room-head">
+          <div>
+            <h2>${rm.name}</h2>
+            <div class="room-en">${rm.en}</div>
+          </div>
+          <span class="area-pill">${fmtArea(rm.area)}</span>
+        </div>
+        <div class="stat-grid">
+          <div class="stat-box">
+            <div class="stat-k">淨尺寸 (W × D)</div>
+            <div class="stat-v" style="font-family:monospace;">${fmtLen(rm.w)} × ${fmtLen(rm.d)}</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-k">層高與頂面</div>
+            <div class="stat-v">${rm.ceiling}</div>
+          </div>
+        </div>
+        <div class="list-block">
+          <div class="list-title">家具與定制櫃布置</div>
+          <ul>${rm.furniture.map(f => `<li>${f}</li>`).join('')}</ul>
+        </div>
+        <div class="list-block">
+          <div class="list-title">家電與機電衛浴配置</div>
+          <ul>${rm.appliances.map(a => `<li>${a}</li>`).join('')}</ul>
+        </div>
+        <div class="note-box"><strong>設計說明：</strong>${rm.note}</div>
+      `;
+
+      document.getElementById('pills-heading').textContent = currentFloor === 'loft' ? '二層觀星閣樓空間列表' : '一層空間列表';
+      document.getElementById('room-pills').innerHTML = list.map(r =>
+        `<button class="room-pill ${r.id === selectedRoomId ? 'active' : ''}" onclick="selectRoom('${r.id}')">${r.name.split('（')[0].split(' · ')[0]}</button>`
+      ).join('');
+
+      document.getElementById('hdr-conditioned').textContent = fmtArea(2060);
+      document.getElementById('hdr-f1').textContent = fmtArea(1800);
+      document.getElementById('hdr-f2').textContent = fmtArea(260);
+      document.getElementById('hdr-terrace').textContent = fmtArea(105);
+      document.getElementById('sum-f1').textContent = fmtArea(1800);
+      document.getElementById('sum-f2').textContent = fmtArea(260);
+      document.getElementById('sum-deck').textContent = fmtArea(105);
+      document.getElementById('sum-total').textContent = fmtArea(2060);
+
+      document.getElementById('floor-1').classList.toggle('active', currentFloor === 'ground');
+      document.getElementById('floor-2').classList.toggle('active', currentFloor === 'loft');
+      document.getElementById('unit-imp').classList.toggle('active', currentUnit === 'imperial');
+      document.getElementById('unit-met').classList.toggle('active', currentUnit === 'metric');
+    }
+
+    function renderAppliancesTab() {
+      document.getElementById('appliance-list').innerHTML = APPLIANCE_SCHEDULE.map(item => `
+        <div class="app-card">
+          <div class="app-top">
+            <span><span class="app-code">[${item.code}]</span>${item.name}</span>
+            <span class="app-loc">${item.loc}</span>
+          </div>
+          <div class="app-spec">${item.spec}</div>
+        </div>
+      `).join('');
+    }
+
+    function setFloor(fl) {
+      currentFloor = fl;
+      selectedRoomId = fl === 'ground' ? 'mud_laundry' : 'loft_main';
+      renderSVG(); renderInspector();
+    }
+    function selectRoom(id) { selectedRoomId = id; setSideTab('room'); renderSVG(); renderInspector(); }
+    function setUnit(u) { currentUnit = u; renderSVG(); renderInspector(); }
+    function toggleLayer(name) {
+      layers[name] = !layers[name];
+      document.getElementById(`btn-${name}`).setAttribute('data-active', String(layers[name]));
+      renderSVG();
+    }
+    function setSideTab(tab) {
+      const isRoom = tab === 'room';
+      document.getElementById('panel-room').classList.toggle('hidden', !isRoom);
+      document.getElementById('panel-appliances').classList.toggle('hidden', isRoom);
+      document.getElementById('tab-room').classList.toggle('active', isRoom);
+      document.getElementById('tab-appliances').classList.toggle('active', !isRoom);
+    }
+    function adjustZoom(delta) {
+      zoomLevel = Math.min(1.9, Math.max(0.7, +(zoomLevel + delta).toFixed(2)));
+      applyZoom();
+    }
+    function resetZoom() { zoomLevel = 1.0; applyZoom(); }
+    function applyZoom() {
+      document.getElementById('svg-wrapper').style.transform = `scale(${zoomLevel})`;
+      document.getElementById('zoom-label').textContent = `${Math.round(zoomLevel * 100)}%`;
+    }
+    function downloadSVG() {
+      const svgEl = document.getElementById('floorplan-svg');
+      const source = '<?xml version="1.0" encoding="UTF-8"?>\n' + new XMLSerializer().serializeToString(svgEl);
+      const blob = new Blob([source], { type: 'image/svg+xml;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = `laiarc-montgomery-barndo-${currentFloor}-${currentUnit}.svg`;
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+    }
+
+    function openLightbox(src, cap) {
+      document.getElementById('lightbox-img').src = src;
+      document.getElementById('lightbox-cap').textContent = cap;
+      document.getElementById('lightbox').classList.add('open');
+    }
+    function closeLightbox(e, force = false) {
+      if (force || e.target.id === 'lightbox') {
+        document.getElementById('lightbox').classList.remove('open');
+      }
+    }
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeLightbox(e, true); });
+
+    renderAppliancesTab();
+    renderSVG();
+    renderInspector();
+  </script>
+</body>
+</html>
