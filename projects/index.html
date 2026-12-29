@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="color-scheme" content="dark" />
-  <title>Projects & Architectural Case Studies | LAIARC</title>
+  <title>Projects &amp; Architectural Case Studies | LAIARC</title>
   <meta name="description" content="LAIARC Architectural Portfolio & Case Studies — Modern Barndominiums, Passive Eco-Homes, Interactive CAD Floor Plans, and Photorealistic 3D Visualization." />
   <style>
     :root {
@@ -13,7 +13,6 @@
       --card-bg: #14171f;
       --card-border: #222634;
       --accent-gold: #eab308;
-      --accent-gold-dim: rgba(234, 179, 8, 0.14);
       --text-main: #f8fafc;
       --text-sub: #94a3b8;
     }
@@ -28,72 +27,28 @@
       -webkit-font-smoothing: antialiased;
     }
 
-    /* Clean Google Sites embed mode (?embed=1) */
-    body.embed-mode header,
-    body.embed-mode footer {
-      display: none !important;
-    }
-    body.embed-mode .wrap {
-      padding-top: 16px;
-      padding-bottom: 28px;
-    }
-
-    header {
-      background: #000000;
-      padding: 16px 32px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      border-bottom: 1px solid #1f2430;
-      position: sticky;
-      top: 0;
-      z-index: 100;
-    }
-    .logo {
-      font-size: 20px;
-      font-weight: 800;
-      letter-spacing: 2px;
-      color: #fff;
-      text-decoration: none;
-    }
-    nav {
-      display: flex;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 20px;
-    }
-    nav a {
-      color: var(--text-sub);
-      text-decoration: none;
-      font-size: 14px;
-      transition: color 0.2s;
-    }
-    nav a:hover { color: #fff; }
-    .shop-btn {
-      color: var(--accent-gold) !important;
-      font-weight: 700;
-      border: 1px solid rgba(234, 179, 8, 0.45);
-      padding: 5px 12px;
-      border-radius: 6px;
-      font-size: 13px;
-    }
-    .shop-btn:hover { background: var(--accent-gold); color: #000 !important; }
+    /* Bilingual toggle via body class (defaults to English with zero JS!) */
+    .i18n-zh { display: none !important; }
+    body.lang-zh .i18n-en { display: none !important; }
+    body.lang-zh .i18n-zh { display: inline !important; }
+    body.lang-zh .tags-wrap.i18n-zh { display: flex !important; }
+    body.lang-zh .btn-primary.i18n-zh { display: inline-flex !important; }
 
     .wrap {
       max-width: 1320px;
       margin: 0 auto;
-      padding: 32px 20px 64px;
+      padding: 24px 20px 48px;
     }
 
-    /* Hero Header */
+    /* Clean Studio Header (No duplicate navbar when embedded inside www.laiarc.com!) */
     .hub-header {
       display: flex;
       flex-wrap: wrap;
       align-items: flex-end;
       justify-content: space-between;
       gap: 16px;
-      padding-bottom: 22px;
-      margin-bottom: 24px;
+      padding-bottom: 20px;
+      margin-bottom: 22px;
       border-bottom: 1px solid var(--card-border);
     }
     .eyebrow {
@@ -114,7 +69,7 @@
       margin-top: 8px;
       font-size: 14px;
       color: var(--text-sub);
-      max-width: 720px;
+      max-width: 740px;
     }
 
     .toolbar-right {
@@ -148,7 +103,7 @@
       flex-wrap: wrap;
       align-items: center;
       gap: 8px;
-      margin-bottom: 24px;
+      margin-bottom: 22px;
     }
     .filter-pill {
       padding: 7px 14px;
@@ -168,19 +123,14 @@
       color: #0a0b0e;
       font-weight: 700;
     }
-    .pill-count {
-      opacity: 0.75;
-      font-size: 11.5px;
-      margin-left: 4px;
-    }
+    .pill-count { opacity: 0.78; font-size: 11.5px; margin-left: 4px; }
 
-    /* Project Showcase Card (Featured / Full Width when spotlighted) */
+    /* Project Showcase Cards */
     .project-list {
       display: flex;
       flex-direction: column;
       gap: 28px;
     }
-
     .project-card {
       background: var(--card-bg);
       border: 1px solid var(--card-border);
@@ -188,16 +138,17 @@
       overflow: hidden;
       box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
     }
+    .project-card.hidden-card { display: none; }
 
     .project-top {
       display: grid;
-      grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
-      gap: 0;
+      grid-template-columns: minmax(0, 1.32fr) minmax(0, 1fr);
     }
     @media (max-width: 960px) {
       .project-top { grid-template-columns: 1fr; }
     }
 
+    /* Pure-CSS Radio Gallery */
     .media-col {
       background: #0d0f14;
       display: flex;
@@ -207,43 +158,60 @@
     @media (max-width: 960px) {
       .media-col { border-right: none; border-bottom: 1px solid var(--card-border); }
     }
-
+    .gal-radio {
+      position: absolute;
+      opacity: 0;
+      pointer-events: none;
+    }
     .hero-stage {
       position: relative;
       width: 100%;
       aspect-ratio: 16 / 10;
       background: #08090c;
       overflow: hidden;
-      cursor: zoom-in;
     }
-    .hero-stage img {
+    .hero-slide {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.22s ease;
+    }
+    .hero-slide a {
+      display: block;
+      width: 100%;
+      height: 100%;
+    }
+    .hero-slide img {
       width: 100%;
       height: 100%;
       object-fit: cover;
       display: block;
-      transition: opacity 0.2s ease;
     }
     .stage-badge {
       position: absolute;
       top: 14px;
       left: 14px;
+      z-index: 5;
       background: rgba(10, 11, 14, 0.85);
-      border: 1px solid rgba(234, 179, 8, 0.5);
+      border: 1px solid rgba(234, 179, 8, 0.55);
       color: var(--accent-gold);
       font-size: 11.5px;
       font-weight: 700;
       letter-spacing: 0.8px;
       padding: 4px 10px;
       border-radius: 999px;
-      backdrop-filter: blur(6px);
+      pointer-events: none;
     }
     .stage-caption {
       position: absolute;
       bottom: 0;
       left: 0;
       right: 0;
-      padding: 22px 14px 10px;
-      background: linear-gradient(transparent, rgba(0, 0, 0, 0.82));
+      padding: 24px 14px 10px;
+      background: linear-gradient(transparent, rgba(0, 0, 0, 0.84));
       color: #f1f5f9;
       font-size: 12.5px;
       font-weight: 500;
@@ -251,7 +219,9 @@
       justify-content: space-between;
       align-items: center;
       gap: 10px;
+      pointer-events: none;
     }
+    .zoom-hint { opacity: 0.82; font-size: 11.5px; }
 
     .thumb-strip {
       display: grid;
@@ -265,27 +235,36 @@
       .thumb-strip { grid-template-columns: repeat(3, minmax(0, 1fr)); }
     }
     .thumb-btn {
+      display: block;
       border: 2px solid transparent;
       border-radius: 6px;
       overflow: hidden;
       background: #000;
-      padding: 0;
       cursor: pointer;
       aspect-ratio: 16 / 10;
-      opacity: 0.72;
+      opacity: 0.7;
       transition: all 0.15s ease;
     }
     .thumb-btn:hover { opacity: 1; }
-    .thumb-btn.active {
-      border-color: var(--accent-gold);
-      opacity: 1;
-    }
     .thumb-btn img {
       width: 100%;
       height: 100%;
       object-fit: cover;
       display: block;
     }
+    
+    #gal-0-0:checked ~ .hero-stage .slide-0 { opacity: 1; pointer-events: auto; position: relative; z-index: 2; }
+    #gal-0-0:checked ~ .thumb-strip label[for="gal-0-0"] { border-color: var(--accent-gold); opacity: 1; }
+    #gal-0-1:checked ~ .hero-stage .slide-1 { opacity: 1; pointer-events: auto; position: relative; z-index: 2; }
+    #gal-0-1:checked ~ .thumb-strip label[for="gal-0-1"] { border-color: var(--accent-gold); opacity: 1; }
+    #gal-0-2:checked ~ .hero-stage .slide-2 { opacity: 1; pointer-events: auto; position: relative; z-index: 2; }
+    #gal-0-2:checked ~ .thumb-strip label[for="gal-0-2"] { border-color: var(--accent-gold); opacity: 1; }
+    #gal-0-3:checked ~ .hero-stage .slide-3 { opacity: 1; pointer-events: auto; position: relative; z-index: 2; }
+    #gal-0-3:checked ~ .thumb-strip label[for="gal-0-3"] { border-color: var(--accent-gold); opacity: 1; }
+    #gal-0-4:checked ~ .hero-stage .slide-4 { opacity: 1; pointer-events: auto; position: relative; z-index: 2; }
+    #gal-0-4:checked ~ .thumb-strip label[for="gal-0-4"] { border-color: var(--accent-gold); opacity: 1; }
+    #gal-0-5:checked ~ .hero-stage .slide-5 { opacity: 1; pointer-events: auto; position: relative; z-index: 2; }
+    #gal-0-5:checked ~ .thumb-strip label[for="gal-0-5"] { border-color: var(--accent-gold); opacity: 1; }
 
     /* Info Column */
     .info-col {
@@ -299,7 +278,7 @@
       display: flex;
       flex-wrap: wrap;
       align-items: center;
-      gap: 10px;
+      gap: 8px;
       font-size: 12px;
       color: var(--accent-gold);
       font-weight: 600;
@@ -312,15 +291,11 @@
       line-height: 1.3;
       margin-top: 6px;
     }
-    .project-sub {
-      font-size: 13px;
-      color: #cbd5e1;
-      margin-top: 4px;
-    }
+    .project-sub { font-size: 13px; color: #cbd5e1; margin-top: 4px; }
     .project-summary {
       font-size: 13.5px;
       color: var(--text-sub);
-      line-height: 1.68;
+      line-height: 1.66;
       margin-top: 10px;
     }
 
@@ -372,10 +347,8 @@
       font-weight: 700;
       text-decoration: none;
       cursor: pointer;
-      transition: all 0.15s ease;
     }
-    .btn-primary:hover { filter: brightness(1.08); transform: translateY(-1px); }
-
+    .btn-primary:hover { filter: brightness(1.08); }
     .btn-secondary {
       display: inline-flex;
       align-items: center;
@@ -390,49 +363,73 @@
       font-weight: 600;
       text-decoration: none;
       cursor: pointer;
-      transition: all 0.15s ease;
     }
     .btn-secondary:hover { border-color: var(--accent-gold); color: var(--accent-gold); }
 
-    /* Expandable Inline Interactive Blueprint Panel */
-    .inline-plan-drawer {
-      display: none;
+    /* Native HTML <details> Blueprint Drawer (Zero JS required!) */
+    .blueprint-details {
       border-top: 1px solid var(--card-border);
-      background: #0b0c10;
+      background: var(--surface);
     }
-    .inline-plan-drawer.open { display: block; }
-    .drawer-bar {
+    .blueprint-summary {
+      list-style: none;
+      cursor: pointer;
+      padding: 13px 20px;
       display: flex;
       justify-content: space-between;
       align-items: center;
-      padding: 10px 18px;
-      background: var(--surface);
-      border-bottom: 1px solid var(--card-border);
-      font-size: 13px;
-      color: #e2e8f0;
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--accent-gold);
+      user-select: none;
     }
-    .drawer-iframe {
+    .blueprint-summary::-webkit-details-marker { display: none; }
+    .blueprint-summary:hover { background: #171b26; }
+    .blueprint-details[open] .summary-chevron { transform: rotate(180deg); }
+    .summary-chevron { transition: transform 0.2s ease; font-size: 12px; }
+
+    .blueprint-boards {
+      padding: 16px 20px 22px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(420px, 1fr));
+      gap: 16px;
+      border-top: 1px solid var(--card-border);
+      background: #0c0e13;
+    }
+    @media (max-width: 520px) {
+      .blueprint-boards { grid-template-columns: 1fr; }
+    }
+    .board-fig {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 10px;
+      overflow: hidden;
+    }
+    .board-fig img {
       width: 100%;
-      height: 860px;
-      border: none;
+      height: auto;
       display: block;
-      background: #0a0b0e;
+    }
+    .board-fig figcaption {
+      padding: 9px 12px;
+      font-size: 12px;
+      color: var(--text-sub);
     }
 
-    /* Empty category notice */
     .empty-state {
+      display: none;
       background: var(--card-bg);
       border: 1px dashed var(--card-border);
       border-radius: 14px;
-      padding: 44px 24px;
+      padding: 40px 24px;
       text-align: center;
       color: var(--text-sub);
     }
+    .empty-state.show { display: block; }
     .empty-state h3 { color: #fff; font-size: 16px; margin-bottom: 6px; }
 
-    /* Studio Inquiry Banner */
     .studio-cta {
-      margin-top: 32px;
+      margin-top: 28px;
       background: linear-gradient(135deg, #14171f 0%, #191d28 100%);
       border: 1px solid var(--card-border);
       border-radius: 14px;
@@ -445,352 +442,291 @@
     }
     .studio-cta h3 { font-size: 16px; color: #fff; margin-bottom: 4px; }
     .studio-cta p { font-size: 13px; color: var(--text-sub); }
-
-    /* Lightbox */
-    .lightbox {
-      position: fixed;
-      inset: 0;
-      background: rgba(0, 0, 0, 0.92);
-      display: none;
-      align-items: center;
-      justify-content: center;
-      flex-direction: column;
-      padding: 20px;
-      z-index: 999;
-    }
-    .lightbox.open { display: flex; }
-    .lightbox img {
-      max-width: 94vw;
-      max-height: 82vh;
-      border-radius: 10px;
-      border: 1px solid #334155;
-    }
-    .lightbox-cap {
-      color: #e2e8f0;
-      font-size: 14px;
-      margin-top: 12px;
-      text-align: center;
-    }
-    .lightbox-close {
-      position: absolute;
-      top: 18px;
-      right: 24px;
-      background: #1e293b;
-      color: #fff;
-      border: 1px solid #475569;
-      border-radius: 8px;
-      padding: 6px 14px;
-      font-size: 14px;
-      cursor: pointer;
-    }
-
-    footer {
-      border-top: 1px solid #1c202a;
-      padding: 28px 20px;
-      text-align: center;
-      color: #64748b;
-      font-size: 13px;
-    }
-    footer a { color: var(--text-sub); text-decoration: none; }
   </style>
 </head>
 <body>
 
-  <header>
-    <a href="https://www.laiarc.com" class="logo">LAIARC</a>
-    <nav>
-      <a id="nav-en" href="https://www.laiarc.com">Home</a>
-      <a id="nav-cn" href="../index.html">CN Site</a>
-      <a id="nav-shop" href="https://shop.laiarc.com" target="_blank" rel="noopener noreferrer" class="shop-btn">SHOP ↗</a>
-      <a id="nav-contact" href="mailto:contact@laiarc.com">Contact</a>
-    </nav>
-  </header>
-
   <main class="wrap">
     <section class="hub-header">
       <div>
-        <div id="hub-eyebrow" class="eyebrow">LAIARC DESIGN PORTFOLIO</div>
-        <h1 id="hub-title">Featured Architectural Projects</h1>
-        <p id="hub-desc" class="hub-desc">
-          Design-led residential architecture, modern barndominiums, passive eco-homes, interactive CAD floor plans, and photorealistic 3D visualization—continuously updated with new case studies.
+        <div class="eyebrow">
+          <span class="i18n-en">LAIARC DESIGN PORTFOLIO</span>
+          <span class="i18n-zh">LAIARC 建築設計作品專欄</span>
+        </div>
+        <h1>
+          <span class="i18n-en">Featured Architectural Projects</span>
+          <span class="i18n-zh">精選建築設計項目與互動圖紙</span>
+        </h1>
+        <p class="hub-desc">
+          <span class="i18n-en">Design-led residential architecture, modern barndominiums, passive eco-homes, interactive CAD floor plans, and photorealistic 3D visualization—continuously updated with new case studies.</span>
+          <span class="i18n-zh">聚焦現代住宅、谷倉農舍、被動式生態建築與互動式建築平面圖，持續更新更多原創落地與概念項目。</span>
         </p>
       </div>
       <div class="toolbar-right">
         <div class="seg-group" role="group" aria-label="Language Switch">
-          <button id="lang-en" class="seg-btn active" onclick="setLang('en')">EN</button>
-          <button id="lang-zh" class="seg-btn" onclick="setLang('zh')">中文</button>
+          <button type="button" id="lang-en" class="seg-btn active" onclick="setLang('en')">EN</button>
+          <button type="button" id="lang-zh" class="seg-btn" onclick="setLang('zh')">中文</button>
         </div>
       </div>
     </section>
 
-    <div id="filter-bar" class="filter-bar"></div>
-    <div id="project-list" class="project-list"></div>
+    <div id="filter-bar" class="filter-bar">
+      <button type="button" class="filter-pill active" data-cat="all" onclick="setCat('all')">
+    <span class="i18n-en">All Projects</span><span class="i18n-zh">全部項目</span><span class="pill-count">(1)</span>
+  </button>
+      <button type="button" class="filter-pill " data-cat="residential" onclick="setCat('residential')">
+    <span class="i18n-en">Residential &amp; Barndominium</span><span class="i18n-zh">現代住宅與谷倉農舍</span><span class="pill-count">(1)</span>
+  </button>
+      <button type="button" class="filter-pill " data-cat="passive" onclick="setCat('passive')">
+    <span class="i18n-en">Passive &amp; Off-Grid</span><span class="i18n-zh">被動式與離網生態</span><span class="pill-count">(0)</span>
+  </button>
+      <button type="button" class="filter-pill " data-cat="hospitality" onclick="setCat('hospitality')">
+    <span class="i18n-en">Resort &amp; Hospitality</span><span class="i18n-zh">度假村與文旅規劃</span><span class="pill-count">(0)</span>
+  </button>
+    </div>
+
+    <div id="project-list" class="project-list">
+      
+      <article class="project-card" data-category="residential" id="project-montgomery-barndominium-loft">
+        <div class="project-top">
+          <div class="media-col">
+            <input type="radio" class="gal-radio" name="gal-0" id="gal-0-0" checked />
+          <input type="radio" class="gal-radio" name="gal-0" id="gal-0-1"  />
+          <input type="radio" class="gal-radio" name="gal-0" id="gal-0-2"  />
+          <input type="radio" class="gal-radio" name="gal-0" id="gal-0-3"  />
+          <input type="radio" class="gal-radio" name="gal-0" id="gal-0-4"  />
+          <input type="radio" class="gal-radio" name="gal-0" id="gal-0-5"  />
+            <div class="hero-stage">
+              <span class="stage-badge">
+                <span class="i18n-en">FEATURED CASE STUDY</span>
+                <span class="i18n-zh">精選項目案例</span>
+              </span>
+              
+            <div class="hero-slide slide-0">
+              <a href="https://cn.laiarc.com/assets/montgomery-barndo/exterior-loft.jpg" target="_blank" rel="noopener noreferrer" title="Open full resolution image">
+                <img src="../assets/montgomery-barndo/exterior-loft.jpg" alt="Exterior Hero (With Loft)"  />
+              </a>
+              <div class="stage-caption">
+                <span><span class="i18n-en">Exterior Hero (With Loft)</span><span class="i18n-zh">外觀效果圖（含觀星閣樓）</span></span>
+                <span class="zoom-hint"><span class="i18n-en">Click image to zoom ↗</span><span class="i18n-zh">點擊圖片放大 ↗</span></span>
+              </div>
+            </div>
+            <div class="hero-slide slide-1">
+              <a href="https://cn.laiarc.com/assets/montgomery-barndo/great-room.jpg" target="_blank" rel="noopener noreferrer" title="Open full resolution image">
+                <img src="../assets/montgomery-barndo/great-room.jpg" alt="1F Great Room (10-ft Ceiling)" loading="lazy" />
+              </a>
+              <div class="stage-caption">
+                <span><span class="i18n-en">1F Great Room (10-ft Ceiling)</span><span class="i18n-zh">一層大客廳（10 ft 層高）</span></span>
+                <span class="zoom-hint"><span class="i18n-en">Click image to zoom ↗</span><span class="i18n-zh">點擊圖片放大 ↗</span></span>
+              </div>
+            </div>
+            <div class="hero-slide slide-2">
+              <a href="https://cn.laiarc.com/assets/montgomery-barndo/loft-interior.jpg" target="_blank" rel="noopener noreferrer" title="Open full resolution image">
+                <img src="../assets/montgomery-barndo/loft-interior.jpg" alt="Stargazing Loft Suite Interior" loading="lazy" />
+              </a>
+              <div class="stage-caption">
+                <span><span class="i18n-en">Stargazing Loft Suite Interior</span><span class="i18n-zh">二層觀星閣樓室內</span></span>
+                <span class="zoom-hint"><span class="i18n-en">Click image to zoom ↗</span><span class="i18n-zh">點擊圖片放大 ↗</span></span>
+              </div>
+            </div>
+            <div class="hero-slide slide-3">
+              <a href="https://cn.laiarc.com/assets/montgomery-barndo/floorplan-1f-en.png" target="_blank" rel="noopener noreferrer" title="Open full resolution image">
+                <img src="../assets/montgomery-barndo/floorplan-1f-en.png" alt="Ground Floor Plan (1F)" loading="lazy" />
+              </a>
+              <div class="stage-caption">
+                <span><span class="i18n-en">Ground Floor Plan (1F)</span><span class="i18n-zh">一層高清平面圖 (1F)</span></span>
+                <span class="zoom-hint"><span class="i18n-en">Click image to zoom ↗</span><span class="i18n-zh">點擊圖片放大 ↗</span></span>
+              </div>
+            </div>
+            <div class="hero-slide slide-4">
+              <a href="https://cn.laiarc.com/assets/montgomery-barndo/floorplan-loft-en.png" target="_blank" rel="noopener noreferrer" title="Open full resolution image">
+                <img src="../assets/montgomery-barndo/floorplan-loft-en.png" alt="Stargazing Loft Plan (2F)" loading="lazy" />
+              </a>
+              <div class="stage-caption">
+                <span><span class="i18n-en">Stargazing Loft Plan (2F)</span><span class="i18n-zh">二層觀星閣樓平面圖 (2F)</span></span>
+                <span class="zoom-hint"><span class="i18n-en">Click image to zoom ↗</span><span class="i18n-zh">點擊圖片放大 ↗</span></span>
+              </div>
+            </div>
+            <div class="hero-slide slide-5">
+              <a href="https://cn.laiarc.com/assets/montgomery-barndo/exterior-base.jpg" target="_blank" rel="noopener noreferrer" title="Open full resolution image">
+                <img src="../assets/montgomery-barndo/exterior-base.jpg" alt="Single-Story Baseline Exterior" loading="lazy" />
+              </a>
+              <div class="stage-caption">
+                <span><span class="i18n-en">Single-Story Baseline Exterior</span><span class="i18n-zh">單層標準版外觀對照</span></span>
+                <span class="zoom-hint"><span class="i18n-en">Click image to zoom ↗</span><span class="i18n-zh">點擊圖片放大 ↗</span></span>
+              </div>
+            </div>
+            </div>
+            <div class="thumb-strip">
+              
+            <label class="thumb-btn" for="gal-0-0" title="Exterior Hero (With Loft)">
+              <img src="../assets/montgomery-barndo/exterior-loft.jpg" alt="Exterior Hero (With Loft)" loading="lazy" />
+            </label>
+            <label class="thumb-btn" for="gal-0-1" title="1F Great Room (10-ft Ceiling)">
+              <img src="../assets/montgomery-barndo/great-room.jpg" alt="1F Great Room (10-ft Ceiling)" loading="lazy" />
+            </label>
+            <label class="thumb-btn" for="gal-0-2" title="Stargazing Loft Suite Interior">
+              <img src="../assets/montgomery-barndo/loft-interior.jpg" alt="Stargazing Loft Suite Interior" loading="lazy" />
+            </label>
+            <label class="thumb-btn" for="gal-0-3" title="Ground Floor Plan (1F)">
+              <img src="../assets/montgomery-barndo/floorplan-1f-en.png" alt="Ground Floor Plan (1F)" loading="lazy" />
+            </label>
+            <label class="thumb-btn" for="gal-0-4" title="Stargazing Loft Plan (2F)">
+              <img src="../assets/montgomery-barndo/floorplan-loft-en.png" alt="Stargazing Loft Plan (2F)" loading="lazy" />
+            </label>
+            <label class="thumb-btn" for="gal-0-5" title="Single-Story Baseline Exterior">
+              <img src="../assets/montgomery-barndo/exterior-base.jpg" alt="Single-Story Baseline Exterior" loading="lazy" />
+            </label>
+            </div>
+          </div>
+
+          <div class="info-col">
+            <div>
+              <div class="meta-line">
+                <span><span class="i18n-en">Montgomery, Texas, USA</span><span class="i18n-zh">美國得克薩斯州 · 蒙哥馬利</span></span>
+                <span class="meta-dot">•</span>
+                <span>2026</span>
+              </div>
+              <h2 class="project-title">
+                <span class="i18n-en">Montgomery Modern Barndominium Farmhouse + Stargazing Loft</span>
+                <span class="i18n-zh">得州蒙哥馬利現代谷倉農舍 + 觀星閣樓套房</span>
+              </h2>
+              <div class="project-sub">
+                <span class="i18n-en">Single-Story Spec Home with Engineered Attic Loft Suite, Open-Sky Stargazing Terrace &amp; Interactive Bilingual Blueprint</span>
+                <span class="i18n-zh">單層樣板房 + 屋面無痕嵌入觀星閣樓套房、露天星空露台與互動式建築平面圖</span>
+              </div>
+              <p class="project-summary">
+                <span class="i18n-en">A market-ready residential design concept crafted for East Texas piney-woods living and high-converting MLS/Zillow &amp; Facebook real estate marketing. Combines a 1,800 sq ft stick-framed ground floor (3 Bed / 2.5 Bath, 10-ft ceilings, sage board-and-batten siding, Western Red Cedar timber accents, and a continuous matte-black metal roof spanning house, porches &amp; open 2-car carport) with a compact 260 sq ft attic loft suite + 105 sq ft open-sky stargazing terrace tucked seamlessly within the original roofline.</span>
+                <span class="i18n-zh">專為東得州松林地帶打造的高轉化樣板房設計方案。一層 1,800 sq ft（3 室 2.5 衛、10 英尺層高、鼠尾草綠板條掛板配西部紅雪松木與啞光黑一體式金屬屋面，涵蓋前門廊、後露台與開放式雙車棚），並在不破壞原有屋頂輪廓的前提下，於車棚上方無痕植入 260 sq ft 緊湊觀星閣樓套房與 105 sq ft 露天觀星小露台。</span>
+              </p>
+            </div>
+
+            <div class="specs-grid">
+              
+            <div class="spec-box">
+              <div class="spec-k"><span class="i18n-en">Conditioned Area</span><span class="i18n-zh">總空調面積</span></div>
+              <div class="spec-v"><span class="i18n-en">2,060 sq ft (191.4 m²)</span><span class="i18n-zh">2,060 sq ft (191.4 ㎡)</span></div>
+            </div>
+            <div class="spec-box">
+              <div class="spec-k"><span class="i18n-en">Layout</span><span class="i18n-zh">戶型配置</span></div>
+              <div class="spec-v"><span class="i18n-en">3 Bed + Loft / 3.5 Bath</span><span class="i18n-zh">3 室 + 觀星閣樓 / 3.5 衛</span></div>
+            </div>
+            <div class="spec-box">
+              <div class="spec-k"><span class="i18n-en">Ceiling Height</span><span class="i18n-zh">一層層高</span></div>
+              <div class="spec-v"><span class="i18n-en">10 ft (3.05 m) w/ Cedar Beams</span><span class="i18n-zh">10 英尺 (3.05 m) 雪松梁</span></div>
+            </div>
+            <div class="spec-box">
+              <div class="spec-k"><span class="i18n-en">Stargazing Deck</span><span class="i18n-zh">露天觀星露台</span></div>
+              <div class="spec-v"><span class="i18n-en">105 sq ft Open-to-Sky</span><span class="i18n-zh">105 sq ft 無頂露天</span></div>
+            </div>
+            </div>
+
+            <div class="tags-wrap i18n-en"><span class="tag">Sage Board &amp; Batten</span><span class="tag">Western Red Cedar</span><span class="tag">Standing-Seam Metal Roof</span><span class="tag">Engineered Attic Trusses</span><span class="tag">Skylight Soaking Tub</span><span class="tag">Interactive CAD Plan</span></div>
+            <div class="tags-wrap i18n-zh"><span class="tag">鼠尾草綠掛板</span><span class="tag">西部紅雪松</span><span class="tag">啞光黑金屬屋頂</span><span class="tag">閣樓工程桁架</span><span class="tag">天窗浸泡浴缸</span><span class="tag">互動式平面圖</span></div>
+
+            <div class="cta-row">
+              <a class="btn-primary i18n-en" href="https://cn.laiarc.com/posts/montgomery-barndo-floor-plan.html?lang=en" target="_blank" rel="noopener noreferrer">Open Interactive Floor Plan ↗</a>
+              <a class="btn-primary i18n-zh" href="https://cn.laiarc.com/posts/montgomery-barndo-floor-plan.html?lang=zh" target="_blank" rel="noopener noreferrer">開啟互動式建築平面圖 ↗</a>
+              <a class="btn-secondary" href="mailto:contact@laiarc.com?subject=Project%20Inquiry%3A%20Montgomery%20Modern%20Barndominium%20Farmhouse%20%2B%20Stargazing%20Loft">
+                <span class="i18n-en">Inquire About This Design</span>
+                <span class="i18n-zh">諮詢此設計方案</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        
+        <details class="blueprint-details">
+          <summary class="blueprint-summary">
+            <span>
+              <span class="i18n-en">📐 Expand High-Resolution Architectural Floor Plans (1F &amp; 2F Loft)</span>
+              <span class="i18n-zh">📐 展開查看一層與二層觀星閣樓高清建築平面圖</span>
+            </span>
+            <span class="summary-chevron">▼</span>
+          </summary>
+          <div class="blueprint-boards">
+            
+              <figure class="board-fig">
+                <a href="https://cn.laiarc.com/assets/montgomery-barndo/floorplan-1f-en.png" target="_blank" rel="noopener noreferrer">
+                  <img src="../assets/montgomery-barndo/floorplan-1f-en.png" alt="Ground Floor Plan (1F)" loading="lazy" />
+                </a>
+                <figcaption>
+                  <span class="i18n-en">Ground Floor Plan (1F) — Click to open full 2880×2030 PNG ↗</span>
+                  <span class="i18n-zh">一層高清平面圖 (1F) — 點擊查看 2880×2030 高清原圖 ↗</span>
+                </figcaption>
+              </figure>
+            
+              <figure class="board-fig">
+                <a href="https://cn.laiarc.com/assets/montgomery-barndo/floorplan-loft-en.png" target="_blank" rel="noopener noreferrer">
+                  <img src="../assets/montgomery-barndo/floorplan-loft-en.png" alt="Stargazing Loft Plan (2F)" loading="lazy" />
+                </a>
+                <figcaption>
+                  <span class="i18n-en">Stargazing Loft Plan (2F) — Click to open full 2880×2030 PNG ↗</span>
+                  <span class="i18n-zh">二層觀星閣樓平面圖 (2F) — 點擊查看 2880×2030 高清原圖 ↗</span>
+                </figcaption>
+              </figure>
+            
+          </div>
+        </details>
+      </article>
+      <div id="empty-state" class="empty-state">
+        <h3>
+          <span class="i18n-en">Upcoming Case Studies in Progress</span>
+          <span class="i18n-zh">該分類項目即將上新</span>
+        </h3>
+        <p>
+          <span class="i18n-en">New projects in this category will be published here soon. Select "All Projects" to explore our featured work.</span>
+          <span class="i18n-zh">更多此分類建築案例正在整理發布中，請切換至「全部項目」瀏覽最新作品。</span>
+        </p>
+      </div>
+    </div>
 
     <section class="studio-cta">
       <div>
-        <h3 id="cta-title">Have a residential, barndominium, or passive eco-home project?</h3>
-        <p id="cta-desc">More architectural case studies & interactive floor plans are added regularly. Reach out for custom design + 3D visualization inquiries.</p>
+        <h3>
+          <span class="i18n-en">Have a residential, barndominium, or passive eco-home project?</span>
+          <span class="i18n-zh">有住宅、谷倉農舍或被動式生態建築設計需求？</span>
+        </h3>
+        <p>
+          <span class="i18n-en">More architectural case studies &amp; interactive floor plans are added regularly. Reach out for custom design + 3D visualization inquiries.</span>
+          <span class="i18n-zh">本專欄將持續上新更多建築設計案例與互動圖紙；歡迎郵件聯繫定制室內外設計與寫實 3D 效果圖。</span>
+        </p>
       </div>
-      <a id="cta-btn" class="btn-primary" href="mailto:contact@laiarc.com?subject=Architectural%20Design%20Project%20Inquiry">Contact LAIARC Studio →</a>
+      <a class="btn-primary" href="mailto:contact@laiarc.com?subject=Architectural%20Design%20Project%20Inquiry">
+        <span class="i18n-en">Contact LAIARC Studio →</span>
+        <span class="i18n-zh">聯絡 LAIARC 工作室 →</span>
+      </a>
     </section>
   </main>
 
-  <div id="lightbox" class="lightbox" onclick="closeLightbox(event)">
-    <button id="lb-close" class="lightbox-close" onclick="closeLightbox(event, true)">Close ✕</button>
-    <img id="lb-img" src="" alt="" />
-    <div id="lb-cap" class="lightbox-cap"></div>
-  </div>
-
-  <footer>
-    <p id="footer-text">© 2026 LAIARC. All Rights Reserved | <a href="https://www.laiarc.com">www.laiarc.com</a> | <a href="mailto:contact@laiarc.com">contact@laiarc.com</a></p>
-  </footer>
-
   <script>
-    const params = new URLSearchParams(window.location.search);
-    if (params.get('embed') === '1') {
-      document.body.classList.add('embed-mode');
-    }
-
-    let currentLang = params.get('lang') === 'zh' ? 'zh' : 'en';
-    let currentCat = 'all';
-    let catalog = null;
-    const activeSlide = {};
-    const openDrawer = {};
-
-    // Instant built-in fallback data (automatically overridden by live projects.json fetch)
-    const FALLBACK_CATALOG = {
-      categories: [
-        { id: 'all', en: 'All Projects', zh: '全部項目' },
-        { id: 'residential', en: 'Residential & Barndominium', zh: '現代住宅與谷倉農舍' },
-        { id: 'passive', en: 'Passive & Off-Grid', zh: '被動式與離網生態' },
-        { id: 'hospitality', en: 'Resort & Hospitality', zh: '度假村與文旅規劃' }
-      ],
-      projects: [
-        {
-          id: 'montgomery-barndominium-loft',
-          featured: true,
-          category: 'residential',
-          year: '2026',
-          location: { en: 'Montgomery, Texas, USA', zh: '美國得克薩斯州 · 蒙哥馬利' },
-          title: {
-            en: 'Montgomery Modern Barndominium Farmhouse + Stargazing Loft',
-            zh: '得州蒙哥馬利現代谷倉農舍 + 觀星閣樓套房'
-          },
-          subtitle: {
-            en: 'Single-Story Spec Home with Engineered Attic Loft Suite, Open-Sky Stargazing Terrace & Interactive Bilingual Blueprint',
-            zh: '單層樣板房 + 屋面無痕嵌入觀星閣樓套房、露天星空露台與互動式建築平面圖'
-          },
-          summary: {
-            en: 'A market-ready residential design concept crafted for East Texas piney-woods living and high-converting MLS/Zillow & Facebook real estate marketing. Combines a 1,800 sq ft stick-framed ground floor (3 Bed / 2.5 Bath, 10-ft ceilings, sage board-and-batten siding, Western Red Cedar timber accents, and a continuous matte-black metal roof spanning house, porches & open 2-car carport) with a compact 260 sq ft attic loft suite + 105 sq ft open-sky stargazing terrace tucked seamlessly within the original roofline.',
-            zh: '專為東得州松林地帶打造的高轉化樣板房設計方案。一層 1,800 sq ft（3 室 2.5 衛、10 英尺層高、鼠尾草綠板條掛板配西部紅雪松木與啞光黑一體式金屬屋面，涵蓋前門廊、後露台與開放式雙車棚），並在不破壞原有屋頂輪廓的前提下，於車棚上方無痕植入 260 sq ft 緊湊觀星閣樓套房與 105 sq ft 露天觀星小露台。'
-          },
-          specs: [
-            { label: { en: 'Conditioned Area', zh: '總空調面積' }, value: { en: '2,060 sq ft (191.4 m²)', zh: '2,060 sq ft (191.4 ㎡)' } },
-            { label: { en: 'Layout', zh: '戶型配置' }, value: { en: '3 Bed + Loft / 3.5 Bath', zh: '3 室 + 觀星閣樓 / 3.5 衛' } },
-            { label: { en: 'Ceiling Height', zh: '一層層高' }, value: { en: '10 ft (3.05 m) w/ Cedar Beams', zh: '10 英尺 (3.05 m) 雪松梁' } },
-            { label: { en: 'Stargazing Deck', zh: '露天觀星露台' }, value: { en: '105 sq ft Open-to-Sky', zh: '105 sq ft 無頂露天' } }
-          ],
-          tags: {
-            en: ['Sage Board & Batten', 'Western Red Cedar', 'Standing-Seam Metal Roof', 'Engineered Attic Trusses', 'Skylight Soaking Tub', 'Interactive CAD Plan'],
-            zh: ['鼠尾草綠掛板', '西部紅雪松', '啞光黑金屬屋頂', '閣樓工程桁架', '天窗浸泡浴缸', '互動式平面圖']
-          },
-          cover: '../assets/montgomery-barndo/exterior-loft.jpg',
-          interactiveUrl: '../posts/montgomery-barndo-floor-plan.html?lang=en',
-          interactiveEmbedUrl: '../posts/montgomery-barndo-floor-plan.html?lang=en&embed=1',
-          gallery: [
-            { src: '../assets/montgomery-barndo/exterior-loft.jpg', label: { en: 'Exterior Hero (With Loft)', zh: '外觀效果圖（含觀星閣樓）' } },
-            { src: '../assets/montgomery-barndo/great-room.jpg', label: { en: '1F Great Room (10-ft Ceiling)', zh: '一層大客廳（10 ft 層高）' } },
-            { src: '../assets/montgomery-barndo/loft-interior.jpg', label: { en: 'Stargazing Loft Suite Interior', zh: '二層觀星閣樓室內' } },
-            { src: '../assets/montgomery-barndo/floorplan-1f-en.png', label: { en: 'Ground Floor Plan (1F)', zh: '一層高清平面圖 (1F)' } },
-            { src: '../assets/montgomery-barndo/floorplan-loft-en.png', label: { en: 'Stargazing Loft Plan (2F)', zh: '二層觀星閣樓平面圖 (2F)' } },
-            { src: '../assets/montgomery-barndo/exterior-base.jpg', label: { en: 'Single-Story Baseline Exterior', zh: '單層標準版外觀對照' } }
-          ]
-        }
-      ]
-    };
-
-    const t = (en, zh) => (currentLang === 'zh' ? zh : en);
-
-    function renderStaticChrome() {
-      document.documentElement.lang = currentLang === 'zh' ? 'zh-CN' : 'en';
-      document.title = t('Projects & Architectural Case Studies | LAIARC', '建築項目專欄與案例庫 | LAIARC');
-      document.getElementById('hub-eyebrow').textContent = t('LAIARC DESIGN PORTFOLIO', 'LAIARC 建築設計作品專欄');
-      document.getElementById('hub-title').textContent = t('Featured Architectural Projects', '精選建築設計項目與互動圖紙');
-      document.getElementById('hub-desc').textContent = t(
-        'Design-led residential architecture, modern barndominiums, passive eco-homes, interactive CAD floor plans, and photorealistic 3D visualization—continuously updated with new case studies.',
-        '聚焦現代住宅、谷倉農舍、被動式生態建築與互動式建築平面圖，持續更新更多原創落地與概念項目。'
-      );
-      document.getElementById('cta-title').textContent = t(
-        'Have a residential, barndominium, or passive eco-home project?',
-        '有住宅、谷倉農舍或被動式生態建築設計需求？'
-      );
-      document.getElementById('cta-desc').textContent = t(
-        'More architectural case studies & interactive floor plans are added regularly. Reach out for custom design + 3D visualization inquiries.',
-        '本專欄將持續上新更多建築設計案例與互動圖紙；歡迎郵件聯繫定制室內外設計與寫實 3D 效果圖。'
-      );
-      document.getElementById('cta-btn').textContent = t('Contact LAIARC Studio →', '聯絡 LAIARC 工作室 →');
-      document.getElementById('lb-close').textContent = t('Close ✕', '關閉 ✕');
-      document.getElementById('nav-en').textContent = t('Home', 'EN 主站');
-      document.getElementById('nav-cn').textContent = t('CN Site', '中文站');
-      document.getElementById('nav-shop').textContent = t('SHOP ↗', '官方商城 ↗');
-      document.getElementById('nav-contact').textContent = t('Contact', '聯絡合作');
-      document.getElementById('lang-en').classList.toggle('active', currentLang === 'en');
-      document.getElementById('lang-zh').classList.toggle('active', currentLang === 'zh');
-    }
-
-    function renderFilters() {
-      const bar = document.getElementById('filter-bar');
-      const allProjects = catalog.projects || [];
-      bar.innerHTML = (catalog.categories || []).map(cat => {
-        const count = cat.id === 'all'
-          ? allProjects.length
-          : allProjects.filter(p => p.category === cat.id).length;
-        return `<button class="filter-pill ${currentCat === cat.id ? 'active' : ''}" onclick="setCat('${cat.id}')">
-          ${cat[currentLang]}<span class="pill-count">(${count})</span>
-        </button>`;
-      }).join('');
-    }
-
-    function renderProjects() {
-      const container = document.getElementById('project-list');
-      const items = (catalog.projects || []).filter(p => currentCat === 'all' || p.category === currentCat);
-
-      if (!items.length) {
-        container.innerHTML = `<div class="empty-state">
-          <h3>${t('Upcoming Case Studies in Progress', '該分類項目即將上新')}</h3>
-          <p>${t('New projects in this category will be published here soon. Select "All Projects" to explore our latest featured work.', '更多此分類建築案例正在整理發布中，請切換至「全部項目」瀏覽最新上線作品。')}</p>
-        </div>`;
-        return;
+    (function () {
+      var params = new URLSearchParams(window.location.search);
+      function applyLang(l) {
+        var isZh = l === 'zh';
+        document.body.classList.toggle('lang-zh', isZh);
+        document.documentElement.lang = isZh ? 'zh-CN' : 'en';
+        var enBtn = document.getElementById('lang-en');
+        var zhBtn = document.getElementById('lang-zh');
+        if (enBtn) enBtn.classList.toggle('active', !isZh);
+        if (zhBtn) zhBtn.classList.toggle('active', isZh);
       }
-
-      container.innerHTML = items.map(p => {
-        const slideIdx = activeSlide[p.id] || 0;
-        const gallery = p.gallery || [{ src: p.cover, label: p.title }];
-        const activeImg = gallery[slideIdx] || gallery[0];
-        const isDrawerOpen = !!openDrawer[p.id];
-        const langParam = currentLang === 'zh' ? 'zh' : 'en';
-        const fullUrl = p.interactiveUrl ? p.interactiveUrl.replace(/lang=(en|zh)/, `lang=${langParam}`) : '#';
-        const embedUrl = p.interactiveEmbedUrl ? p.interactiveEmbedUrl.replace(/lang=(en|zh)/, `lang=${langParam}`) : '';
-
-        return `
-          <article class="project-card" id="card-${p.id}">
-            <div class="project-top">
-              <div class="media-col">
-                <div class="hero-stage" onclick="openLightbox('${p.id}')">
-                  <img src="${activeImg.src}" alt="${p.title[currentLang]}" />
-                  <span class="stage-badge">${p.featured ? t('FEATURED CASE STUDY', '精選項目') : p.year}</span>
-                  <div class="stage-caption">
-                    <span>${activeImg.label[currentLang]}</span>
-                    <span style="opacity:0.8;font-size:11.5px;">${t('Click to enlarge ⤢', '點擊放大 ⤢')}</span>
-                  </div>
-                </div>
-                <div class="thumb-strip">
-                  ${gallery.map((g, idx) => `
-                    <button class="thumb-btn ${idx === slideIdx ? 'active' : ''}" onclick="setSlide('${p.id}', ${idx})" title="${g.label[currentLang]}">
-                      <img src="${g.src}" alt="${g.label[currentLang]}" loading="lazy" />
-                    </button>
-                  `).join('')}
-                </div>
-              </div>
-
-              <div class="info-col">
-                <div>
-                  <div class="meta-line">
-                    <span>${p.location[currentLang]}</span>
-                    <span class="meta-dot">•</span>
-                    <span>${p.year}</span>
-                  </div>
-                  <h2 class="project-title">${p.title[currentLang]}</h2>
-                  <div class="project-sub">${p.subtitle[currentLang]}</div>
-                  <p class="project-summary">${p.summary[currentLang]}</p>
-                </div>
-
-                <div class="specs-grid">
-                  ${(p.specs || []).map(s => `
-                    <div class="spec-box">
-                      <div class="spec-k">${s.label[currentLang]}</div>
-                      <div class="spec-v">${s.value[currentLang]}</div>
-                    </div>
-                  `).join('')}
-                </div>
-
-                <div class="tags-wrap">
-                  ${(p.tags[currentLang] || []).map(tg => `<span class="tag">${tg}</span>`).join('')}
-                </div>
-
-                <div class="cta-row">
-                  ${embedUrl ? `
-                    <button class="btn-primary" onclick="toggleDrawer('${p.id}')">
-                      ${isDrawerOpen ? t('Hide Interactive Blueprint ▲', '收起互動平面圖 ▲') : t('Inspect Interactive Blueprint ▼', '展開互動建築平面圖 ▼')}
-                    </button>
-                  ` : ''}
-                  ${p.interactiveUrl ? `
-                    <a class="btn-secondary" href="${fullUrl}" target="_blank" rel="noopener noreferrer">
-                      ${t('Open Full-Screen Blueprint ↗', '新視窗全螢幕檢視 ↗')}
-                    </a>
-                  ` : ''}
-                </div>
-              </div>
-            </div>
-
-            ${embedUrl ? `
-              <div class="inline-plan-drawer ${isDrawerOpen ? 'open' : ''}">
-                <div class="drawer-bar">
-                  <span><strong>${t('Interactive Floor Plan:', '互動式建築平面圖：')}</strong> ${p.title[currentLang]}</span>
-                  <button class="seg-btn" style="color:#eab308;" onclick="toggleDrawer('${p.id}')">${t('Close ✕', '關閉 ✕')}</button>
-                </div>
-                ${isDrawerOpen ? `<iframe class="drawer-iframe" src="${embedUrl}" title="${p.title[currentLang]}"></iframe>` : ''}
-              </div>
-            ` : ''}
-          </article>
-        `;
-      }).join('');
-    }
-
-    function renderAll() {
-      try { renderStaticChrome(); } catch (e) { console.error(e); }
-      try { renderFilters(); } catch (e) { console.error(e); }
-      try { renderProjects(); } catch (e) { console.error(e); }
-    }
-
-    function setLang(l) { currentLang = l; renderAll(); }
-    function setCat(c) { currentCat = c; renderFilters(); renderProjects(); }
-    function setSlide(pid, idx) { activeSlide[pid] = idx; renderProjects(); }
-    function toggleDrawer(pid) { openDrawer[pid] = !openDrawer[pid]; renderProjects(); }
-
-    function openLightbox(pid) {
-      const p = (catalog.projects || []).find(x => x.id === pid);
-      if (!p) return;
-      const g = (p.gallery || [])[activeSlide[pid] || 0];
-      if (!g) return;
-      document.getElementById('lb-img').src = g.src;
-      document.getElementById('lb-cap').textContent = `${p.title[currentLang]} — ${g.label[currentLang]}`;
-      document.getElementById('lightbox').classList.add('open');
-    }
-    function closeLightbox(e, force = false) {
-      if (force || e.target.id === 'lightbox') document.getElementById('lightbox').classList.remove('open');
-    }
-    document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeLightbox(e, true); });
-
-    async function init() {
-      catalog = FALLBACK_CATALOG;
-      renderAll();
-      try {
-        const res = await fetch('./projects.json?v=' + Date.now(), { cache: 'no-store' });
-        if (res.ok) {
-          catalog = await res.json();
-          renderAll();
-        }
-      } catch (err) {
-        console.warn('Using bundled projects catalog fallback:', err);
-      }
-    }
-
-    if (document.readyState === 'loading') {
-      document.addEventListener('DOMContentLoaded', init);
-    } else {
-      init();
-    }
+      window.setLang = applyLang;
+      window.setCat = function (cat) {
+        var pills = document.querySelectorAll('.filter-pill');
+        pills.forEach(function (p) { p.classList.toggle('active', p.getAttribute('data-cat') === cat); });
+        var cards = document.querySelectorAll('.project-card');
+        var visible = 0;
+        cards.forEach(function (c) {
+          var show = cat === 'all' || c.getAttribute('data-category') === cat;
+          c.classList.toggle('hidden-card', !show);
+          if (show) visible++;
+        });
+        var empty = document.getElementById('empty-state');
+        if (empty) empty.classList.toggle('show', visible === 0);
+      };
+      if (params.get('lang') === 'zh') applyLang('zh');
+    })();
   </script>
 </body>
 </html>
