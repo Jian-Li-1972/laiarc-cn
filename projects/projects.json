@@ -1,0 +1,72 @@
+{
+  "updatedAt": "2026-12-29",
+  "categories": [
+    { "id": "all", "en": "All Projects", "zh": "全部項目" },
+    { "id": "residential", "en": "Residential & Barndominium", "zh": "現代住宅與谷倉農舍" },
+    { "id": "passive", "en": "Passive & Off-Grid", "zh": "被動式與離網生態" },
+    { "id": "hospitality", "en": "Resort & Hospitality", "zh": "度假村與文旅規劃" }
+  ],
+  "projects": [
+    {
+      "id": "montgomery-barndominium-loft",
+      "featured": true,
+      "category": "residential",
+      "year": "2026",
+      "location": {
+        "en": "Montgomery, Texas, USA",
+        "zh": "美國得克薩斯州 · 蒙哥馬利"
+      },
+      "title": {
+        "en": "Montgomery Modern Barndominium Farmhouse + Stargazing Loft",
+        "zh": "得州蒙哥馬利現代谷倉農舍 + 觀星閣樓套房"
+      },
+      "subtitle": {
+        "en": "Single-Story Spec Home with Engineered Attic Loft Suite, Open-Sky Stargazing Terrace & Interactive Bilingual Blueprint",
+        "zh": "單層樣板房 + 屋面無痕嵌入觀星閣樓套房、露天星空露台與互動式建築平面圖"
+      },
+      "summary": {
+        "en": "A market-ready residential design concept crafted for East Texas piney-woods living and high-converting MLS/Zillow & Facebook real estate marketing. Combines a 1,800 sq ft stick-framed ground floor (3 Bed / 2.5 Bath, 10-ft ceilings, sage board-and-batten siding, Western Red Cedar timber accents, and a continuous matte-black metal roof spanning house, porches & open 2-car carport) with a compact 260 sq ft attic loft suite + 105 sq ft open-sky stargazing terrace tucked seamlessly within the original roofline.",
+        "zh": "專為東得州松林地帶打造的高轉化樣板房設計方案。一層 1,800 sq ft（3 室 2.5 衛、10 英尺層高、鼠尾草綠板條掛板配西部紅雪松木與啞光黑一體式金屬屋面，涵蓋前門廊、後露台與開放式雙車棚），並在不破壞原有屋頂輪廓的前提下，於車棚上方無痕植入 260 sq ft 緊湊觀星閣樓套房與 105 sq ft 露天觀星小露台。"
+      },
+      "specs": [
+        { "label": { "en": "Conditioned Area", "zh": "總空調面積" }, "value": { "en": "2,060 sq ft (191.4 m²)", "zh": "2,060 sq ft (191.4 ㎡)" } },
+        { "label": { "en": "Layout", "zh": "戶型配置" }, "value": { "en": "3 Bed + Loft / 3.5 Bath", "zh": "3 室 + 觀星閣樓 / 3.5 衛" } },
+        { "label": { "en": "Ceiling Height", "zh": "一層層高" }, "value": { "en": "10 ft (3.05 m) w/ Cedar Beams", "zh": "10 英尺 (3.05 m) 雪松梁" } },
+        { "label": { "en": "Stargazing Deck", "zh": "露天觀星露台" }, "value": { "en": "105 sq ft Open-to-Sky", "zh": "105 sq ft 無頂露天" } }
+      ],
+      "tags": {
+        "en": ["Sage Board & Batten", "Western Red Cedar", "Standing-Seam Metal Roof", "Engineered Attic Trusses", "Skylight Soaking Tub", "Interactive CAD Plan"],
+        "zh": ["鼠尾草綠掛板", "西部紅雪松", "啞光黑金屬屋頂", "閣樓工程桁架", "天窗浸泡浴缸", "互動式平面圖"]
+      },
+      "cover": "../assets/montgomery-barndo/exterior-loft.jpg",
+      "interactiveUrl": "../posts/montgomery-barndo-floor-plan.html?lang=en",
+      "interactiveEmbedUrl": "../posts/montgomery-barndo-floor-plan.html?lang=en&embed=1",
+      "gallery": [
+        {
+          "src": "../assets/montgomery-barndo/exterior-loft.jpg",
+          "label": { "en": "Exterior Hero (With Loft)", "zh": "外觀效果圖（含觀星閣樓）" }
+        },
+        {
+          "src": "../assets/montgomery-barndo/great-room.jpg",
+          "label": { "en": "1F Great Room (10-ft Ceiling)", "zh": "一層大客廳（10 ft 層高）" }
+        },
+        {
+          "src": "../assets/montgomery-barndo/loft-interior.jpg",
+          "label": { "en": "Stargazing Loft Suite Interior", "zh": "二層觀星閣樓室內" }
+        },
+        {
+          "src": "../assets/montgomery-barndo/floorplan-1f-en.png",
+          "label": { "en": "Ground Floor Plan (1F)", "zh": "一層高清平面圖 (1F)" }
+        },
+        {
+          "src": "../assets/montgomery-barndo/floorplan-loft-en.png",
+          "label": { "en": "Stargazing Loft Plan (2F)", "zh": "二層觀星閣樓平面圖 (2F)" }
+        },
+        {
+          "src": "../assets/montgomery-barndo/exterior-base.jpg",
+          "label": { "en": "Single-Story Baseline Exterior", "zh": "單層標準版外觀對照" }
+        }
+      ]
+    }
+  ]
+}
