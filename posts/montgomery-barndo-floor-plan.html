@@ -1553,8 +1553,8 @@
 
       const gL = el('g', { 'pointer-events': 'none' }, svg);
       drawLabelPill(gL, 9.2, 21.8, t('主臥 Primary Bed', 'Primary Bedroom'), `${fmtLen(15)} × ${fmtLen(14.5)}`);
-      drawLabelPill(gL, 6.9, 13.0, t('主衛 Bath 1', 'Primary Bath'), `${fmtLen(10)} × ${fmtLen(15.5)}`);
-      drawLabelPill(gL, 12.1, 12.2, t('衣帽間 WIC', 'Walk-In Closet'));
+      drawLabelPill(gL, 6.7, 13.0, t('主衛 Bath 1', 'Primary Bath'), `${fmtLen(10)} × ${fmtLen(15.5)}`);
+      drawLabelPill(gL, 12.5, 12.4, t('衣帽間', 'WIC'));
       drawLabelPill(gL, 22.8, 8.6, t('大客廳 Great Room', 'Great Room'), t('10 ft 層高 · 開放式客餐廚', '10 ft Ceiling · Open Living'));
       drawLabelPill(gL, 35.2, 8.8, t('餐廳 Dining', 'Dining'));
       drawLabelPill(gL, 35.4, 25.4, t('廚房 Kitchen', 'Kitchen'));
@@ -1566,7 +1566,7 @@
       drawLabelPill(gL, 54.4, 20.5, t('次臥 3 Bed 3', 'Bedroom 3'), `${fmtLen(11)} × ${fmtLen(11)}`);
       drawLabelPill(gL, 71.0, 25.8, t('開放式雙車棚（上方閣樓）', 'Open 2-Car Carport (Loft Above)'), `${fmtLen(22)} × ${fmtLen(30)}`);
       drawLabelPill(gL, 25.6, -4.2, t('前門廊 Covered Front Porch', 'Covered Front Porch'), `${fmtLen(42.5)} × ${fmtLen(8)}`);
-      drawLabelPill(gL, 27.2, 38.2, t('後院休閒露台 Back Porch', 'Covered Back Porch'), `${fmtLen(25.5)} × ${fmtLen(10)}`);
+      drawLabelPill(gL, 32.5, 38.2, t('後院休閒露台 Back Porch', 'Covered Back Porch'), `${fmtLen(25.5)} × ${fmtLen(10)}`);
 
       const gD = el('g', { display: layers.dims ? 'inline' : 'none' }, svg);
       drawDimH(gD, 0, 60, 44.2, `${t('主體', 'Main')} ${fmtLen(60)}`, 1);
@@ -1597,12 +1597,12 @@
       lineFt(gRoof, 28, 22, 28, 28, { stroke: '#94a3b8', 'stroke-width': 1.3, 'marker-end': 'url(#arrow-stair)' });
 
       lineFt(gRoof, 60, 0, 60, 30, { stroke: '#94a3b8', 'stroke-width': 1.2, 'stroke-dasharray': '5,5' });
-      addText(gRoof, fx(60), fy(2.2), t('一層主體/車棚分界線 (x=60\')', '1F House / Carport Line (x=60\')'), { 'font-size': 12, fill: '#64748b' });
+      addText(gRoof, fx(47.8), fy(2.2), t('一層主體/車棚分界 →', '1F Carport Line →'), { 'font-size': 12, fill: '#64748b' });
 
       rectFt(gRoof, 56.5, 0, 25.5, 7.5, { fill: 'url(#pat-eave)', stroke: '#94a3b8', 'stroke-width': 1 });
       rectFt(gRoof, 56.5, 22.5, 25.5, 7.5, { fill: 'url(#pat-eave)', stroke: '#94a3b8', 'stroke-width': 1 });
-      addText(gRoof, fx(69), fy(4.5), t('南坡低矮屋檐（內嵌定制衣櫃與儲物暗櫃）', 'South Low Eave (Built-In Wardrobes & Storage)'), { 'font-size': 12, fill: '#64748b' });
-      addText(gRoof, fx(69), fy(26.2), t('北坡屋面 + 平坡老虎窗（Shed Dormer 採光增高）', 'North Roof Slope + Low-Profile Shed Dormer'), { 'font-size': 12, fill: '#64748b' });
+      addText(gRoof, fx(69), fy(3.5), t('南坡低矮屋檐（內嵌定制衣櫃與儲物暗櫃）', 'South Low Eave (Built-In Wardrobes & Storage)'), { 'font-size': 12, fill: '#64748b' });
+      addText(gRoof, fx(69), fy(28.2), t('北坡屋面 + 平坡老虎窗（Shed Dormer 採光增高）', 'North Roof Slope + Low-Profile Shed Dormer'), { 'font-size': 12, fill: '#64748b' });
 
       const gFlr = el('g', {}, svg);
       rectFt(gFlr, 56.5, 7.5, 18.0, 15.0, { fill: 'url(#pat-wood)' });
@@ -1628,7 +1628,7 @@
       lineFt(g, 49.0, 14.1, 59.8, 14.1, { stroke: '#0f172a', 'stroke-width': 2.5 });
       lineFt(g, 49.0, 11.0, 59.8, 11.0, { stroke: '#0f172a', 'stroke-width': 2.5 });
       rectFt(g, 56.7, 7.7, 5.5, 2.3, { fill: '#7d8e79', stroke: '#4b5b48', 'stroke-width': 1.2 });
-      addText(g, fx(59.45), fy(8.85), t('矮檐儲物櫃', 'Eaves Closet'), { 'font-size': 12, fill: '#ffffff', 'font-weight': 600 });
+      addText(g, fx(59.45), fy(8.85), t('儲物櫃', 'Closet'), { 'font-size': 12, fill: '#ffffff', 'font-weight': 600 });
 
       rectFt(g, 60.0, 20.1, 6.2, 2.2, { fill: '#c89b6e', stroke: '#7c4e26', 'stroke-width': 1.4, rx: 1.5 });
       rectFt(g, 62.4, 20.8, 1.4, 0.9, { fill: '#334155', stroke: '#0f172a', 'stroke-width': 1, rx: 1 });
@@ -1639,7 +1639,10 @@
       rectFt(g, 67.0, 17.2, 2.7, 5.0, { fill: '#ffffff', stroke: '#334155', 'stroke-width': 1.6, rx: 12 });
       rectFt(g, 67.35, 17.6, 2.0, 4.2, { fill: '#f0f9ff', stroke: '#64748b', 'stroke-width': 0.9, rx: 9 });
       rectFt(g, 66.9, 18.2, 2.9, 3.8, { fill: '#bae6fd', 'fill-opacity': 0.25, stroke: '#0284c7', 'stroke-width': 1.4, 'stroke-dasharray': '4,2' });
-      addText(g, fx(68.35), fy(20.1), t('天窗浴缸', 'Skylight Tub'), { 'font-size': 12, fill: '#0369a1', 'font-weight': 700 });
+      addText(g, fx(68.35), fy(19.7), t('天窗浴缸', 'Skylight'), {
+        'font-size': 11, fill: '#0369a1', 'font-weight': 700,
+        transform: `rotate(-90 ${fx(68.35)} ${fy(19.7)})`
+      });
       rectFt(g, 71.1, 20.5, 3.1, 1.8, { fill: '#7d8e79', stroke: '#4b5b48', 'stroke-width': 1.2 });
       drawSink(g, 72.65, 21.4, 1.5, 1.0);
       drawToilet(g, 73.1, 18.0, 'west');
@@ -1651,22 +1654,22 @@
       drawBed(g, 66.0, 7.7, 5.0, 6.6, 'south');
       rectFt(g, 64.8, 13.8, 7.4, 2.2, { fill: '#ebe4d6', stroke: '#c8bca6', 'stroke-width': 1, 'stroke-dasharray': '3,2', rx: 2 });
 
-      const l1x = fx(77.5), l1y = fy(18.5);
+      const l1x = fx(77.3), l1y = fy(18.5);
       const lg1 = el('g', { transform: `rotate(14 ${l1x} ${l1y})` }, g);
       el('rect', { x: l1x - 14, y: l1y - 34, width: 28, height: 68, fill: '#f5f0e6', stroke: '#7c4e26', 'stroke-width': 1.3, rx: 4 }, lg1);
       el('rect', { x: l1x - 11, y: l1y - 30, width: 22, height: 14, fill: '#d6b68d', stroke: '#8c6b43', 'stroke-width': 0.9, rx: 2 }, lg1);
 
-      const l2x = fx(77.5), l2y = fy(11.5);
+      const l2x = fx(77.3), l2y = fy(11.5);
       const lg2 = el('g', { transform: `rotate(-14 ${l2x} ${l2y})` }, g);
       el('rect', { x: l2x - 14, y: l2y - 34, width: 28, height: 68, fill: '#f5f0e6', stroke: '#7c4e26', 'stroke-width': 1.3, rx: 4 }, lg2);
       el('rect', { x: l2x - 11, y: l2y + 16, width: 22, height: 14, fill: '#d6b68d', stroke: '#8c6b43', 'stroke-width': 0.9, rx: 2 }, lg2);
 
-      el('circle', { cx: fx(77.6), cy: fy(15.0), r: 10, fill: '#b47b48', stroke: '#6c3f1a', 'stroke-width': 1.2 }, g);
-      const tx = fx(80.4), ty = fy(15.0);
-      el('circle', { cx: tx, cy: ty, r: 11, fill: '#1e293b', 'fill-opacity': 0.12, stroke: '#1e293b', 'stroke-width': 1, 'stroke-dasharray': '2,2' }, g);
-      el('line', { x1: tx - 9, y1: ty + 6, x2: tx + 9, y2: ty - 6, stroke: '#92400e', 'stroke-width': 3.5, 'stroke-linecap': 'round' }, g);
+      el('circle', { cx: fx(77.4), cy: fy(15.0), r: 10, fill: '#b47b48', stroke: '#6c3f1a', 'stroke-width': 1.2 }, g);
+      const tx = fx(80.2), ty = fy(15.2);
+      el('circle', { cx: tx, cy: ty, r: 10, fill: '#1e293b', 'fill-opacity': 0.12, stroke: '#1e293b', 'stroke-width': 1, 'stroke-dasharray': '2,2' }, g);
+      el('line', { x1: tx - 8, y1: ty + 5, x2: tx + 8, y2: ty - 5, stroke: '#92400e', 'stroke-width': 3.5, 'stroke-linecap': 'round' }, g);
       el('circle', { cx: tx, cy: ty, r: 2.5, fill: '#0f172a' }, g);
-      addText(g, tx, ty + 18, t('望遠鏡位', 'Telescope'), { 'font-size': 12, fill: '#1e293b', 'font-weight': 600 });
+      addText(g, fx(79.3), fy(13.5), t('望遠鏡', 'Scope'), { 'font-size': 11.5, fill: '#1e293b', 'font-weight': 600 });
       [9.5, 13.5, 16.5, 20.5].forEach(ly => el('circle', { cx: fx(75.0), cy: fy(ly), r: 3.5, fill: '#f59e0b', stroke: '#92400e', 'stroke-width': 0.8 }, g));
 
       const gW = el('g', {}, svg);
@@ -1698,11 +1701,11 @@
       el('path', { d: `M ${fx(59.8)} ${fy(12.5)} L ${fx(63.5)} ${fy(15.2)} L ${fx(76.2)} ${fy(14.0)}`, fill: 'none', stroke: '#059669', 'stroke-width': 2.5, 'stroke-dasharray': '6,4', 'marker-end': 'url(#arrow-flow)' }, gFl);
 
       const gL = el('g', { 'pointer-events': 'none' }, svg);
-      drawLabelPill(gL, 63.0, 16.0, t('學習工作區 Study', 'Study Desk Nook'), `${fmtLen(7)} × ${fmtLen(6)}`);
-      drawLabelPill(gL, 71.2, 19.6, t('閣樓衛浴 Bath', 'Loft Bath'), `${fmtLen(8)} × ${fmtLen(6)}`);
-      drawLabelPill(gL, 68.5, 15.0, t('睡眠區 Sleeping Nook', 'Sleeping Nook'), `${fmtLen(12)} × ${fmtLen(9)}`);
-      drawLabelPill(gL, 78.2, 23.6, t('露天觀星小露台 Stargazing Terrace', 'Open-Sky Stargazing Terrace'), `${fmtLen(7.5)} × ${fmtLen(14)} · Open to Sky`);
-      drawLabelPill(gL, 58.6, 15.4, t('樓梯到達廳', 'Stair Landing'));
+      drawLabelPill(gL, 62.2, 16.9, t('學習工作區', 'Study Nook'), `${fmtLen(7)} × ${fmtLen(6)}`);
+      drawLabelPill(gL, 72.5, 19.3, t('閣樓衛浴', 'Bath'), `${fmtLen(8)} × ${fmtLen(6)}`);
+      drawLabelPill(gL, 69.2, 14.3, t('睡眠區', 'Sleeping Nook'), `${fmtLen(12)} × ${fmtLen(9)}`);
+      drawLabelPill(gL, 78.8, 25.0, t('露天觀星露台', 'Stargazing Terrace'), `${fmtLen(7.5)} × ${fmtLen(14)}`);
+      drawLabelPill(gL, 61.8, 12.6, t('到達廳', 'Landing'));
 
       const gD = el('g', { display: layers.dims ? 'inline' : 'none' }, svg);
       drawDimH(gD, 56.5, 74.5, 33.2, `${t('閣樓室內', 'Loft')} ${fmtLen(18)}`, 1);
@@ -1723,10 +1726,11 @@
 
       const sx = 1090, sy = 838;
       const barLen = currentUnit === 'imperial' ? 10 * S : (3 / 0.3048) * S;
-      const barLbl = currentUnit === 'imperial' ? '0          5 ft        10 ft' : '0          1.5 m       3 m';
       el('rect', { x: sx, y: sy - 5, width: barLen / 2, height: 5, fill: '#1e293b' }, g);
       el('rect', { x: sx + barLen / 2, y: sy - 5, width: barLen / 2, height: 5, fill: '#ffffff', stroke: '#1e293b', 'stroke-width': 1 }, g);
-      addText(g, sx + barLen / 2, sy - 14, barLbl, { 'font-size': 12, fill: '#475569', 'font-weight': 500 });
+      addText(g, sx, sy - 14, '0', { 'font-size': 12, fill: '#475569', 'font-weight': 500 });
+      addText(g, sx + barLen / 2, sy - 14, currentUnit === 'imperial' ? '5 ft' : '1.5 m', { 'font-size': 12, fill: '#475569', 'font-weight': 500 });
+      addText(g, sx + barLen, sy - 14, currentUnit === 'imperial' ? '10 ft' : '3 m', { 'font-size': 12, fill: '#475569', 'font-weight': 500 });
     }
 
     // =========================================================================
