@@ -1,0 +1,343 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 1060" width="1400" height="1060">
+  <defs>
+    <style>
+      .bg { fill: #fcfbf8; }
+      .grid { stroke: #efece4; stroke-width: 0.8; }
+      .wall-ex { fill: #2b2d30; stroke: #111; stroke-width: 1; }
+      .wall-new { fill: #8c5a3c; stroke: #4a2c1a; stroke-width: 1.2; }
+      .wall-part { fill: #64748b; stroke: #334155; stroke-width: 0.8; }
+      .glass { fill: #e0f2fe; stroke: #0284c7; stroke-width: 2; }
+      .furn { fill: #f5efe6; stroke: #78716c; stroke-width: 1.2; }
+      .wood { fill: #e8d5b7; stroke: #7c5a3a; stroke-width: 1.3; }
+      .stone { fill: #eceae4; stroke: #a8a29e; stroke-width: 1; }
+      .garden { fill: #eef5ea; stroke: #94b487; stroke-width: 1; }
+      .pergola { fill: none; stroke: #8c6239; stroke-width: 2; stroke-dasharray: 8 4; }
+      .skylight { fill: #bae6fd; fill-opacity: 0.35; stroke: #0369a1; stroke-width: 1.5; stroke-dasharray: 6 4; }
+      .steel { stroke: #dc2626; stroke-width: 2.5; stroke-dasharray: 10 5; fill: none; }
+      .arch { stroke: #b45309; stroke-width: 2; stroke-dasharray: 4 3; fill: none; }
+      .dim-line { stroke: #1e293b; stroke-width: 1; }
+      .dim-txt { font-family: Consolas, monospace; font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+      .title { font-family: "Segoe UI", Arial, sans-serif; font-size: 20px; font-weight: 800; fill: #1e293b; letter-spacing: 0.5px; }
+      .sub { font-family: "Segoe UI", Arial, sans-serif; font-size: 12.5px; fill: #475569; }
+      .room { font-family: "Segoe UI", Arial, sans-serif; font-size: 13px; font-weight: 800; fill: #1e293b; }
+      .room-sub { font-family: Consolas, monospace; font-size: 11px; fill: #475569; }
+      .callout { font-family: "Segoe UI", Arial, sans-serif; font-size: 11px; font-weight: 700; fill: #9a3412; }
+      .blue-txt { font-family: Consolas, monospace; font-size: 10.5px; font-weight: 700; fill: #0369a1; }
+      .red-txt { font-family: Consolas, monospace; font-size: 10.5px; font-weight: 700; fill: #b91c1c; }
+    </style>
+    <pattern id="gPat" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" class="grid"/>
+    </pattern>
+  </defs>
+
+  <rect width="1400" height="1060" class="bg"/>
+  <rect x="20" y="20" width="1360" height="1020" fill="url(#gPat)" stroke="#334155" stroke-width="2"/>
+
+  <!-- Header Title Block -->
+  <rect x="20" y="20" width="1360" height="64" fill="#1e293b"/>
+  <text x="42" y="49" font-family="Segoe UI, Arial" font-size="19" font-weight="800" fill="#ffffff">SHEET A-101 — PROPOSED DIMENSIONED GROUND FLOOR PLAN (FOR BUILDER PRICING)</text>
+  <text x="42" y="69" font-family="Segoe UI, Arial" font-size="12" fill="#cbd5e1">1930s FAMILY HOUSE REAR EXTENSION &amp; RENOVATION • DUBLIN, IRELAND • ALL DIMENSIONS IN MILLIMETRES (mm) — VERIFY ON SITE</text>
+  <rect x="1190" y="30" width="172" height="44" rx="4" fill="#334155" stroke="#eab308" stroke-width="1.5"/>
+  <text x="1276" y="49" text-anchor="middle" font-family="Consolas" font-size="12" font-weight="700" fill="#fde047">SCALE 1:50 @ A3</text>
+  <text x="1276" y="65" text-anchor="middle" font-family="Consolas" font-size="10.5" fill="#e2e8f0">NEW EXT: 38.4 m² (&lt;40m²)</text>
+
+  <!-- Coordinate system: Scale = 48 px per meter (so 9.8m = 470px wide, 13.9m total house+ext = 667px tall)
+       House X: 250 to 720 (470px = 9,800mm)
+       South Garden Top: y=110 to y=380
+       New Extension (4,000mm = 192px): y=380 to y=572
+       Existing House (9,900mm = 475px): y=572 to y=1000 (let's use 42px/m so Garage + Patio + Extension + House ALL fit comfortably!)
+       Let's use exact 42 px/m:
+         9.80 m = 412 px -> House X: 280 .. 692
+         Existing House Depth 9.90 m = 416 px -> Y: 550 .. 966
+         New Extension Depth 4.00 m = 168 px -> Y: 382 .. 550
+         South Patio Depth 3.40 m = 143 px -> Y: 239 .. 382
+         Garage (4.47m deep x 3.07m wide = 188px x 129px) in East/Left shaded corner: X: 138..267, Y: 165..353
+  -->
+
+  <!-- South-Facing Rear Garden Backdrop -->
+  <rect x="110" y="106" width="640" height="276" class="garden"/>
+  <text x="530" y="136" text-anchor="middle" class="room" fill="#365314">SOUTH-FACING REAR GARDEN (APPROX. 35.0 m LONG)</text>
+  <text x="530" y="154" text-anchor="middle" class="room-sub">SUNNY LAWN FOR FAMILY PLAY • HERBACEOUS BORDERS</text>
+
+  <!-- GARAGE (Option A Recommended: Retained & Converted to Boys' Garden Den + Bike Store) -->
+  <g>
+    <rect x="138" y="162" width="134" height="192" fill="#f8fafc" stroke="#2b2d30" stroke-width="10"/>
+    <!-- Partition splitting Bike Store (bottom 1.25m = 52px) & Garden Den (top 3.22m = 135px) -->
+    <rect x="142" y="294" width="126" height="7" class="wall-part"/>
+    <!-- New Glazed Sliders on Garden-Facing West Wall -->
+    <rect x="266" y="186" width="10" height="96" class="glass"/>
+    <!-- Side Bike Store door -->
+    <rect x="266" y="310" width="10" height="34" fill="#d6c5ae" stroke="#7c5a3a" stroke-width="1.5"/>
+    <text x="205" y="218" text-anchor="middle" class="room">BOYS' DEN /</text>
+    <text x="205" y="235" text-anchor="middle" class="room">GARDEN STUDIO</text>
+    <text x="205" y="253" text-anchor="middle" class="room-sub">3,200 × 3,070 mm</text>
+    <text x="205" y="269" text-anchor="middle" class="callout">(Option A: Insulated)</text>
+    <text x="205" y="326" text-anchor="middle" class="room" font-size="11.5">BIKE &amp; GEAR</text>
+    <text x="205" y="341" text-anchor="middle" class="room-sub">1,200 × 3,070 mm</text>
+  </g>
+
+  <!-- Flush Irish Limestone Patio & Oak Pergola (Y: 248..382) -->
+  <rect x="280" y="256" width="412" height="126" class="stone"/>
+  <text x="375" y="312" text-anchor="middle" class="room" font-size="12">FLUSH LIMESTONE PATIO</text>
+  <text x="375" y="328" text-anchor="middle" class="room-sub">9,800 × 3,000 mm • Slot Drain</text>
+
+  <!-- Architectural Oak Pergola over West Patio (4,200 × 3,000mm) -->
+  <rect x="514" y="256" width="178" height="126" fill="#fef3c7" fill-opacity="0.32" class="pergola"/>
+  <g stroke="#8c6239" stroke-width="1.2" opacity="0.65">
+    <line x1="514" y1="274" x2="692" y2="274"/><line x1="514" y1="292" x2="692" y2="292"/>
+    <line x1="514" y1="310" x2="692" y2="310"/><line x1="514" y1="328" x2="692" y2="328"/>
+    <line x1="514" y1="346" x2="692" y2="346"/><line x1="514" y1="364" x2="692" y2="364"/>
+  </g>
+  <!-- Outdoor Dining Table under Pergola -->
+  <rect x="562" y="294" width="84" height="44" rx="3" class="wood"/>
+  <text x="604" y="320" text-anchor="middle" class="room" font-size="11">OAK PERGOLA</text>
+  <text x="604" y="334" text-anchor="middle" class="room-sub">4,200 × 3,000</text>
+
+  <!-- =========================================================
+       NEW FULL-WIDTH MONOPITCH EXTENSION (9,800 × 4,000 mm)
+       X: 280..692 (412px), Y: 382..550 (168px)
+       ========================================================= -->
+  <rect x="280" y="382" width="412" height="168" fill="#ffffff"/>
+  <!-- New Perimeter Cavity Walls (350mm insulated cavity = 14px) -->
+  <rect x="280" y="382" width="14" height="168" class="wall-new"/>
+  <rect x="678" y="382" width="14" height="168" class="wall-new"/>
+  <!-- South Rear Wall Piers + Wide Triple-Glazed Alu-Clad Sliding Doors -->
+  <rect x="280" y="382" width="56" height="14" class="wall-new"/>
+  <rect x="336" y="384" width="146" height="10" class="glass"/> <!-- 3,500mm Glazed Slider / Picture Window -->
+  <rect x="482" y="382" width="32" height="14" class="wall-new"/> <!-- Brick Structural Pier -->
+  <rect x="514" y="384" width="146" height="10" class="glass"/> <!-- 3,500mm Main Sliding Doors to Pergola -->
+  <rect x="660" y="382" width="32" height="14" class="wall-new"/>
+  <text x="409" y="376" text-anchor="middle" class="blue-txt">3,500mm SLIDER / WINDOW SEAT</text>
+  <text x="587" y="376" text-anchor="middle" class="blue-txt">3,500mm TRIPLE-GLAZED SLIDER</text>
+
+  <!-- 3 Overhead Flush Rooflights (1,140 × 1,400mm each) shown dashed -->
+  <rect x="342" y="424" width="56" height="48" class="skylight"/>
+  <rect x="462" y="424" width="56" height="48" class="skylight"/>
+  <rect x="582" y="424" width="56" height="48" class="skylight"/>
+  <text x="370" y="452" text-anchor="middle" class="blue-txt">RL-1</text>
+  <text x="490" y="452" text-anchor="middle" class="blue-txt">RL-2</text>
+  <text x="610" y="452" text-anchor="middle" class="blue-txt">RL-3</text>
+
+  <!-- =========================================================
+       EXISTING 1930s HOUSE SHELL (9,800 × 9,900 mm)
+       X: 280..692 (412px), Y: 550..966 (416px)
+       ========================================================= -->
+  <rect x="280" y="550" width="412" height="416" fill="#ffffff"/>
+  <!-- Outer Existing Walls (12px) -->
+  <rect x="280" y="550" width="12" height="350" class="wall-ex"/> <!-- East wall to entrance lobby -->
+  <rect x="680" y="550" width="12" height="416" class="wall-ex"/> <!-- West main wall -->
+  <rect x="280" y="888" width="94" height="12" class="wall-ex"/> <!-- Front porch bottom -->
+  <rect x="362" y="888" width="12" height="78" class="wall-ex"/> <!-- Porch step to Hall -->
+  <rect x="362" y="954" width="330" height="12" class="wall-ex"/> <!-- North Front Wall -->
+  <!-- Front Windows & Door -->
+  <rect x="304" y="890" width="42" height="8" fill="#d6c5ae" stroke="#7c5a3a"/>
+  <rect x="392" y="956" width="84" height="8" class="glass"/>
+  <rect x="556" y="956" width="96" height="8" class="glass"/>
+
+  <!-- STRUCTURAL STEEL GOAL-POST LINE (where rear 1930s wall & kitchen-living spine removed) -->
+  <line x1="364" y1="550" x2="680" y2="550" class="steel"/>
+  <text x="530" y="544" text-anchor="middle" class="red-txt">NEW STEEL BEAM SB-1 (305×165 UB) — EXISTING REAR WALL REMOVED</text>
+  <!-- Steel pier between Utility/Kitchen -->
+  <line x1="514" y1="550" x2="514" y2="660" class="steel"/>
+
+  <!-- =========================================================
+       EAST SERVICE STRIP: UTILITY + NEW WC + STUDY/BEDROOM + PORCH
+       X: 292..386 (94px = 2.24m internal clear)
+       ========================================================= -->
+  <!-- Partition Wall separating East Utility/WC/Study from Kitchen & Hall -->
+  <rect x="384" y="470" width="8" height="430" class="wall-part"/>
+  <!-- Arched Portal from Kitchen into Utility -->
+  <line x1="388" y1="484" x2="388" y2="528" class="arch"/>
+  <text x="396" y="510" class="callout">ARCH</text>
+
+  <!-- 1. SEPARATE UTILITY & BOOT ROOM (Top-Left: X 294..384, Y 396..572 = 4,100 × 2,200mm) -->
+  <rect x="294" y="400" width="26" height="140" class="furn"/> <!-- Washer/Dryer + Sink + Tall Larder -->
+  <text x="342" y="458" text-anchor="middle" class="room" font-size="11.5">UTILITY /</text>
+  <text x="342" y="473" text-anchor="middle" class="room" font-size="11.5">BOOT ROOM</text>
+  <text x="342" y="489" text-anchor="middle" class="room-sub">4,100×2,200</text>
+  <!-- Side Door on East Wall into Mudroom -->
+  <rect x="280" y="556" width="12" height="36" fill="#d6c5ae" stroke="#7c5a3a" stroke-width="1.5"/>
+  <text x="272" y="578" text-anchor="end" class="room-sub">SIDE DOOR</text>
+
+  <!-- 2. NEW GROUND-FLOOR GUEST WC (X 292..384, Y 598..668 = 1,650 × 1,200mm) -->
+  <rect x="292" y="596" width="92" height="7" class="wall-part"/>
+  <rect x="292" y="666" width="92" height="7" class="wall-part"/>
+  <text x="338" y="629" text-anchor="middle" class="room" font-size="11.5">NEW WC</text>
+  <text x="338" y="644" text-anchor="middle" class="room-sub">1,650×1,200</text>
+  <text x="338" y="657" text-anchor="middle" class="callout">Part M</text>
+
+  <!-- 3. CONVERTED BEDROOM / HOME STUDY (Old Shower Room + Reclaimed Store: Y 673..804 = 3,150 × 2,350mm) -->
+  <rect x="292" y="802" width="92" height="8" class="wall-ex"/>
+  <rect x="280" y="710" width="12" height="58" class="glass"/> <!-- Existing East Window -->
+  <rect x="294" y="704" width="24" height="68" class="wood"/> <!-- Built-in Desk under window -->
+  <rect x="334" y="680" width="46" height="84" rx="2" class="furn"/> <!-- Single Guest Daybed -->
+  <text x="338" y="782" text-anchor="middle" class="room" font-size="11">BED / STUDY</text>
+  <text x="338" y="796" text-anchor="middle" class="room-sub">3,150×2,350</text>
+
+  <!-- 4. ENTRANCE LOBBY (Retained 1930s Porch: Y 810..888 = 2,140 × 2,360mm) -->
+  <text x="334" y="852" text-anchor="middle" class="room" font-size="11">PORCH</text>
+  <text x="334" y="867" text-anchor="middle" class="room-sub">2,140×2,360</text>
+
+  <!-- =========================================================
+       OPEN-PLAN KITCHEN, ISLAND, RECLAIMED DINING & FAMILY LOUNGE
+       ========================================================= -->
+  <!-- Tall Built-In Kitchen Pantry & Appliance Wall (along Utility partition X 392..418, Y 406..560) -->
+  <rect x="392" y="400" width="26" height="78" class="furn"/>
+  <rect x="392" y="534" width="26" height="96" class="furn"/>
+  <rect x="392" y="628" width="106" height="24" class="furn"/> <!-- L-return Coffee/Pantry Dresser -->
+
+  <!-- LARGE 3.0m FAMILY KITCHEN ISLAND (3,000 × 1,150 mm = 126 × 48 px) -->
+  <rect x="442" y="472" width="126" height="48" rx="3" class="wood"/>
+  <!-- 4 Stools on South/Garden side of Island -->
+  <circle cx="462" cy="462" r="7" class="furn"/><circle cx="490" cy="462" r="7" class="furn"/>
+  <circle cx="518" cy="462" r="7" class="furn"/><circle cx="546" cy="462" r="7" class="furn"/>
+  <text x="505" y="494" text-anchor="middle" class="room" font-size="11.5">FAMILY ISLAND</text>
+  <text x="505" y="509" text-anchor="middle" class="room-sub">3,000 × 1,150 mm</text>
+
+  <!-- RECLAIMED TIMBER DINING TABLE (2,600 × 1,050 mm = 109 × 44 px) in Sunny South-West Extension -->
+  <rect x="546" y="410" width="108" height="44" rx="3" class="wood"/>
+  <text x="600" y="430" text-anchor="middle" class="room" font-size="10.5">RECLAIMED TABLE</text>
+  <text x="600" y="444" text-anchor="middle" class="room-sub">2,600 × 1,050</text>
+
+  <!-- CASUAL FAMILY LOUNGE (Rear-West Merged Zone: X 516..680, Y 556..752 = 4,630 × 4,110mm) -->
+  <!-- Arched Media / Toy-Storage Joinery along West Wall (X 658..680) -->
+  <rect x="658" y="582" width="22" height="148" class="furn"/>
+  <text x="649" y="656" text-anchor="middle" class="callout" transform="rotate(-90 649 656)">ARCHED ALCOVES &amp; TOY STORAGE</text>
+  <!-- L-Shaped Family Sofa -->
+  <path d="M532,610 L614,610 L614,640 L562,640 L562,702 L532,702 Z" class="furn"/>
+  <rect x="576" y="656" width="38" height="32" rx="3" class="wood"/> <!-- Coffee Table -->
+  <text x="588" y="582" text-anchor="middle" class="room">FAMILY LOUNGE</text>
+  <text x="588" y="597" text-anchor="middle" class="room-sub">4,630 × 4,110 mm</text>
+
+  <!-- =========================================================
+       NEW RECESSED DOUBLE POCKET SLIDING DOORS (1,800mm CLEAR)
+       Dividing Wall between Family Lounge & 1930s Drawing Room (Y=756)
+       ========================================================= -->
+  <rect x="506" y="752" width="52" height="10" class="wall-ex"/>
+  <rect x="634" y="752" width="46" height="10" class="wall-ex"/>
+  <!-- Pocket Doors (Glass + Oak Tracks) -->
+  <rect x="558" y="754" width="76" height="6" class="glass"/>
+  <line x1="538" y1="757" x2="652" y2="757" stroke="#b45309" stroke-width="2" stroke-dasharray="5 3"/>
+  <text x="596" y="744" text-anchor="middle" class="callout">1,800mm DOUBLE POCKET SLIDING DOORS</text>
+
+  <!-- =========================================================
+       ORIGINAL 1930s HALL & FRONT DRAWING ROOM
+       ========================================================= -->
+  <!-- Hall / Drawing Room Spine Wall (X=506, Y=660..954) -->
+  <rect x="506" y="660" width="10" height="294" class="wall-ex"/>
+  <!-- Chimney Breast in Drawing Room -->
+  <rect x="516" y="838" width="18" height="58" class="wall-ex"/>
+  <text x="598" y="846" text-anchor="middle" class="room">DRAWING ROOM</text>
+  <text x="598" y="863" text-anchor="middle" class="room-sub">4,300 × 4,110 mm</text>
+  <text x="598" y="879" text-anchor="middle" class="callout">1930s Snug • Restored FP</text>
+
+  <!-- Staircase in Hall (X=392..428, Y=676..796) -->
+  <rect x="392" y="676" width="38" height="120" fill="#f8fafc" stroke="#334155" stroke-width="1.4"/>
+  <g stroke="#64748b" stroke-width="1">
+    <line x1="392" y1="690" x2="430" y2="690"/><line x1="392" y1="704" x2="430" y2="704"/>
+    <line x1="392" y1="718" x2="430" y2="718"/><line x1="392" y1="732" x2="430" y2="732"/>
+    <line x1="392" y1="746" x2="430" y2="746"/><line x1="392" y1="760" x2="430" y2="760"/>
+    <line x1="392" y1="774" x2="430" y2="774"/><line x1="392" y1="788" x2="430" y2="788"/>
+  </g>
+  <text x="411" y="810" text-anchor="middle" class="room-sub">UP ↑</text>
+  <text x="456" y="846" text-anchor="middle" class="room">HALL</text>
+  <text x="456" y="863" text-anchor="middle" class="room-sub">6,710 × 2,700</text>
+  <text x="456" y="906" text-anchor="middle" class="callout">Arched Vista to Garden</text>
+
+  <!-- =========================================================
+       DIMENSION CHAINS (EXTERIOR — BUILDER READY)
+       ========================================================= -->
+  <!-- Overall Width Bottom (9,800 mm) -->
+  <line x1="280" y1="994" x2="692" y2="994" class="dim-line"/>
+  <line x1="280" y1="984" x2="280" y2="1004" class="dim-line"/>
+  <line x1="692" y1="984" x2="692" y2="1004" class="dim-line"/>
+  <text x="486" y="1012" text-anchor="middle" class="dim-txt">OVERALL WIDTH: 9,800 mm (EXISTING MAIN HOUSE + SIDE ANNEXE)</text>
+
+  <!-- Right Side Depth Chain (3,000 Patio + 4,000 Ext + 9,900 Existing) -->
+  <line x1="726" y1="256" x2="726" y2="966" class="dim-line"/>
+  <line x1="714" y1="256" x2="738" y2="256" class="dim-line"/>
+  <line x1="714" y1="382" x2="738" y2="382" class="dim-line"/>
+  <line x1="714" y1="550" x2="738" y2="550" class="dim-line"/>
+  <line x1="714" y1="966" x2="738" y2="966" class="dim-line"/>
+  <text x="744" y="324" class="dim-txt">3,000 mm PATIO / PERGOLA</text>
+  <text x="744" y="472" class="dim-txt" fill="#9a3412">4,000 mm NEW EXTENSION</text>
+  <text x="744" y="762" class="dim-txt">9,900 mm EXISTING HOUSE</text>
+
+  <!-- =========================================================
+       RIGHT-SIDE BUILDER SCHEDULE, LEGEND & AREA TABLE (X: 830..1356)
+       ========================================================= -->
+  <rect x="820" y="106" width="536" height="908" rx="6" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+
+  <rect x="820" y="106" width="536" height="36" fill="#1e293b"/>
+  <text x="838" y="129" font-family="Segoe UI, Arial" font-size="13.5" font-weight="800" fill="#fde047">PROPOSED ACCOMMODATION SCHEDULE &amp; BUILDER NOTES</text>
+
+  <!-- Area Table -->
+  <g font-family="Segoe UI, Arial" font-size="12" fill="#1e293b">
+    <rect x="836" y="156" width="504" height="26" fill="#f1f5f9" stroke="#cbd5e1"/>
+    <text x="846" y="173" font-weight="700">Room / Zone</text>
+    <text x="1090" y="173" font-weight="700">Dimensions (mm)</text>
+    <text x="1265" y="173" font-weight="700">Area (m²)</text>
+
+    <text x="846" y="202">Open-Plan Kitchen &amp; Island</text><text x="1090" y="202" font-family="Consolas">4,200 × 4,000</text><text x="1265" y="202" font-family="Consolas" font-weight="700">16.8 m²</text>
+    <line x1="836" y1="212" x2="1340" y2="212" stroke="#e2e8f0"/>
+    <text x="846" y="232">South Dining Area (Reclaimed Table)</text><text x="1090" y="232" font-family="Consolas">4,100 × 4,000</text><text x="1265" y="232" font-family="Consolas" font-weight="700">16.4 m²</text>
+    <line x1="836" y1="242" x2="1340" y2="242" stroke="#e2e8f0"/>
+    <text x="846" y="262">Casual Family Lounge (Merged)</text><text x="1090" y="262" font-family="Consolas">4,630 × 4,110</text><text x="1265" y="262" font-family="Consolas" font-weight="700">19.0 m²</text>
+    <line x1="836" y1="272" x2="1340" y2="272" stroke="#e2e8f0"/>
+    <text x="846" y="292">Separate Utility &amp; Mud/Boot Room</text><text x="1090" y="292" font-family="Consolas">4,100 × 2,200</text><text x="1265" y="292" font-family="Consolas" font-weight="700">9.0 m²</text>
+    <line x1="836" y1="302" x2="1340" y2="302" stroke="#e2e8f0"/>
+    <text x="846" y="322">New Ground-Floor Guest WC (Part M)</text><text x="1090" y="322" font-family="Consolas">1,650 × 1,200</text><text x="1265" y="322" font-family="Consolas" font-weight="700">2.0 m²</text>
+    <line x1="836" y1="332" x2="1340" y2="332" stroke="#e2e8f0"/>
+    <text x="846" y="352">Converted Ground-Floor Bed / Study</text><text x="1090" y="352" font-family="Consolas">3,150 × 2,350</text><text x="1265" y="352" font-family="Consolas" font-weight="700">7.4 m²</text>
+    <line x1="836" y1="362" x2="1340" y2="362" stroke="#e2e8f0"/>
+    <text x="846" y="382">Restored 1930s Drawing Room</text><text x="1090" y="382" font-family="Consolas">4,300 × 4,110</text><text x="1265" y="382" font-family="Consolas" font-weight="700">17.7 m²</text>
+    <line x1="836" y1="392" x2="1340" y2="392" stroke="#e2e8f0"/>
+    <text x="846" y="412">Entrance Porch + Central Hall</text><text x="1090" y="412" font-family="Consolas">Existing</text><text x="1265" y="412" font-family="Consolas" font-weight="700">23.2 m²</text>
+    <rect x="836" y="424" width="504" height="30" fill="#fef3c7" stroke="#d97706"/>
+    <text x="846" y="444" font-weight="800" fill="#92400e">NET NEW REAR EXTENSION AREA</text>
+    <text x="1090" y="444" font-family="Consolas" font-weight="700" fill="#92400e">EXEMPT &lt; 40 m²</text>
+    <text x="1265" y="444" font-family="Consolas" font-weight="800" fill="#92400e">38.4 m²</text>
+  </g>
+
+  <!-- Glazing & Door Schedule -->
+  <rect x="836" y="472" width="504" height="28" fill="#334155"/>
+  <text x="848" y="491" font-family="Segoe UI, Arial" font-size="12.5" font-weight="700" fill="#ffffff">GLAZING, DOORS &amp; ROOFLIGHT SCHEDULE (PART L U ≤ 0.8–1.0)</text>
+  <g font-family="Segoe UI, Arial" font-size="11.5" fill="#1e293b">
+    <text x="844" y="520"><tspan font-weight="700">• SD-01 &amp; SD-02:</tspan> 2 × 3,500×2,350mm Alu-Clad Timber Triple-Glazed Sliders (Flush Track)</text>
+    <text x="844" y="542"><tspan font-weight="700">• RL-01 to RL-03:</tspan> 3 × 1,140×1,400mm Flush Triple-Glazed Rooflights (Solar-Control Glass)</text>
+    <text x="844" y="564"><tspan font-weight="700">• PD-01 (Internal):</tspan> 1,800×2,250mm Recessed Double Pocket Doors (White Oak + Fluted Glass)</text>
+    <text x="844" y="586"><tspan font-weight="700">• ARCH-01:</tspan> 1,050×2,200mm Plastered Arched Portal (Kitchen ↔ Utility &amp; Mudroom)</text>
+    <text x="844" y="608"><tspan font-weight="700">• GD-01 (Garage):</tspan> 2,400×2,100mm Insulated Timber Sliders (Option A Garden Den)</text>
+  </g>
+
+  <!-- Key Builder Pricing Specifications -->
+  <rect x="836" y="630" width="504" height="28" fill="#334155"/>
+  <text x="848" y="649" font-family="Segoe UI, Arial" font-size="12.5" font-weight="700" fill="#ffffff">STRUCTURAL &amp; MEP TENDER NOTES (IRELAND)</text>
+  <g font-family="Segoe UI, Arial" font-size="11.5" fill="#1e293b">
+    <text x="844" y="678"><tspan font-weight="700">1. Planning Exemption:</tspan> Net new rear extension = 38.4 m² (&lt;40 m² Irish Class 1 limit);</text>
+    <text x="858" y="695">approx. 300+ m² South garden retained (&gt;25 m² req.). Confirm prior extensions on site.</text>
+    <text x="844" y="718"><tspan font-weight="700">2. Structural Steel:</tspan> SB-1 (305×165×54 UB) + padstones/UC goal-post columns to carry</text>
+    <text x="858" y="735">existing rear 1F masonry &amp; chimney stack; final sizing subject to Chartered Structural Eng.</text>
+    <text x="844" y="758"><tspan font-weight="700">3. Floor &amp; Heating:</tspan> New 150mm PIR insulated concrete slab + wet Underfloor Heating</text>
+    <text x="858" y="775">(UFH, 3 zones) throughout open-plan extension &amp; utility; pale oak engineered herringbone.</text>
+    <text x="844" y="798"><tspan font-weight="700">4. Garage (Option A vs B):</tspan> Price Garage conversion (insulate, re-roof, west sliders, electrics)</text>
+    <text x="858" y="815">as Separate Provisional Sum; include Option B demolition &amp; asbestos-roof check quote.</text>
+  </g>
+
+  <!-- Drawing Legend & North Arrow -->
+  <rect x="836" y="840" width="504" height="152" rx="4" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="852" y="864" font-family="Segoe UI, Arial" font-size="12" font-weight="800" fill="#1e293b">LEGEND &amp; ORIENTATION</text>
+  <rect x="852" y="878" width="24" height="12" class="wall-ex"/><text x="886" y="889" class="sub">Retained 1930s Masonry Wall</text>
+  <rect x="852" y="900" width="24" height="12" class="wall-new"/><text x="886" y="911" class="sub">New 350mm Insulated Cavity Wall (U≤0.15)</text>
+  <line x1="852" y1="930" x2="876" y2="930" class="steel"/><text x="886" y="934" class="sub">New Structural Steel Beam (SB-1)</text>
+  <rect x="852" y="948" width="24" height="12" class="skylight"/><text x="886" y="959" class="sub">Flush Monopitch Rooflight (Triple Glazed)</text>
+  <rect x="852" y="970" width="24" height="12" class="glass"/><text x="886" y="981" class="sub">Alu-Clad Triple-Glazed Sliders / Pocket Doors</text>
+
+  <!-- North Arrow (Points DOWN matching survey!) -->
+  <g transform="translate(1275, 916)">
+    <circle cx="0" cy="0" r="34" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+    <polygon points="0,26 -10,-8 0,0 10,-8" fill="#1e293b"/>
+    <text x="0" y="-14" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" font-weight="800" fill="#b45309">S ↑</text>
+    <text x="0" y="50" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" font-weight="800" fill="#1e293b">NORTH ↓</text>
+  </g>
+</svg>

@@ -1,0 +1,172 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 920" width="1400" height="920">
+  <defs>
+    <style>
+      .bg { fill: #fcfbf8; }
+      .grid { stroke: #efece4; stroke-width: 0.8; }
+      .ex { fill: #e7e5e4; stroke: #292524; stroke-width: 1.8; }
+      .new-b { fill: #f5efe6; stroke: #7c5a3a; stroke-width: 2; }
+      .roof-z { fill: #475569; stroke: #1e293b; stroke-width: 2; }
+      .glass { fill: #bae6fd; fill-opacity: 0.55; stroke: #0284c7; stroke-width: 2; }
+      .wood { fill: #d6b488; stroke: #7c5a3a; stroke-width: 1.5; }
+      .dim { stroke: #1e293b; stroke-width: 1.2; }
+      .title { font-family: "Segoe UI", Arial, sans-serif; font-size: 19px; font-weight: 800; fill: #ffffff; }
+      .h2 { font-family: "Segoe UI", Arial, sans-serif; font-size: 14px; font-weight: 800; fill: #1e293b; }
+      .lbl { font-family: "Segoe UI", Arial, sans-serif; font-size: 12px; font-weight: 700; fill: #1e293b; }
+      .dim-t { font-family: Consolas, monospace; font-size: 11.5px; font-weight: 700; fill: #9a3412; }
+      .txt { font-family: "Segoe UI", Arial, sans-serif; font-size: 11.5px; fill: #334155; }
+      .blu { font-family: Consolas, monospace; font-size: 11px; font-weight: 700; fill: #0369a1; }
+    </style>
+    <pattern id="gPat3" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" class="grid"/>
+    </pattern>
+  </defs>
+
+  <rect width="1400" height="920" class="bg"/>
+  <rect x="20" y="20" width="1360" height="880" fill="url(#gPat3)" stroke="#334155" stroke-width="2"/>
+
+  <!-- Header -->
+  <rect x="20" y="20" width="1360" height="62" fill="#1e293b"/>
+  <text x="42" y="48" class="title">SHEET A-201 — LONGITUDINAL SECTION AA &amp; SOUTH GARDEN ELEVATION</text>
+  <text x="42" y="68" font-family="Segoe UI, Arial" font-size="12" fill="#cbd5e1">MONOPITCH ROOF GEOMETRY (2.65m EAVES / 3.75m RIDGE), PART L INSULATION BUILD-UP &amp; OAK PERGOLA JUNCTION</text>
+
+  <!-- =========================================================
+       TOP HALF: LONGITUDINAL SECTION AA (NORTH LEFT -> SOUTH RIGHT)
+       ========================================================= -->
+  <text x="52" y="114" class="h2">SECTION AA — EXISTING 1930s HOUSE THROUGH MONOPITCH EXTENSION TO SOUTH GARDEN (SCALE 1:50)</text>
+
+  <!-- Ground & Slab Line (Y=420) -->
+  <rect x="52" y="420" width="1296" height="26" fill="#d6d3d1" stroke="#44403c" stroke-width="1.5"/>
+  <text x="700" y="437" text-anchor="middle" font-family="Consolas" font-size="11" font-weight="700" fill="#1e293b">FFL ±0.000 • NEW 150mm PIR INSULATED SLAB + WET UFH + FLUSH THRESHOLD SLOT DRAIN</text>
+
+  <!-- Existing 1930s House Mass (Left: X 80..540) -->
+  <rect x="80" y="170" width="460" height="250" class="ex"/>
+  <!-- First Floor Slab (Y=286, 2.75m GF height) -->
+  <rect x="80" y="286" width="460" height="14" fill="#57534e"/>
+  <!-- Dividing Wall w/ New 1,800mm Pocket Doors -->
+  <rect x="304" y="300" width="12" height="120" fill="#292524"/>
+  <rect x="306" y="324" width="8" height="96" class="glass"/>
+  <text x="194" y="366" text-anchor="middle" class="lbl">1930s DRAWING ROOM</text>
+  <text x="194" y="384" text-anchor="middle" class="txt">4,300 mm • Existing Hearth</text>
+  <text x="424" y="366" text-anchor="middle" class="lbl">FAMILY LOUNGE / KITCHEN</text>
+  <text x="424" y="384" text-anchor="middle" class="txt">Pocket Doors Open Sightline</text>
+  <text x="310" y="236" text-anchor="middle" class="lbl" fill="#57534e">EXISTING FIRST FLOOR BEDROOMS (UNALTERED)</text>
+  <!-- Existing 1F Rear Window above Monopitch Flashing -->
+  <rect x="534" y="182" width="10" height="58" class="glass"/>
+  <text x="554" y="208" class="blu">Existing 1F Sill (+3.95m)</text>
+  <text x="554" y="224" class="txt">Lead Flashing Below Sill</text>
+
+  <!-- Structural Steel Beam SB-1 at Junction (X=536, Y=296) -->
+  <rect x="528" y="286" width="22" height="22" fill="#dc2626"/>
+  <text x="520" y="324" text-anchor="end" font-family="Consolas" font-size="11" font-weight="700" fill="#b91c1c">SB-1 (305×165 UB)</text>
+
+  <!-- NEW MONOPITCH REAR EXTENSION (X: 540..840 = 4,000mm deep!) -->
+  <!-- Sloping Monopitch Roof: Ridge at X=540, Y=246 (+3.75m) -> Eaves at X=840, Y=300 (+2.65m) -->
+  <polygon points="540,246 862,298 862,314 540,264" class="roof-z"/>
+  <!-- Rooflight cut into Monopitch Slope -->
+  <polygon points="628,256 756,276 756,288 628,268" class="glass"/>
+  <text x="692" y="246" text-anchor="middle" class="blu">FLUSH TRIPLE-GLAZED ROOFLIGHTS (3 × 1,140×1,400mm)</text>
+
+  <!-- Sunlight Rays pouring through Rooflight & South Sliders -->
+  <g stroke="#eab308" stroke-width="1.8" stroke-dasharray="6 4" opacity="0.7">
+    <line x1="710" y1="274" x2="570" y2="416"/>
+    <line x1="670" y1="268" x2="480" y2="416"/>
+    <line x1="890" y1="296" x2="740" y2="416"/>
+  </g>
+
+  <!-- South Glazed Sliding Door Wall (X=834, Y=312..420) -->
+  <rect x="830" y="310" width="12" height="110" class="glass"/>
+  <!-- Kitchen Island & Dining Table inside Extension -->
+  <rect x="594" y="378" width="96" height="42" class="wood"/>
+  <text x="642" y="403" text-anchor="middle" class="lbl" font-size="11">3.0m ISLAND</text>
+  <rect x="726" y="384" width="76" height="36" class="wood"/>
+  <text x="764" y="406" text-anchor="middle" class="lbl" font-size="10.5">DINING</text>
+
+  <!-- OAK PERGOLA & FLUSH PATIO (X: 842..1068 = 3,000mm deep) -->
+  <rect x="842" y="302" width="226" height="12" class="wood"/>
+  <rect x="1054" y="314" width="14" height="106" class="wood"/>
+  <text x="955" y="294" text-anchor="middle" class="lbl" fill="#7c5a3a">OAK PERGOLA (3,000mm)</text>
+  <text x="955" y="378" text-anchor="middle" class="txt">Flush Limestone Patio</text>
+
+  <!-- Vertical Height Callouts -->
+  <line x1="564" y1="264" x2="564" y2="420" class="dim" stroke-dasharray="3 3"/>
+  <text x="572" y="344" class="dim-t">3,750mm RIDGE</text>
+  <line x1="856" y1="312" x2="856" y2="420" class="dim" stroke-dasharray="3 3"/>
+  <text x="866" y="366" class="dim-t">2,650mm EAVES</text>
+  <text x="1196" y="390" text-anchor="middle" class="lbl" fill="#365314">SOUTH GARDEN →</text>
+  <text x="1196" y="408" text-anchor="middle" class="txt">(35m Sunny Lawn)</text>
+
+  <!-- =========================================================
+       BOTTOM HALF: SOUTH GARDEN ELEVATION (9,800mm FULL WIDTH)
+       ========================================================= -->
+  <text x="52" y="492" class="h2">SOUTH GARDEN ELEVATION — 1930s UPPER STOREY + FULL-WIDTH MONOPITCH EXTENSION + GARAGE STUDIO</text>
+
+  <!-- Ground Line (Y=800) -->
+  <line x1="52" y1="800" x2="1348" y2="800" stroke="#1e293b" stroke-width="2.5"/>
+
+  <!-- Converted Garage Studio (Left/East: X 96..256) -->
+  <rect x="96" y="688" width="160" height="112" fill="#d6c5ae" stroke="#44403c" stroke-width="1.8"/>
+  <rect x="90" y="676" width="172" height="14" class="roof-z"/>
+  <rect x="122" y="704" width="108" height="96" class="glass"/>
+  <text x="176" y="756" text-anchor="middle" class="lbl" font-size="11">GARAGE STUDIO</text>
+  <text x="176" y="820" text-anchor="middle" class="txt">Option A (Insulated)</text>
+
+  <!-- Existing 1930s Upper Storey + Hipped Roof (X: 340..940, Y: 530..650) -->
+  <polygon points="340,564 420,516 860,516 940,564" fill="#78716c" stroke="#292524" stroke-width="2"/>
+  <rect x="352" y="564" width="576" height="96" class="ex"/>
+  <!-- 3 Period 1F Windows -->
+  <rect x="394" y="582" width="76" height="58" class="glass"/>
+  <rect x="602" y="582" width="76" height="58" class="glass"/>
+  <rect x="810" y="582" width="76" height="58" class="glass"/>
+  <text x="640" y="546" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" font-weight="700" fill="#ffffff">EXISTING 1930s HIPPED ROOF &amp; PEBBLE-DASH UPPER STOREY</text>
+
+  <!-- New Full-Width Monopitch Extension Elevation (X: 296..940 = 9,800mm!) -->
+  <!-- Zinc Monopitch Fascia + 3 Rooflights -->
+  <polygon points="296,650 940,650 940,688 296,688" class="roof-z"/>
+  <rect x="380" y="656" width="84" height="24" class="glass"/>
+  <rect x="576" y="656" width="84" height="24" class="glass"/>
+  <rect x="772" y="656" width="84" height="24" class="glass"/>
+
+  <!-- Ground Floor Brick Piers & Dual 3.5m Triple-Glazed Sliders -->
+  <rect x="296" y="688" width="644" height="112" fill="#e7d9c6" stroke="#7c5a3a" stroke-width="2"/>
+  <!-- Brick Piers -->
+  <rect x="296" y="688" width="76" height="112" fill="#b47b56" stroke="#7c5a3a"/>
+  <rect x="604" y="688" width="38" height="112" fill="#b47b56" stroke="#7c5a3a"/>
+  <rect x="880" y="688" width="60" height="112" fill="#b47b56" stroke="#7c5a3a"/>
+  <!-- Dual 3.5m Glazed Sliders -->
+  <rect x="372" y="694" width="232" height="106" class="glass"/>
+  <line x1="488" y1="694" x2="488" y2="800" stroke="#1e293b" stroke-width="2"/>
+  <rect x="642" y="694" width="238" height="106" class="glass"/>
+  <line x1="761" y1="694" x2="761" y2="800" stroke="#1e293b" stroke-width="2"/>
+
+  <!-- Oak Pergola Frame in front of Right/West Slider -->
+  <rect x="636" y="682" width="312" height="14" class="wood"/>
+  <rect x="642" y="696" width="12" height="104" class="wood"/>
+  <rect x="930" y="696" width="12" height="104" class="wood"/>
+  <text x="488" y="820" text-anchor="middle" class="blu">SD-01: 3,500×2,350mm SLIDER (KITCHEN/DINING)</text>
+  <text x="790" y="820" text-anchor="middle" class="dim-t">OAK PERGOLA + SD-02: 3,500mm SLIDER</text>
+
+  <!-- Right Spec Box: Part L Thermal Envelope Build-up (X: 980..1350, Y: 520..850) -->
+  <rect x="980" y="518" width="368" height="332" rx="6" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+  <rect x="980" y="518" width="368" height="34" fill="#1e293b"/>
+  <text x="996" y="540" font-family="Segoe UI, Arial" font-size="12.5" font-weight="800" fill="#fde047">IRISH PART L THERMAL SPEC (BUILDER QUOTE)</text>
+  <g font-family="Segoe UI, Arial" font-size="11.5" fill="#1e293b">
+    <text x="996" y="576" font-weight="700">• Monopitch Roof (Target U ≤ 0.14 W/m²K):</text>
+    <text x="1008" y="594">Standing-seam zinc / single-ply membrane +</text>
+    <text x="1008" y="610">150mm PIR between + 50mm insulated plasterboard.</text>
+
+    <text x="996" y="638" font-weight="700">• External Cavity Walls (Target U ≤ 0.15):</text>
+    <text x="1008" y="656">100mm handmade buff brick / lime render +</text>
+    <text x="1008" y="672">150mm pumped/board cavity PIR + 100mm block.</text>
+
+    <text x="996" y="700" font-weight="700">• Floor Slab (Target U ≤ 0.14 W/m²K):</text>
+    <text x="1008" y="718">150mm PIR + radon barrier + 100mm UFH screed.</text>
+
+    <text x="996" y="746" font-weight="700">• Glazing &amp; Rooflights (Target U ≤ 0.85):</text>
+    <text x="1008" y="764">Triple-glazed alu-clad timber sliders + solar-</text>
+    <text x="1008" y="780">control South rooflights (g-value ~0.40).</text>
+
+    <text x="996" y="808" font-weight="700">• Airtightness &amp; Ventilation (Part F):</text>
+    <text x="1008" y="826">Taped airtight membrane + quiet DCV extract</text>
+    <text x="1008" y="842">fans to Kitchen, Utility &amp; New Guest WC.</text>
+  </g>
+</svg>

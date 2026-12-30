@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="dark" />
+  <title>1930s Dublin Family House — South-Facing Monopitch Rear Extension &amp; Renovation | LAIARC</title>
+  <meta name="description" content="Design-led 38.4 m² exempted-development monopitch rear extension, open-plan family kitchen & island, reclaimed-timber dining, arched alcoves, recessed oak pocket doors, oak pergola, and converted Boys' Garden Den for a 1930s Dublin family home." />
+  <style>
+    :root {
+      --bg-dark: #0a0b0e;
+      --surface: #11141c;
+      --card-bg: #14171f;
+      --card-border: #222634;
+      --accent-gold: #eab308;
+      --accent-gold-dim: rgba(234, 179, 8, 0.14);
+      --text-main: #f8fafc;
+      --text-sub: #94a3b8;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background-color: var(--bg-dark);
+      color: var(--text-main);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", "Microsoft YaHei", sans-serif;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .i18n-zh { display: none !important; }
+    body.lang-zh .i18n-en { display: none !important; }
+    body.lang-zh .i18n-zh { display: inline !important; }
+    body.lang-zh .block-zh { display: block !important; }
+    .block-zh { display: none !important; }
+    body.lang-zh .block-en { display: none !important; }
+
+    body.embed-mode header,
+    body.embed-mode .back-row,
+    body.embed-mode footer { display: none !important; }
+
+    header {
+      background: #000000;
+      padding: 16px 32px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #1f2430;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    .logo {
+      font-size: 20px;
+      font-weight: 800;
+      letter-spacing: 2px;
+      color: #fff;
+      text-decoration: none;
+    }
+    nav {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+    nav a {
+      color: var(--text-sub);
+      text-decoration: none;
+      font-size: 14px;
+      transition: color 0.2s;
+    }
+    nav a:hover { color: #fff; }
+    .shop-nav-btn {
+      color: var(--accent-gold) !important;
+      font-weight: 700;
+      border: 1px solid rgba(234, 179, 8, 0.45);
+      padding: 5px 12px;
+      border-radius: 6px;
+      font-size: 13px;
+    }
+    .shop-nav-btn:hover { background: var(--accent-gold); color: #000 !important; }
+
+    .page-wrap {
+      max-width: 1360px;
+      margin: 0 auto;
+      padding: 24px 20px 72px;
+    }
+    .back-row {
+      margin-bottom: 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .back-btn {
+      color: var(--accent-gold);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 600;
+    }
+    .back-btn:hover { text-decoration: underline; }
+
+    .seg-group {
+      display: inline-flex;
+      border: 1px solid var(--card-border);
+      border-radius: 8px;
+      overflow: hidden;
+      background: var(--card-bg);
+    }
+    .seg-btn {
+      border: none;
+      background: transparent;
+      color: var(--text-sub);
+      padding: 7px 14px;
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .seg-btn + .seg-btn { border-left: 1px solid var(--card-border); }
+    .seg-btn.active { background: var(--accent-gold); color: #0a0b0e; }
+
+    .hero-head {
+      padding-bottom: 22px;
+      border-bottom: 1px solid var(--card-border);
+      margin-bottom: 28px;
+    }
+    .eyebrow {
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--accent-gold);
+      margin-bottom: 8px;
+    }
+    h1 {
+      font-size: clamp(24px, 3.2vw, 38px);
+      font-weight: 800;
+      color: #fff;
+      line-height: 1.22;
+      margin-bottom: 10px;
+    }
+    .lead {
+      font-size: 15px;
+      color: var(--text-sub);
+      max-width: 960px;
+    }
+
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 12px;
+      margin-top: 20px;
+    }
+    @media (max-width: 820px) {
+      .kpi-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    .kpi-card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 12px;
+      padding: 14px 16px;
+    }
+    .kpi-label { font-size: 12px; color: var(--text-sub); }
+    .kpi-val { font-size: 16px; font-weight: 800; color: #fff; margin-top: 4px; }
+    .kpi-sub { font-size: 12px; color: var(--accent-gold); margin-top: 2px; }
+
+    section.sec { margin-top: 42px; }
+    .sec-title {
+      font-size: clamp(19px, 2.2vw, 24px);
+      font-weight: 800;
+      color: #fff;
+      margin-bottom: 6px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .sec-num {
+      color: var(--accent-gold);
+      font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+      font-size: 15px;
+    }
+    .sec-desc {
+      color: var(--text-sub);
+      font-size: 14px;
+      margin-bottom: 18px;
+      max-width: 940px;
+    }
+
+    .hero-feature {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 16px;
+      overflow: hidden;
+      margin-bottom: 18px;
+    }
+    .hero-feature img { width: 100%; height: auto; display: block; }
+    .fig-cap {
+      padding: 12px 18px;
+      background: var(--surface);
+      border-top: 1px solid var(--card-border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      font-size: 13px;
+      color: #cbd5e1;
+    }
+    .fig-cap a {
+      color: var(--accent-gold);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 12.5px;
+    }
+    .fig-cap a:hover { text-decoration: underline; }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+    }
+    @media (max-width: 860px) {
+      .grid-2 { grid-template-columns: 1fr; }
+    }
+    .media-card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 14px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+    .media-card img { width: 100%; height: auto; display: block; }
+    .media-card .fig-cap { flex: 1; align-items: flex-end; }
+
+    .cad-stack { display: flex; flex-direction: column; gap: 20px; }
+
+    .table-wrap {
+      overflow-x: auto;
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 14px;
+    }
+    table { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+    th, td {
+      padding: 13px 16px;
+      text-align: left;
+      border-bottom: 1px solid var(--card-border);
+      vertical-align: top;
+    }
+    th {
+      background: var(--surface);
+      color: var(--accent-gold);
+      font-weight: 700;
+      font-size: 12.5px;
+      letter-spacing: 0.4px;
+    }
+    tr:last-child td { border-bottom: none; }
+    td strong { color: #fff; }
+
+    .sol-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+    }
+    @media (max-width: 960px) {
+      .sol-grid { grid-template-columns: 1fr; }
+    }
+    .sol-card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 14px;
+      padding: 18px 20px;
+    }
+    .sol-card h3 { font-size: 15px; color: var(--accent-gold); margin-bottom: 8px; }
+    .sol-card p { font-size: 13.5px; color: var(--text-sub); }
+
+    .cta-box {
+      margin-top: 48px;
+      background: linear-gradient(135deg, #14171f 0%, #1b202d 100%);
+      border: 1px solid var(--card-border);
+      border-radius: 16px;
+      padding: 26px 28px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+    }
+    .cta-box h3 { font-size: 18px; color: #fff; margin-bottom: 4px; }
+    .cta-box p { font-size: 13.5px; color: var(--text-sub); }
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--accent-gold);
+      color: #0a0b0e;
+      font-weight: 700;
+      font-size: 14px;
+      padding: 11px 18px;
+      border-radius: 8px;
+      text-decoration: none;
+    }
+    .btn-primary:hover { filter: brightness(1.08); }
+
+    footer {
+      border-top: 1px solid #1f2430;
+      padding: 28px 20px;
+      text-align: center;
+      color: var(--text-sub);
+      font-size: 13px;
+    }
+    footer a { color: var(--accent-gold); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <header>
+    <a class="logo" href="../">LAIARC</a>
+    <nav>
+      <a href="https://www.laiarc.com/">Main Site (EN)</a>
+      <a href="../projects/?lang=en">Projects</a>
+      <a href="../#blog">Blog</a>
+      <a class="shop-nav-btn" href="mailto:contact@laiarc.com?subject=Dublin%201930s%20Extension%20Inquiry">Contact Studio</a>
+    </nav>
+  </header>
+
+  <main class="page-wrap">
+    <div class="back-row">
+      <a class="back-btn" href="../projects/?lang=en">
+        <span class="i18n-en">← Back to All LAIARC Projects</span>
+        <span class="i18n-zh">← 返回全部 LAIARC 項目專欄</span>
+      </a>
+      <div class="seg-group" role="group" aria-label="Language Switch">
+        <button type="button" id="lang-en" class="seg-btn active" onclick="setLang('en')">EN</button>
+        <button type="button" id="lang-zh" class="seg-btn" onclick="setLang('zh')">中文</button>
+      </div>
+    </div>
+
+    <div class="hero-head">
+      <div class="eyebrow">
+        <span class="i18n-en">RESIDENTIAL ARCHITECTURE &amp; EXTENSION • DUBLIN, IRELAND • 2026</span>
+        <span class="i18n-zh">百年老宅改造與朝南擴建 • 愛爾蘭都柏林 • 2026</span>
+      </div>
+      <h1>
+        <span class="i18n-en">1930s Dublin Family House — South-Facing Monopitch Rear Extension</span>
+        <span class="i18n-zh">都柏林 1930 年代住宅 — 朝南單坡後擴建與全層重構</span>
+      </h1>
+      <p class="lead">
+        <span class="i18n-en">A warm, timeless 38.4 m² exempted-development rear extension and ground-floor reconfiguration tailored for a family of four (with two young boys) in Dublin. Harmonizes 1930s period character with a sunlit open-plan kitchen, 3.0m family island, reclaimed-timber dining, recessed oak pocket doors, arched toy-storage alcoves, a side-entry boot/utility room, an oak garden pergola, and a cedar-clad Boys' Garden Den converted from the shaded garage.</span>
+        <span class="i18n-zh">專為都柏林四口之家（含兩名小男孩）量身打造的 38.4 m²（愛爾蘭 40 m² 豁免規劃許可紅線內）朝南單坡後擴建與一層全空間重構。保留 1930 年代老宅優雅韻味，整合 52.2 m² 陽光開放式廚餐起居核、3.0m 大島台、再生實木長桌、嵌入式長虹玻璃雙開推拉門、對稱拱形玩具收納壁龕、側門直入泥靴公用房、橡木花架露台，並將背陰舊車庫微改為專屬男孩遊戲室與上鎖單車房。</span>
+      </p>
+
+      <div class="kpi-grid">
+        <div class="kpi-card">
+          <div class="kpi-label"><span class="i18n-en">Net New Extension</span><span class="i18n-zh">淨新增擴建面積</span></div>
+          <div class="kpi-val">38.4 m² (9.8×4.0m)</div>
+          <div class="kpi-sub">Irish Class 1 Exempt (&lt;40m²)</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label"><span class="i18n-en">Open-Plan Living Hub</span><span class="i18n-zh">開放式廚餐起居核</span></div>
+          <div class="kpi-val">52.2 m² Connected</div>
+          <div class="kpi-sub">3.0m Island + Reclaimed Dining</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label"><span class="i18n-en">Daylight &amp; Threshold</span><span class="i18n-zh">自然採光與戶外銜接</span></div>
+          <div class="kpi-val">3×Rooflights + 7.0m Glass</div>
+          <div class="kpi-sub">2.65m→3.75m Slope + Oak Pergola</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label"><span class="i18n-en">Detached Garage (Opt. A)</span><span class="i18n-zh">背陰車庫活化（方案 A）</span></div>
+          <div class="kpi-val">13.7 m² Boys' Den + Bikes</div>
+          <div class="kpi-sub">9.8m² Studio + 3.7m² Lock Store</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- SECTION 01: EDITORIAL 3D VISUALIZATIONS -->
+    <section class="sec">
+      <h2 class="sec-title">
+        <span class="sec-num">01</span>
+        <span class="i18n-en">Editorial 3D Visualizations — Kitchen Extension, Family Lounge &amp; South Garden</span>
+        <span class="i18n-zh">核心空間 3D 寫實效果圖 — 單坡大島台廚房、拱門起居與朝南花園</span>
+      </h2>
+      <p class="sec-desc">
+        <span class="i18n-en">Timeless natural materials engineered for busy family life—muted sage-putty in-frame Shaker cabinetry, pale white-oak herringbone floors over wet underfloor heating, plastered arches, and flush Irish limestone paving out to the 35-meter south-facing lawn.</span>
+        <span class="i18n-zh">以溫潤永恆且耐造易打理的親子材質串聯全屋：暖鼠尾草灰綠實木框門櫥櫃、適配地暖的淺白橡木人字拼木地板、柔和石膏拱門壁龕與零高差愛爾蘭石灰岩露台。</span>
+      </p>
+
+      <figure class="hero-feature">
+        <a href="../assets/dublin-1930s-extension/kitchen-dining-hero.jpg" target="_blank" rel="noopener noreferrer">
+          <img src="../assets/dublin-1930s-extension/kitchen-dining-hero.jpg" alt="Open-plan monopitch family kitchen with 3m island and reclaimed-timber dining table" />
+        </a>
+        <figcaption class="fig-cap">
+          <span>
+            <strong class="i18n-en">Render 01 — Monopitch Kitchen, 3.0m Island &amp; Reclaimed-Timber Dining:</strong>
+            <strong class="i18n-zh">效果圖 01 — 單坡大島台家庭廚房與再生實木餐區：</strong>
+            <span class="i18n-en">Sloped oak-raftered ceiling with 3 flush triple-glazed rooflights, muted sage Shaker cabinetry, plaster archway to the separate utility/boot room, 3.0m fluted-oak island, reclaimed dining table beside an arched ceramic niche, and alu-clad sliders opening to the oak pergola.</span>
+            <span class="i18n-zh">白橡木椽條單坡屋頂配三扇齊平三玻天窗；左側暖灰綠櫥櫃經石膏拱門直通公用房；3.0m 豎紋橡木大島台與再生實木長桌正對鋁包木推拉門與戶外橡木涼棚。</span>
+          </span>
+          <a href="../assets/dublin-1930s-extension/kitchen-dining-hero.jpg" target="_blank" rel="noopener noreferrer">Full Resolution ↗</a>
+        </figcaption>
+      </figure>
+
+      <div class="grid-2">
+        <figure class="media-card">
+          <a href="../assets/dublin-1930s-extension/family-lounge-pocket-doors.jpg" target="_blank" rel="noopener noreferrer">
+            <img src="../assets/dublin-1930s-extension/family-lounge-pocket-doors.jpg" alt="Family living lounge with arched plaster alcoves and open white-oak fluted-glass double pocket doors" loading="lazy" />
+          </a>
+          <figcaption class="fig-cap">
+            <span>
+              <strong class="i18n-en">Render 02 — Family Lounge, Arched Toy Storage &amp; Double Pocket Doors:</strong>
+              <strong class="i18n-zh">效果圖 02 — 家庭起居區、拱形壁龕與嵌入式雙開推拉門：</strong>
+              <span class="i18n-en">Symmetrical arched plaster alcoves with 2700K shelf lighting above concealed oak toy-storage cupboards, cast-iron wood stove on honed limestone hearth, and open 1.8m white-oak fluted-glass pocket doors drawing south daylight into the restored 1930s Drawing Room.</span>
+              <span class="i18n-zh">右牆對稱拱形壁龕與底部隱蔽橡木玩具收納矮櫃、鑄鐵燃木壁爐，以及 1.8m 嵌入式白橡木長虹玻璃雙開推拉門，拉開南北通透、閉合獨享靜謐前客廳。</span>
+            </span>
+            <a href="../assets/dublin-1930s-extension/family-lounge-pocket-doors.jpg" target="_blank" rel="noopener noreferrer">Zoom ↗</a>
+          </figcaption>
+        </figure>
+
+        <figure class="media-card">
+          <a href="../assets/dublin-1930s-extension/south-garden-pergola-garage.jpg" target="_blank" rel="noopener noreferrer">
+            <img src="../assets/dublin-1930s-extension/south-garden-pergola-garage.jpg" alt="South garden exterior showing 1930s house, monopitch zinc extension, oak pergola and cedar-clad Boys Garden Den" loading="lazy" />
+          </a>
+          <figcaption class="fig-cap">
+            <span>
+              <strong class="i18n-en">Render 03 — South Garden Elevation, Oak Pergola &amp; Boys' Garden Den (Option A):</strong>
+              <strong class="i18n-zh">效果圖 03 — 朝南花園外立面、橡木涼棚與車庫方案 A 微改：</strong>
+              <span class="i18n-en">1930s pebble-dash upper storey harmonized with handmade buff brick piers, standing-seam zinc monopitch roof with 3 rooflights, jasmine-draped oak pergola, and the shaded masonry garage reborn as a cedar-clad glazed Boys' Garden Den + lockable side Bike Store.</span>
+              <span class="i18n-zh">保留 1930s 卵石抹灰二層風貌，銜接全寬手工磚與直立鎖邊鋅單坡擴建、茉莉纏繞橡木涼棚，左側背陰舊車庫華麗蛻變為雪松木男孩遊戲室與獨立單車工具間。</span>
+            </span>
+            <a href="../assets/dublin-1930s-extension/south-garden-pergola-garage.jpg" target="_blank" rel="noopener noreferrer">Zoom ↗</a>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- SECTION 02: BUILDER-READY DIMENSIONED CAD DRAWINGS -->
+    <section class="sec">
+      <h2 class="sec-title">
+        <span class="sec-num">02</span>
+        <span class="i18n-en">Dimensioned Builder-Ready CAD Drawings (1:50 @ A3 — Metric mm)</span>
+        <span class="i18n-zh">建築商直接報價用毫米級標註 CAD 圖紙（A-101 / A-102 / A-201）</span>
+      </h2>
+      <p class="sec-desc">
+        <span class="i18n-en">Complete tender-ready drawing set featuring metric dimension chains, room accommodation schedule, glazing/rooflight schedule, demolition &amp; structural steelwork callouts (SB-1 / SB-2), drainage routing, and Irish Building Regulations Part L thermal envelope build-ups.</span>
+        <span class="i18n-zh">完整涵蓋毫米級標註尺寸鏈、房間面積與門窗天窗表、拆除與門式鋼梁（SB-1 / SB-2）路由、污水與雨排設計，以及愛爾蘭建築法規 Part L 保溫構造與車庫三方案報價對比。</span>
+      </p>
+      <div class="cad-stack">
+        <figure class="hero-feature">
+          <a href="../assets/dublin-1930s-extension/drawing-A101-proposed-plan.svg" target="_blank" rel="noopener noreferrer">
+            <img src="../assets/dublin-1930s-extension/drawing-A101-proposed-plan.svg" alt="Sheet A-101 Proposed Dimensioned Ground Floor Plan" loading="lazy" />
+          </a>
+          <figcaption class="fig-cap">
+            <span><strong>Sheet A-101</strong> — <span class="i18n-en">Proposed Dimensioned Ground Floor Plan (mm), Accommodation Schedule, Glazing/Door Schedule &amp; Garage Option A</span><span class="i18n-zh">擬建一層帶毫米尺寸標註總平面圖、面積對照表、門窗天窗表與車庫方案 A</span></span>
+            <a href="../assets/dublin-1930s-extension/drawing-A101-proposed-plan.svg" target="_blank" rel="noopener noreferrer">Open Full-Res SVG ↗</a>
+          </figcaption>
+        </figure>
+        <figure class="hero-feature">
+          <a href="../assets/dublin-1930s-extension/drawing-A102-demolition-structural.svg" target="_blank" rel="noopener noreferrer">
+            <img src="../assets/dublin-1930s-extension/drawing-A102-demolition-structural.svg" alt="Sheet A-102 Demolition, Structural Steelwork & Drainage Routing Plan" loading="lazy" />
+          </a>
+          <figcaption class="fig-cap">
+            <span><strong>Sheet A-102</strong> — <span class="i18n-en">Demolition Strip-Out, Structural Steel Goal-Post (SB-1 / SB-2), East Foul Drain Reuse &amp; 40 m² Exemption Audit</span><span class="i18n-zh">拆除牆體、結構鋼架（SB-1 / SB-2）、排水管網復用與 40 m² 規劃豁免核查圖</span></span>
+            <a href="../assets/dublin-1930s-extension/drawing-A102-demolition-structural.svg" target="_blank" rel="noopener noreferrer">Open Full-Res SVG ↗</a>
+          </figcaption>
+        </figure>
+        <figure class="hero-feature">
+          <a href="../assets/dublin-1930s-extension/drawing-A201-section-elevation.svg" target="_blank" rel="noopener noreferrer">
+            <img src="../assets/dublin-1930s-extension/drawing-A201-section-elevation.svg" alt="Sheet A-201 Longitudinal Section AA & South Garden Elevation" loading="lazy" />
+          </a>
+          <figcaption class="fig-cap">
+            <span><strong>Sheet A-201</strong> — <span class="i18n-en">Longitudinal Section AA (2.65m Eaves → 3.75m Ridge), South Garden Elevation &amp; Irish Part L Thermal Envelope Spec</span><span class="i18n-zh">縱剖面圖 AA（2.65m→3.75m 單坡採光分析）、朝南立面圖與愛爾蘭 Part L 保溫構造</span></span>
+            <a href="../assets/dublin-1930s-extension/drawing-A201-section-elevation.svg" target="_blank" rel="noopener noreferrer">Open Full-Res SVG ↗</a>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- SECTION 03: SIX FAMILY-DRIVEN ARCHITECTURAL SOLUTIONS -->
+    <section class="sec">
+      <h2 class="sec-title">
+        <span class="sec-num">03</span>
+        <span class="i18n-en">Six Design-Led Architectural &amp; Family-Living Solutions</span>
+        <span class="i18n-zh">六大專為四口之家與都柏林老宅打造的建築解決方案</span>
+      </h2>
+      <div class="sol-grid">
+        <div class="sol-card">
+          <h3><span class="i18n-en">1. Smart 38.4 m² Exempted Development</span><span class="i18n-zh">1. 精準鎖定愛爾蘭 40 m² 規劃豁免紅線</span></h3>
+          <p><span class="i18n-en">Stretching full width (9.8m × 4.0m) while absorbing the demolished outside WC/store yields 38.4 m² net new area—staying cleanly under Ireland's 40 m² Class 1 Planning Exemption limit with 300+ m² south garden remaining.</span><span class="i18n-zh">9.8m × 4.0m 全寬單坡擴建扣除原拆除室外 WC 投影後淨增 38.4 m²（小於 40 m² 法定上限），保留超 300 m² 朝南花園，有望免去冗長規劃審批周期。</span></p>
+        </div>
+        <div class="sol-card">
+          <h3><span class="i18n-en">2. Boys' Side-Door Mudroom &amp; Part M WC</span><span class="i18n-zh">2. 側門直入泥靴公用房與 Part M 客衛</span></h3>
+          <p><span class="i18n-en">Reclaiming the fragmented East side strip creates a 9.0 m² Utility/Mudroom off the existing side door—intercepting muddy rugby boots and coats before the kitchen—plus a new Part M compliant 2.0 m² Guest WC reusing the East foul stack.</span><span class="i18n-zh">將零碎東側改造為直連側門的 9.0 m² 獨立公用泥靴房，徹底攔截兩男孩戶外泥沙；中段補設 2.0 m² Part M 合規新客衛，直接復用東側污水主管大幅省費。</span></p>
+        </div>
+        <div class="sol-card">
+          <h3><span class="i18n-en">3. Expanded Ground-Floor Study / Bedroom</span><span class="i18n-zh">3. 原淋浴間吞併儲物升級 7.4 m² 客臥書房</span></h3>
+          <p><span class="i18n-en">Stripping the old 2.5×2.35m shower room and absorbing the awkward adjacent store grows the room by 25% to 3.15×2.35m—comfortably fitting a bespoke window desk, single guest daybed, and arched wardrobe alcove.</span><span class="i18n-zh">拆除舊淋浴間並向後吞併雞肋儲物間，使面積由 5.9 m² 擴至 7.4 m²，東窗下設書桌配單人沙發客床與拱形衣櫃，兼顧居家辦公與長輩探親。</span></p>
+        </div>
+        <div class="sol-card">
+          <h3><span class="i18n-en">4. North–South Daylight via Pocket Doors</span><span class="i18n-zh">4. 1.8m 嵌入式推拉門貫通南北自然光</span></h3>
+          <p><span class="i18n-en">Cutting a 1,800mm structural opening (SB-2 lintel) between the 1930s Drawing Room and Family Lounge with white-oak &amp; fluted-glass pocket doors floods the North front room with South light while preserving an acoustic evening snug.</span><span class="i18n-zh">在前客廳與起居室間新開 1.8m 門洞植入白橡木長虹玻璃暗藏推拉門，拉開讓南向天光貫穿至北向老客廳，閉合即保 1930 年代私密會客氛圍。</span></p>
+        </div>
+        <div class="sol-card">
+          <h3><span class="i18n-en">5. Arched Toy-Storage Wall &amp; 3m Island</span><span class="i18n-zh">5. 拱形壁龕隱蔽收納與 3.0m 家庭大島台</span></h3>
+          <p><span class="i18n-en">Built-in low oak cupboards beneath illuminated arched plaster niches swallow daily LEGO and toys out of sight, while the 3.0m island seats 4 for breakfast and homework directly facing the sunny garden.</span><span class="i18n-zh">起居室西牆以對稱拱形發光壁龕搭配底部隱蔽橡木矮櫃輕鬆「吞沒」大量兒童玩具；3.0m 家庭島台設 4 個早餐與作業吧位，讓烹飪與親子互動同步發生。</span></p>
+        </div>
+        <div class="sol-card">
+          <h3><span class="i18n-en">6. Shaded Garage → Boys' Den + Bike Store</span><span class="i18n-zh">6. 背陰車庫微改男孩遊戲室與上鎖單車房</span></h3>
+          <p><span class="i18n-en">Because the detached 4.47×3.07m garage sits in the shadiest garden corner, retaining its shell with cedar cladding, insulated zinc roof, and West lawn sliders creates a 9.8 m² Boys' Playroom/WFH Den + 3.7 m² lockable Bike Store at a fraction of new-build cost.</span><span class="i18n-zh">背陰角落即使拆除也難增陽光露台；保留主體包覆雪松木並向西側草坪開大推拉門，低成本獲得 9.8 m² 男孩專屬遊戲/學習艙 + 3.7 m² 上鎖單車工具間。</span></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 04: BUILDER PRICING SPECIFICATION TABLE -->
+    <section class="sec">
+      <h2 class="sec-title">
+        <span class="sec-num">04</span>
+        <span class="i18n-en">Builder Tender Specification &amp; Dublin Pricing Guide (Excl. 13.5% VAT)</span>
+        <span class="i18n-zh">建築商報價技術規範與都柏林市場造價參考（不含 13.5% VAT）</span>
+      </h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Section</th>
+              <th><span class="i18n-en">Work Package</span><span class="i18n-zh">報價分部</span></th>
+              <th><span class="i18n-en">Technical Specification</span><span class="i18n-zh">核心施工與材料標準</span></th>
+              <th><span class="i18n-en">Dublin Guide (EUR)</span><span class="i18n-zh">參考區間</span></th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>01–03</strong></td>
+              <td>Demolitions, Foundations &amp; Steel Frame</td>
+              <td>Strip-out outside WC/kitchen/shower; 600mm strip foundations + radon barrier + 150mm PIR slab; SB-1 (305×165 UB) &amp; SB-2 (203×133 UB) steel beams; 350mm cavity walls (U≤0.15)</td>
+              <td><strong>€54,000 – €70,000</strong></td>
+            </tr>
+            <tr>
+              <td><strong>04–05</strong></td>
+              <td>Monopitch Zinc Roof, Rooflights &amp; Glazing</td>
+              <td>Standing-seam zinc monopitch (U≤0.14); 3×1,140×1,400mm flush triple-glazed rooflights; 2×3.5m alu-clad triple-glazed sliders (U≤0.85); 1.8m oak pocket doors</td>
+              <td><strong>€39,000 – €50,000</strong></td>
+            </tr>
+            <tr>
+              <td><strong>06–08</strong></td>
+              <td>UFH Plumbing, Electrics &amp; Plaster Arches</td>
+              <td>3-zone wet UFH; Part M Guest WC &amp; Utility drainage to East stack; Part F DCV fans; 2700K architectural lighting; 3 bespoke plaster arches + pale oak herringbone flooring</td>
+              <td><strong>€38,500 – €52,000</strong></td>
+            </tr>
+            <tr>
+              <td><strong>09–10</strong></td>
+              <td>Bespoke Kitchen/Joinery, Patio &amp; Pergola</td>
+              <td>In-frame sage Shaker kitchen + 3.0m quartz island + utility/toy/study joinery (PC Sum); 9.8×3.0m flush Irish limestone terrace + 4.2×3.0m oak pergola w/ rain glass band</td>
+              <td><strong>€39,000 – €58,000</strong></td>
+            </tr>
+            <tr>
+              <td><strong>OPT A</strong></td>
+              <td>Detached Garage Conversion (Provisional)</td>
+              <td>Asbestos-roof check/replacement w/ insulated zinc roof, vertical cedar cladding, internal dry-lining, 2.4m West glazed sliders, electrics &amp; lockable side Bike Store</td>
+              <td><strong>€18,000 – €26,000</strong></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="cta-box">
+      <div>
+        <h3>
+          <span class="i18n-en">Planning a period house extension or full ground-floor renovation?</span>
+          <span class="i18n-zh">正在規劃老宅後擴建、自然採光改造或家庭空間重構？</span>
+        </h3>
+        <p>
+          <span class="i18n-en">Available for design-led floor plans, builder-ready dimensioned CAD tender sets, editorial 3D visualizations, and bespoke joinery design across Ireland, the UK, and internationally.</span>
+          <span class="i18n-zh">承接住宅擴建平面規劃、建築商報價用帶尺寸 CAD 圖集、寫實 3D 效果圖與全屋定制木作設計。</span>
+        </p>
+      </div>
+      <a class="btn-primary" href="mailto:contact@laiarc.com?subject=Project%20Inquiry%3A%201930s%20Dublin%20House%20Extension">
+        <span class="i18n-en">Inquire With LAIARC Studio →</span>
+        <span class="i18n-zh">聯絡 LAIARC 工作室 →</span>
+      </a>
+    </section>
+  </main>
+
+  <footer>
+    © 2026 LAIARC Studio · <a href="https://www.laiarc.com/projects">www.laiarc.com/projects</a> · <a href="mailto:contact@laiarc.com">contact@laiarc.com</a>
+  </footer>
+
+  <script>
+    (function () {
+      var params = new URLSearchParams(window.location.search);
+      function applyLang(l) {
+        var isZh = l === 'zh';
+        document.body.classList.toggle('lang-zh', isZh);
+        document.documentElement.lang = isZh ? 'zh-CN' : 'en';
+        var enBtn = document.getElementById('lang-en');
+        var zhBtn = document.getElementById('lang-zh');
+        if (enBtn) enBtn.classList.toggle('active', !isZh);
+        if (zhBtn) zhBtn.classList.toggle('active', isZh);
+      }
+      window.setLang = applyLang;
+      if (params.get('lang') === 'zh') applyLang('zh');
+      if (params.get('embed') === '1') document.body.classList.add('embed-mode');
+    })();
+  </script>
+</body>
+</html>

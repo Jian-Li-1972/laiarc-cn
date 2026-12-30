@@ -8,6 +8,89 @@
   ],
   "projects": [
     {
+      "id": "dublin-1930s-rear-extension",
+      "featured": true,
+      "category": "residential",
+      "year": "2026",
+      "location": {
+        "en": "Dublin, Ireland",
+        "zh": "愛爾蘭 · 都柏林"
+      },
+      "title": {
+        "en": "1930s Dublin Family House — South-Facing Monopitch Rear Extension",
+        "zh": "都柏林 1930 年代住宅 — 朝南單坡後擴建與全層重構"
+      },
+      "subtitle": {
+        "en": "38.4 m² Exempted-Dev Extension, Open Kitchen & 3m Island, Pocket Doors, Oak Pergola, Converted Boys' Garage Den & Builder CAD Set",
+        "zh": "38.4 m² 規劃豁免單坡擴建、3.0m 大島台與再生木餐區、嵌入式推拉門、背陰車庫改男孩遊戲室及建築商報價 CAD 圖集"
+      },
+      "summary": {
+        "en": "A design-led rear extension and full ground-floor transformation of a classic 1930s Dublin family house for a family of four (with two young boys). Carefully sized at 38.4 m² net new area (under Ireland's 40 m² Class 1 Planning Exemption) and oriented toward the 35m south-facing garden, the monopitch extension merges kitchen, 3.0m family island, reclaimed-timber dining, and casual lounge under 3 flush triple-glazed rooflights. Period character is preserved with recessed white-oak fluted-glass pocket doors to the Drawing Room, arched plaster toy-storage alcoves, a side-door mudroom/utility + Part M Guest WC, a converted shower-to-study/bedroom, an oak garden pergola, and Option A retaining the shaded detached garage as a cedar-clad Boys' Garden Den + lockable Bike Store.",
+        "zh": "專為都柏林四口之家（含兩名小男孩）打造的 1930 年代老宅後擴建與一層全空間重構。巧妙利用愛爾蘭 40 m² Class 1 規劃豁免紅線，打造 38.4 m² 朝南全寬單坡擴建，將家庭廚房、3.0m 多功能島台、再生實木長桌與休閒起居融為 52.2 m² 陽光開放空間，上方配置三扇齊平三玻天窗。屋內保留 1930s 前客廳並以 1.8m 白橡木長虹玻璃嵌入式推拉門貫通南北採光；整合側門泥靴公用房、Part M 新客衛、舊淋浴間改 7.4 m² 書房/客臥、橡木花架露台，並將背陰舊車庫微改為專屬男孩遊戲室與上鎖單車房。"
+      },
+      "specs": [
+        { "label": { "en": "Net Extension", "zh": "淨新增擴建" }, "value": { "en": "38.4 m² (<40m² Exempt)", "zh": "38.4 ㎡ (免繁瑣規劃批文)" } },
+        { "label": { "en": "Open-Plan Hub", "zh": "開放廚餐起居核" }, "value": { "en": "52.2 m² + 3.0m Island", "zh": "52.2 ㎡ + 3.0m 大島台" } },
+        { "label": { "en": "Daylight & Doors", "zh": "採光與門窗系統" }, "value": { "en": "3×Rooflights + 7m Sliders", "zh": "3×三玻天窗 + 7m 推拉門" } },
+        { "label": { "en": "Garage (Option A)", "zh": "背陰車庫活化" }, "value": { "en": "Boys' Den + Bike Store", "zh": "9.8㎡ 遊戲室 + 單車間" } }
+      ],
+      "tags": {
+        "en": ["1930s Period Blend", "40m² Exempted Dev", "Monopitch & 3 Rooflights", "Reclaimed Timber Dining", "Arched Alcoves & Pocket Doors", "Builder Tender CAD"],
+        "zh": ["1930s 復古融合", "愛爾蘭 40㎡ 豁免方案", "單坡屋頂與三扇天窗", "再生實木長餐桌", "拱形壁龕與嵌入式推拉門", "建築商報價 CAD 圖紙"]
+      },
+      "cover": "../assets/dublin-1930s-extension/kitchen-dining-hero.jpg",
+      "interactiveUrl": "../posts/dublin-1930s-rear-extension.html?lang=en",
+      "interactiveEmbedUrl": "../posts/dublin-1930s-rear-extension.html?lang=en&embed=1",
+      "ctaLabel": {
+        "en": "Open Full Design Package & Builder CAD ↗",
+        "zh": "開啟完整設計方案與建築商報價圖集 ↗"
+      },
+      "blueprintTitle": {
+        "en": "📐 Expand Dimensioned Builder CAD Drawings (Sheets A-101, A-102, A-201)",
+        "zh": "📐 展開查看建築商報價用毫米級標註 CAD 圖紙（A-101 / A-102 / A-201）"
+      },
+      "gallery": [
+        {
+          "src": "../assets/dublin-1930s-extension/kitchen-dining-hero.jpg",
+          "label": { "en": "Monopitch Family Kitchen, 3.0m Island & Reclaimed-Timber Dining", "zh": "單坡屋頂家庭廚房、3.0m 大島台與再生實木餐區" }
+        },
+        {
+          "src": "../assets/dublin-1930s-extension/family-lounge-pocket-doors.jpg",
+          "label": { "en": "Family Lounge — Arched Toy-Storage Alcoves & 1.8m Oak Pocket Doors", "zh": "家庭起居區 — 對稱拱形玩具收納壁龕與 1.8m 嵌入式推拉門" }
+        },
+        {
+          "src": "../assets/dublin-1930s-extension/south-garden-pergola-garage.jpg",
+          "label": { "en": "South Garden Exterior, Oak Pergola & Cedar-Clad Boys' Garden Den", "zh": "朝南花園外立面、橡木涼棚與方案 A 男孩遊戲室/單車房" }
+        },
+        {
+          "src": "../assets/dublin-1930s-extension/drawing-A101-proposed-plan.svg",
+          "label": { "en": "Sheet A-101 — Proposed Dimensioned Ground Floor Plan (mm)", "zh": "Sheet A-101 — 擬建一層毫米級標註總平面與面積表" }
+        },
+        {
+          "src": "../assets/dublin-1930s-extension/drawing-A102-demolition-structural.svg",
+          "label": { "en": "Sheet A-102 — Demolition, Steel Beams (SB-1/SB-2) & Garage Options", "zh": "Sheet A-102 — 拆除牆體、結構鋼架、排水與車庫三方案圖" }
+        },
+        {
+          "src": "../assets/dublin-1930s-extension/drawing-A201-section-elevation.svg",
+          "label": { "en": "Sheet A-201 — Longitudinal Section AA, South Elevation & Part L Spec", "zh": "Sheet A-201 — 縱剖面 AA、朝南立面與愛爾蘭 Part L 保溫構造" }
+        }
+      ],
+      "blueprints": [
+        {
+          "src": "../assets/dublin-1930s-extension/drawing-A101-proposed-plan.svg",
+          "label": { "en": "Sheet A-101 — Proposed Dimensioned Ground Floor Plan (1:50 @ A3, mm) & Glazing Schedule", "zh": "Sheet A-101 — 擬建一層毫米級標註總平面圖（1:50 @ A3）與門窗天窗表" }
+        },
+        {
+          "src": "../assets/dublin-1930s-extension/drawing-A102-demolition-structural.svg",
+          "label": { "en": "Sheet A-102 — Demolition, Structural Steelwork (SB-1 / SB-2), Drainage & 40m² Exemption Audit", "zh": "Sheet A-102 — 拆除工程、結構鋼梁、污水復用與 40 m² 豁免合規圖" }
+        },
+        {
+          "src": "../assets/dublin-1930s-extension/drawing-A201-section-elevation.svg",
+          "label": { "en": "Sheet A-201 — Monopitch Longitudinal Section AA (2.65m–3.75m), South Elevation & Part L Build-up", "zh": "Sheet A-201 — 單坡縱剖面 AA（2.65m–3.75m）、朝南立面與 Part L 保溫構造圖" }
+        }
+      ]
+    },
+    {
       "id": "solis-lara-beach-club-antalya",
       "featured": true,
       "category": "hospitality",
