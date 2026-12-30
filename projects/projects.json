@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29",
+  "updatedAt": "2026-12-30",
   "categories": [
     { "id": "all", "en": "All Projects", "zh": "全部項目" },
     { "id": "residential", "en": "Residential & Barndominium", "zh": "現代住宅與谷倉農舍" },
@@ -7,6 +7,89 @@
     { "id": "hospitality", "en": "Resort & Hospitality", "zh": "精品餐飲與文旅空間" }
   ],
   "projects": [
+    {
+      "id": "solis-lara-beach-club-antalya",
+      "featured": true,
+      "category": "hospitality",
+      "year": "2026",
+      "location": {
+        "en": "Lara Beach, Antalya, Türkiye",
+        "zh": "土耳其安塔利亞 · Lara 海岸"
+      },
+      "title": {
+        "en": "SOLIS LARA — All-Season Modular Mediterranean Beach Club & Kitchen",
+        "zh": "SOLIS LARA — 土耳其安塔利亞全季裝配式輕奢海灘俱樂部"
+      },
+      "subtitle": {
+        "en": "45m×50m Coastal Masterplan, Turkish Coastal Law No. 3621 Concrete-Free Structure, 12-Month Zip-Track Conservatory & 3D Renders",
+        "zh": "45m×50m 五帶式總平規劃、土耳其海岸法零混凝土螺旋樁構造、全年防風暖廳系統與雙季 3D 寫實效果圖"
+      },
+      "summary": {
+        "en": "A 2,250 m² (45m × 50m, modular 4.5m grid scaling 40–50m) luxury demountable beach club & seaside restaurant engineered for Lara Beach, Antalya. Built 100% concrete-free on galvanized helical screw piles to satisfy Turkish Coastal Law No. 3621 (Kıyı Kanunu), it organizes five seamless zones from a curved lime-plaster roadside screen concealing 4 prefab BOH pods to an elevated +450mm GL24h glulam dining pavilion with a 360° Antalya Travertine island bar, 8 private VIP cabanas flanking a sunken fire-bowl lounge, 76 zero-plastic teak sunbeds, and an open public shoreline. Concealed motorized Zip-Track Crystal PVC wind curtains and 18 IP65 infrared heaters transform Zone B into a 21°C panoramic winter conservatory for 12-month operation.",
+        "zh": "專為土耳其安塔利亞 Lara 細沙海岸打造的 2,250 m²（45m × 50m，4.5m 標準膠合木模數適配 40–50m 地塊）輕奢裝配式全季海灘俱樂部。嚴格遵循土耳其《海岸法》（3621 號）採用 100% 零混凝土熱浸鍍鋅螺旋地樁與螺栓可拆卸構造，由陸向海劃分為隱蔽式預製後勤門廊（A帶）、+45cm 架空主餐飲亭與 360° 安塔利亞洞石島吧（B帶）、8 座白紗 VIP 涼亭與下沉火塘酒廊（C帶）、76 張無塑料柚木躺椅（D帶）及公共親水岸線（E帶）。B 帶內置拉鏈式船用高透 PVC 防風卷簾與 18 台 IP65 紅外頂暖，實現夏通冬密的全年 12 個月高坪效運營。"
+      },
+      "specs": [
+        { "label": { "en": "Modular Footprint", "zh": "彈性用地規模" }, "value": { "en": "2,250 m² (40–50m × 50m)", "zh": "2,250 ㎡ (4.5m 模數伸縮)" } },
+        { "label": { "en": "All-Season Operation", "zh": "全年運營系統" }, "value": { "en": "12-Mo Zip-Track + 18×IR", "zh": "12 個月防風簾 + 紅外頂暖" } },
+        { "label": { "en": "Coastal Compliance", "zh": "海岸法合規構造" }, "value": { "en": "Zero Concrete / AISI 316", "zh": "零混凝土螺旋樁 / 316 海工" } },
+        { "label": { "en": "Guest Capacity", "zh": "接待容量" }, "value": { "en": "210–240 Guests (88+8+76)", "zh": "210–240 位 (餐88/VIP8/椅76)" } }
+      ],
+      "tags": {
+        "en": ["Kıyı Kanunu Compliant", "GL24h Glulam & Screw Piles", "12-Month Zip-Track PVC", "Antalya Travertine 360° Bar", "Zero-Plastic Luxury", "AISI 316 Marine Spec"],
+        "zh": ["土耳其海岸法合規", "膠合木與螺旋地樁", "全年拉鏈透明防風簾", "安塔利亞洞石 360° 島吧", "全園零塑料美學", "AISI 316 海工防腐"]
+      },
+      "cover": "../assets/solis-lara-beach-club/aerial-masterplan.jpg",
+      "interactiveUrl": "../posts/solis-lara-beach-club.html?lang=en",
+      "interactiveEmbedUrl": "../posts/solis-lara-beach-club.html?lang=en&embed=1",
+      "ctaLabel": {
+        "en": "Open Full Design Package & CAD ↗",
+        "zh": "開啟完整設計方案與 CAD 圖集 ↗"
+      },
+      "blueprintTitle": {
+        "en": "📐 Expand Architectural Masterplan, All-Season Section & MEP Sheets (A-101, A-102, A-201)",
+        "zh": "📐 展開查看建築總平、全年雙季剖面與機電模數圖紙（A-101 / A-102 / A-201）"
+      },
+      "gallery": [
+        {
+          "src": "../assets/solis-lara-beach-club/aerial-masterplan.jpg",
+          "label": { "en": "45m × 50m Five-Zone Aerial Masterplan (Lara Beach, Antalya)", "zh": "45m × 50m 五帶式全場鳥瞰總圖（安塔利亞 Lara 海岸）" }
+        },
+        {
+          "src": "../assets/solis-lara-beach-club/zone-b-summer-pavilion.jpg",
+          "label": { "en": "Zone B Pavilion — Summer Open-Air Mode (+45cm Screw-Pile Deck)", "zh": "Zone B 主餐飲亭 — 夏季全敞開日落模式（螺旋樁架空與洞石島吧）" }
+        },
+        {
+          "src": "../assets/solis-lara-beach-club/zone-b-winter-conservatory.jpg",
+          "label": { "en": "Zone B Pavilion — Winter 21°C Zip-Track Conservatory (Nov–Mar)", "zh": "Zone B 主餐飲亭 — 冬季 21°C 透明防風暖廳暮色模式（11–3 月）" }
+        },
+        {
+          "src": "../assets/solis-lara-beach-club/drawing-A101-masterplan-zoning.svg",
+          "label": { "en": "Sheet A-101 — Five-Zone Masterplan & Coastal Law Compliance", "zh": "Sheet A-101 — 五帶式總平面佈置與海岸法合規圖紙" }
+        },
+        {
+          "src": "../assets/solis-lara-beach-club/drawing-A102-zone-b-all-season-section.svg",
+          "label": { "en": "Sheet A-102 — Zone B Dual-Season Section & Microclimate Envelope", "zh": "Sheet A-102 — Zone B 冬夏雙季剖面與防風取暖構造詳圖" }
+        },
+        {
+          "src": "../assets/solis-lara-beach-club/drawing-A201-mep-modular-schedule.svg",
+          "label": { "en": "Sheet A-201 — 160 kVA MEP, 40–50m Matrix & Material Palette", "zh": "Sheet A-201 — 160 kVA 機電架構、40–50m 模數表與材質板" }
+        }
+      ],
+      "blueprints": [
+        {
+          "src": "../assets/solis-lara-beach-club/drawing-A101-masterplan-zoning.svg",
+          "label": { "en": "Sheet A-101 — 45m × 50m Five-Zone Coastal Masterplan & Kıyı Kanunu Compliance", "zh": "Sheet A-101 — 45m × 50m 五帶式總平面與土耳其《海岸法》合規總圖" }
+        },
+        {
+          "src": "../assets/solis-lara-beach-club/drawing-A102-zone-b-all-season-section.svg",
+          "label": { "en": "Sheet A-102 — Zone B All-Season Longitudinal Section (Zip-Track + IP65 IR + Misting)", "zh": "Sheet A-102 — Zone B 主餐飲亭冬夏雙季剖面構造圖（拉鏈防風簾 + 紅外頂暖）" }
+        },
+        {
+          "src": "../assets/solis-lara-beach-club/drawing-A201-mep-modular-schedule.svg",
+          "label": { "en": "Sheet A-201 — 160 kVA MEP Distribution, 40–50m Scaling Matrix & Zero-Plastic Palette", "zh": "Sheet A-201 — 160 kVA 機電總圖、40–50m 彈性模數表與零塑料材質板" }
+        }
+      ]
+    },
     {
       "id": "bar-vespera-orange-county-speakeasy",
       "featured": true,

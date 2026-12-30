@@ -1,0 +1,640 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="dark" />
+  <title>SOLIS LARA — All-Season Modular Mediterranean Beach Club &amp; Kitchen (Antalya, Türkiye) | LAIARC</title>
+  <meta name="description" content="Complete architectural masterplanning, Turkish Coastal Law No. 3621 (Kıyı Kanunu) concrete-free engineering, 12-month dual-season conservatory design, MEP/BOH coordination, and photorealistic 3D visualizations for SOLIS LARA Beach Club on Lara Beach, Antalya, Türkiye." />
+  <style>
+    :root {
+      --bg-dark: #0a0b0e;
+      --surface: #11141c;
+      --card-bg: #14171f;
+      --card-border: #222634;
+      --accent-gold: #eab308;
+      --accent-gold-dim: rgba(234, 179, 8, 0.14);
+      --text-main: #f8fafc;
+      --text-sub: #94a3b8;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background-color: var(--bg-dark);
+      color: var(--text-main);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", "Microsoft YaHei", sans-serif;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Bilingual toggle (defaults to English) */
+    .i18n-zh { display: none !important; }
+    body.lang-zh .i18n-en { display: none !important; }
+    body.lang-zh .i18n-zh { display: inline !important; }
+    body.lang-zh .block-zh { display: block !important; }
+    .block-zh { display: none !important; }
+    body.lang-zh .block-en { display: none !important; }
+
+    body.embed-mode header,
+    body.embed-mode .back-row,
+    body.embed-mode footer { display: none !important; }
+
+    header {
+      background: #000000;
+      padding: 16px 32px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #1f2430;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    .logo {
+      font-size: 20px;
+      font-weight: 800;
+      letter-spacing: 2px;
+      color: #fff;
+      text-decoration: none;
+    }
+    nav {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+    nav a {
+      color: var(--text-sub);
+      text-decoration: none;
+      font-size: 14px;
+      transition: color 0.2s;
+    }
+    nav a:hover { color: #fff; }
+    .shop-nav-btn {
+      color: var(--accent-gold) !important;
+      font-weight: 700;
+      border: 1px solid rgba(234, 179, 8, 0.45);
+      padding: 5px 12px;
+      border-radius: 6px;
+      font-size: 13px;
+    }
+    .shop-nav-btn:hover { background: var(--accent-gold); color: #000 !important; }
+
+    .page-wrap {
+      max-width: 1360px;
+      margin: 0 auto;
+      padding: 24px 20px 72px;
+    }
+    .back-row {
+      margin-bottom: 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .back-btn {
+      color: var(--accent-gold);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 600;
+    }
+    .back-btn:hover { text-decoration: underline; }
+
+    .seg-group {
+      display: inline-flex;
+      border: 1px solid var(--card-border);
+      border-radius: 8px;
+      overflow: hidden;
+      background: var(--card-bg);
+    }
+    .seg-btn {
+      border: none;
+      background: transparent;
+      color: var(--text-sub);
+      padding: 7px 14px;
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .seg-btn + .seg-btn { border-left: 1px solid var(--card-border); }
+    .seg-btn.active { background: var(--accent-gold); color: #0a0b0e; }
+
+    .hero-head {
+      padding-bottom: 22px;
+      border-bottom: 1px solid var(--card-border);
+      margin-bottom: 28px;
+    }
+    .eyebrow {
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--accent-gold);
+      margin-bottom: 8px;
+    }
+    h1 {
+      font-size: clamp(24px, 3.2vw, 38px);
+      font-weight: 800;
+      color: #fff;
+      line-height: 1.22;
+      margin-bottom: 10px;
+    }
+    .lead {
+      font-size: 15px;
+      color: var(--text-sub);
+      max-width: 960px;
+    }
+
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 12px;
+      margin-top: 20px;
+    }
+    @media (max-width: 820px) {
+      .kpi-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    .kpi-card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 12px;
+      padding: 14px 16px;
+    }
+    .kpi-label { font-size: 12px; color: var(--text-sub); }
+    .kpi-val { font-size: 16px; font-weight: 800; color: #fff; margin-top: 4px; }
+    .kpi-sub { font-size: 12px; color: var(--accent-gold); margin-top: 2px; }
+
+    section.sec {
+      margin-top: 42px;
+    }
+    .sec-title {
+      font-size: clamp(19px, 2.2vw, 24px);
+      font-weight: 800;
+      color: #fff;
+      margin-bottom: 6px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .sec-num {
+      color: var(--accent-gold);
+      font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+      font-size: 15px;
+    }
+    .sec-desc {
+      color: var(--text-sub);
+      font-size: 14px;
+      margin-bottom: 18px;
+      max-width: 940px;
+    }
+
+    .hero-feature {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 16px;
+      overflow: hidden;
+      margin-bottom: 18px;
+    }
+    .hero-feature img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+    .fig-cap {
+      padding: 12px 18px;
+      background: var(--surface);
+      border-top: 1px solid var(--card-border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      font-size: 13px;
+      color: #cbd5e1;
+    }
+    .fig-cap a {
+      color: var(--accent-gold);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 12.5px;
+    }
+    .fig-cap a:hover { text-decoration: underline; }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+    }
+    @media (max-width: 860px) {
+      .grid-2 { grid-template-columns: 1fr; }
+    }
+    .media-card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 14px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+    .media-card img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+    .media-card .fig-cap { flex: 1; align-items: flex-end; }
+
+    .cad-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 14px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13.5px;
+    }
+    th, td {
+      padding: 13px 16px;
+      text-align: left;
+      border-bottom: 1px solid var(--card-border);
+      vertical-align: top;
+    }
+    th {
+      background: var(--surface);
+      color: var(--accent-gold);
+      font-weight: 700;
+      font-size: 12.5px;
+      letter-spacing: 0.4px;
+    }
+    tr:last-child td { border-bottom: none; }
+    td strong { color: #fff; }
+
+    .sol-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+    }
+    @media (max-width: 960px) {
+      .sol-grid { grid-template-columns: 1fr; }
+    }
+    .sol-card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 14px;
+      padding: 18px 20px;
+    }
+    .sol-card h3 {
+      font-size: 15px;
+      color: var(--accent-gold);
+      margin-bottom: 8px;
+    }
+    .sol-card p {
+      font-size: 13.5px;
+      color: var(--text-sub);
+    }
+
+    .cta-box {
+      margin-top: 48px;
+      background: linear-gradient(135deg, #14171f 0%, #1b202d 100%);
+      border: 1px solid var(--card-border);
+      border-radius: 16px;
+      padding: 26px 28px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+    }
+    .cta-box h3 { font-size: 18px; color: #fff; margin-bottom: 4px; }
+    .cta-box p { font-size: 13.5px; color: var(--text-sub); }
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--accent-gold);
+      color: #0a0b0e;
+      font-weight: 700;
+      font-size: 14px;
+      padding: 11px 18px;
+      border-radius: 8px;
+      text-decoration: none;
+    }
+    .btn-primary:hover { filter: brightness(1.08); }
+
+    footer {
+      border-top: 1px solid #1f2430;
+      padding: 28px 20px;
+      text-align: center;
+      color: var(--text-sub);
+      font-size: 13px;
+    }
+    footer a { color: var(--accent-gold); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <header>
+    <a class="logo" href="../">LAIARC</a>
+    <nav>
+      <a href="https://www.laiarc.com/">Main Site (EN)</a>
+      <a href="../projects/?lang=en">Projects</a>
+      <a href="../#blog">Blog</a>
+      <a class="shop-nav-btn" href="mailto:contact@laiarc.com?subject=SOLIS%20LARA%20Beach%20Club%20Inquiry">Contact Studio</a>
+    </nav>
+  </header>
+
+  <main class="page-wrap">
+    <div class="back-row">
+      <a class="back-btn" href="../projects/?lang=en">
+        <span class="i18n-en">← Back to All LAIARC Projects</span>
+        <span class="i18n-zh">← 返回全部 LAIARC 項目專欄</span>
+      </a>
+      <div class="seg-group" role="group" aria-label="Language Switch">
+        <button type="button" id="lang-en" class="seg-btn active" onclick="setLang('en')">EN</button>
+        <button type="button" id="lang-zh" class="seg-btn" onclick="setLang('zh')">中文</button>
+      </div>
+    </div>
+
+    <div class="hero-head">
+      <div class="eyebrow">
+        <span class="i18n-en">COASTAL HOSPITALITY ARCHITECTURE • LARA BEACH, ANTALYA, TÜRKİYE • 2026</span>
+        <span class="i18n-zh">濱海度假建築與全季工程設計 • 土耳其安塔利亞 LARA 海岸 • 2026</span>
+      </div>
+      <h1>
+        <span class="i18n-en">SOLIS LARA — All-Season Modular Mediterranean Beach Club &amp; Kitchen</span>
+        <span class="i18n-zh">SOLIS LARA — 土耳其安塔利亞全季裝配式輕奢海灘俱樂部</span>
+      </h1>
+      <p class="lead">
+        <span class="i18n-en">Architectural masterplanning, Turkish Coastal Law No. 3621 (<em>Kıyı Kanunu</em>) concrete-free structural engineering, 12-month dual-season conservatory design, MEP/BOH integration, and trilingual (EN/TR/ZH) tender documentation for a 2,250 m² (45m × 50m, scalable 40–50m) coastal destination on Lara Beach, Antalya.</span>
+        <span class="i18n-zh">專為安塔利亞 Lara / Güzeloba 細沙海岸打造的 2,250 m²（45m × 50m，4.5m 彈性模數適配 40–50m 地塊）輕奢裝配式海灘俱樂部全案設計：嚴格遵循土耳其《海岸法》（3621 號）零混凝土螺旋樁構造，並以可拆卸拉鏈透明防風卷簾與 IP65 紅外頂暖實現主餐飲亭全年 12 個月無縫雙季運營。</span>
+      </p>
+
+      <div class="kpi-grid">
+        <div class="kpi-card">
+          <div class="kpi-label"><span class="i18n-en">Site Footprint (Modular)</span><span class="i18n-zh">彈性用地規模</span></div>
+          <div class="kpi-val">2,250 m² (45m × 50m)</div>
+          <div class="kpi-sub">4.5m Grid • Scales 40–50m</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label"><span class="i18n-en">Operating Calendar</span><span class="i18n-zh">全年運營模式</span></div>
+          <div class="kpi-val">12-Month All-Season</div>
+          <div class="kpi-sub">Zip-Track PVC + 18×IP65 IR</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label"><span class="i18n-en">Coastal Law Compliance</span><span class="i18n-zh">土耳其海岸法合規</span></div>
+          <div class="kpi-val">Zero Concrete / 100% Bolted</div>
+          <div class="kpi-sub">Ø89 Screw Piles + AISI 316</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label"><span class="i18n-en">Guest Capacity</span><span class="i18n-zh">接待規模與快裝周期</span></div>
+          <div class="kpi-val">~210–240 Guests</div>
+          <div class="kpi-sub">88 Dining • 8 VIP • 76 Teak Beds</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- SECTION 01: 3D ARCHITECTURAL VISUALIZATIONS -->
+    <section class="sec">
+      <h2 class="sec-title">
+        <span class="sec-num">01</span>
+        <span class="i18n-en">Architectural 3D Visualizations — Aerial Masterplan &amp; Dual-Season Transformation</span>
+        <span class="i18n-zh">建築 3D 寫實效果圖 — 五帶鳥瞰總圖與冬夏雙季無縫切換</span>
+      </h2>
+      <p class="sec-desc">
+        <span class="i18n-en">Elevating Lara Beach's rustic boho benchmark into Bodrum-meets-Tulum Mediterranean sculptural minimalism—zero plastic loungers, locally sourced honed Antalya travertine, bleached teak, and a seamless 15-minute summer-to-winter transition.</span>
+        <span class="i18n-zh">以地中海雕塑極簡與「全園零塑料」高定標準重塑 Lara 海岸空間體驗，並通過同一建築體塊呈現夏季全敞開避暑與冬季 21°C 全海景暖廳的雙季運營價值。</span>
+      </p>
+
+      <figure class="hero-feature">
+        <a href="../assets/solis-lara-beach-club/aerial-masterplan.jpg" target="_blank" rel="noopener noreferrer">
+          <img src="../assets/solis-lara-beach-club/aerial-masterplan.jpg" alt="SOLIS LARA 45m x 50m Five-Zone Aerial Masterplan" />
+        </a>
+        <figcaption class="fig-cap">
+          <span>
+            <strong class="i18n-en">Exhibit A — 45m × 50m Five-Zone Aerial Masterplan:</strong>
+            <strong class="i18n-zh">圖 A — 45m × 50m 五帶式全場鳥瞰總圖：</strong>
+            <span class="i18n-en">Curved lime-plaster roadside screen hiding 4 prefab BOH pods (Zone A) → +45cm elevated Glulam dining pavilion &amp; 360° bar (Zone B) → 8 white-draped VIP cabanas flanking a sunken fire-bowl lounge (Zone C) → twin boardwalks &amp; 76 wide-spaced teak sunbeds (Zone D) → open public shoreline &amp; sculptural arch (Zone E).</span>
+            <span class="i18n-zh">由陸向海清晰呈現象徵性五帶空間：弧形景牆隱蔽 4 組預製後勤艙（A帶）→ +45cm 架空膠合木主餐飲亭與 360° 洞石島吧（B帶）→ 8 座白紗 VIP 涼亭與下沉火塘酒廊（C帶）→ 雙木棧道與 76 張低密柚木躺椅（D帶）→ 開放公共細沙岸線與雕塑打卡拱門（E帶）。</span>
+          </span>
+          <a href="../assets/solis-lara-beach-club/aerial-masterplan.jpg" target="_blank" rel="noopener noreferrer">Full Resolution ↗</a>
+        </figcaption>
+      </figure>
+
+      <div class="grid-2">
+        <figure class="media-card">
+          <a href="../assets/solis-lara-beach-club/zone-b-summer-pavilion.jpg" target="_blank" rel="noopener noreferrer">
+            <img src="../assets/solis-lara-beach-club/zone-b-summer-pavilion.jpg" alt="Zone B Summer Open-Air Golden-Hour Mode" loading="lazy" />
+          </a>
+          <figcaption class="fig-cap">
+            <span>
+              <strong class="i18n-en">Exhibit B — Zone B Summer Open-Air Mode (Apr–Oct):</strong>
+              <strong class="i18n-zh">圖 B — Zone B 夏季全敞開日落模式（4–10 月）：</strong>
+              <span class="i18n-en">Galvanized coastal screw piles elevate the modular teak deck +450mm for unobstructed sea views; Zip-Track wind curtains stay neatly rolled beneath the eaves while 70-bar micro-misting and the 350mm thermal roof cavity cool summer afternoons by 5–7°C.</span>
+              <span class="i18n-zh">鍍鋅螺旋地桩架空 +450mm 實現越過躺椅無遮擋看海；透明防風卷帘完全隱蔽收卷於檐口，配合 350mm 雙層屋蓋拔風與 70-Bar 高壓微霧降溫 5–7°C。</span>
+            </span>
+            <a href="../assets/solis-lara-beach-club/zone-b-summer-pavilion.jpg" target="_blank" rel="noopener noreferrer">Zoom ↗</a>
+          </figcaption>
+        </figure>
+
+        <figure class="media-card">
+          <a href="../assets/solis-lara-beach-club/zone-b-winter-conservatory.jpg" target="_blank" rel="noopener noreferrer">
+            <img src="../assets/solis-lara-beach-club/zone-b-winter-conservatory.jpg" alt="Zone B Winter Enclosed Conservatory Twilight Mode" loading="lazy" />
+          </a>
+          <figcaption class="fig-cap">
+            <span>
+              <strong class="i18n-en">Exhibit C — Zone B Winter Conservatory Mode (Nov–Mar):</strong>
+              <strong class="i18n-zh">圖 C — Zone B 冬季密閉防風暖廳模式（11–3 月）：</strong>
+              <span class="i18n-en">Motorized 0.8–1.0mm marine Crystal PVC Zip-Track curtains (85 km/h rated) deploy seamlessly in recessed side tracks alongside snap-on deck wind skirts and 18 IP65 gold-tube infrared heaters, creating a warm 21°C panoramic winter dining room.</span>
+              <span class="i18n-zh">一鍵降下抗 8–9 級海風的 0.8–1.0mm 船用拉鏈高透 PVC 卷帘並扣裝地板防風裙板，開啟 18 台 IP65 低眩光紅外頂暖（無起霧），將海灘亭無縫轉化為 21°C 全海景暖冬餐廳。</span>
+            </span>
+            <a href="../assets/solis-lara-beach-club/zone-b-winter-conservatory.jpg" target="_blank" rel="noopener noreferrer">Zoom ↗</a>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- SECTION 02: ARCHITECTURAL & ENGINEERING CAD SHEETS -->
+    <section class="sec">
+      <h2 class="sec-title">
+        <span class="sec-num">02</span>
+        <span class="i18n-en">Dimensioned Architectural &amp; Engineering CAD Drawings (A-101, A-102, A-201)</span>
+        <span class="i18n-zh">建築總圖、雙季剖面與機電模數工程圖紙（A-101 / A-102 / A-201）</span>
+      </h2>
+      <p class="sec-desc">
+        <span class="i18n-en">Vector engineering sheets detailing the 4.5m scalable glulam grid, concrete-free screw-pile foundation, dual-season thermal envelope, 160 kVA 3-phase MEP distribution, and AISI 316 marine material specifications.</span>
+        <span class="i18n-zh">全矢量工程圖紙清晰表達 4.5m 彈性模數佈局、零混凝土螺旋地桩基礎、冬夏雙季微氣候剖面構造、160 kVA 三相機電路由與全園零塑料材質色板。</span>
+      </p>
+      <div class="cad-stack">
+        <figure class="hero-feature">
+          <a href="../assets/solis-lara-beach-club/drawing-A101-masterplan-zoning.svg" target="_blank" rel="noopener noreferrer">
+            <img src="../assets/solis-lara-beach-club/drawing-A101-masterplan-zoning.svg" alt="Sheet A-101 Five-Zone Masterplan & Kıyı Kanunu Compliance" loading="lazy" />
+          </a>
+          <figcaption class="fig-cap">
+            <span><strong>Sheet A-101</strong> — <span class="i18n-en">45m × 50m Five-Zone Coastal Masterplan, 4.5m Structural Grid &amp; Turkish Coastal Law No. 3621 Compliance</span><span class="i18n-zh">45m × 50m 五帶式總平面佈置、4.5m 模數軸網與《海岸法》合規總圖</span></span>
+            <a href="../assets/solis-lara-beach-club/drawing-A101-masterplan-zoning.svg" target="_blank" rel="noopener noreferrer">Open Full-Res SVG ↗</a>
+          </figcaption>
+        </figure>
+        <figure class="hero-feature">
+          <a href="../assets/solis-lara-beach-club/drawing-A102-zone-b-all-season-section.svg" target="_blank" rel="noopener noreferrer">
+            <img src="../assets/solis-lara-beach-club/drawing-A102-zone-b-all-season-section.svg" alt="Sheet A-102 Zone B All-Season Longitudinal Section" loading="lazy" />
+          </a>
+          <figcaption class="fig-cap">
+            <span><strong>Sheet A-102</strong> — <span class="i18n-en">Zone B Longitudinal Section — Helical Screw Piles, Removable XPS Wind Skirt, Double-Layer Roof, Zip-Track Curtains &amp; IP65 IR Heating</span><span class="i18n-zh">Zone B 主餐飲亭縱向剖面詳圖 — 螺旋桩、防風裙板、雙層拔風屋蓋與拉鏈防風暖廳系統</span></span>
+            <a href="../assets/solis-lara-beach-club/drawing-A102-zone-b-all-season-section.svg" target="_blank" rel="noopener noreferrer">Open Full-Res SVG ↗</a>
+          </figcaption>
+        </figure>
+        <figure class="hero-feature">
+          <a href="../assets/solis-lara-beach-club/drawing-A201-mep-modular-schedule.svg" target="_blank" rel="noopener noreferrer">
+            <img src="../assets/solis-lara-beach-club/drawing-A201-mep-modular-schedule.svg" alt="Sheet A-201 MEP Load Architecture, 40-50m Matrix & Material Swatches" loading="lazy" />
+          </a>
+          <figcaption class="fig-cap">
+            <span><strong>Sheet A-201</strong> — <span class="i18n-en">160 kVA MEP Architecture, 40m / 45m / 50m Modular Scaling Matrix &amp; Zero-Plastic Mediterranean Earth Material Palette</span><span class="i18n-zh">160 kVA 機電負荷架構、40–50m 彈性縮放表與零塑料地中海大地色材質板</span></span>
+            <a href="../assets/solis-lara-beach-club/drawing-A201-mep-modular-schedule.svg" target="_blank" rel="noopener noreferrer">Open Full-Res SVG ↗</a>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- SECTION 03: SIX COASTAL ARCHITECTURAL & OPERATIONAL SOLUTIONS -->
+    <section class="sec">
+      <h2 class="sec-title">
+        <span class="sec-num">03</span>
+        <span class="i18n-en">Six Coastal Engineering &amp; Year-Round Hospitality Solutions</span>
+        <span class="i18n-zh">六大濱海合規建造與全季商業運營核心方案</span>
+      </h2>
+      <div class="sol-grid">
+        <div class="sol-card">
+          <h3><span class="i18n-en">1. Turkish Coastal Law No. 3621 Compliance</span><span class="i18n-zh">1. 100% 滿足土耳其《海岸法》紅線</span></h3>
+          <p><span class="i18n-en">Zero poured concrete anywhere on the beach. Galvanized helical screw piles (Ø89mm, 2.5m embedment) and 100% bolted GL24h glulam/steel modules satisfy <em>Taşınabilir Geçici Yapı</em> (demountable coastal structure) rules while keeping the final 5m shoreline completely open to the public.</span><span class="i18n-zh">全場零現澆混凝土，全部採用熱浸鍍鋅螺旋地桩（入砂 2.5m）與 100% 螺栓可拆卸鋼木模組，完美符合土耳其海岸法「臨時可移動設施」報批要求，同時保留臨海 5m 公共通行帶。</span></p>
+        </div>
+        <div class="sol-card">
+          <h3><span class="i18n-en">2. 4.5m CNC Grid for 40–50m Plots</span><span class="i18n-zh">2. 4.5m 工廠預製模數適配 40–50m 地塊</span></h3>
+          <p><span class="i18n-en">Standardizing Zone B on a 4.5m glulam bay module scales effortlessly across 40m (7 bays / 6 cabanas / 64 sunbeds), 45m baseline (8 bays / 8 / 76), or 50m (9 bays / 10 / 88) without redrawing structural shop details—enabling 45-day on-site dry assembly.</span><span class="i18n-zh">主體膠合木採用 4.5m 標準跨距，無需重畫施工圖即可無損伸縮適配 40m（7跨）、45m（8跨）或 50m（9跨）海灘面寬，支持冬季工廠預製 + 現場 45 天干法快裝。</span></p>
+        </div>
+        <div class="sol-card">
+          <h3><span class="i18n-en">3. Draft-Free 12-Month Winter Conservatory</span><span class="i18n-zh">3. 杜絕漏風起霧的 12 個月防風暖廳</span></h3>
+          <p><span class="i18n-en">Concealed motorized Zip-Track marine Crystal PVC curtains (85 km/h rated) pair with 30mm under-deck XPS + snap-on wind skirts and 18 IP65 gold-tube infrared heaters, delivering cozy 21°C seafront brunch/dinner Nov–Mar with zero condensation fogging.</span><span class="i18n-zh">檐口暗藏 8–9 級抗風拉鏈式高透 PVC 卷帘，疊加甲板底 XPS 保溫與卡扣式防風裙板阻斷穿堂冷風；18 台 IP65 紅外頂暖瞬熱且不產生水汽霧化透明帘。</span></p>
+        </div>
+        <div class="sol-card">
+          <h3><span class="i18n-en">4. 40°C Antalya Summer Microclimate Control</span><span class="i18n-zh">4. 針對安塔利亞 40°C 酷暑的被動降溫</span></h3>
+          <p><span class="i18n-en">An upper 5%-slope waterproof PVDF membrane floats 350mm above the reed/linen ceiling to exhaust solar heat via stack ventilation, paired with concealed 70-bar AISI 316 misting (&lt;15 μm softened water) and reversible DC wood fans to drop perceived temperature by 5–7°C.</span><span class="i18n-zh">上層防水 PVDF 膜與下層蘆葦亞麻吊頂保留 350mm 熱煙囪拔風夾層，配 70-Bar 軟水高壓微霧（不打濕衣物）與反轉靜音木葉吊扇，午間體感直降 5–7°C。</span></p>
+        </div>
+        <div class="sol-card">
+          <h3><span class="i18n-en">5. Concealed BOH &amp; Zero-Odor Kitchen Core</span><span class="i18n-zh">5. 街道門面隱蔽化與零油煙後勤隔離</span></h3>
+          <p><span class="i18n-en">A sculptural curved lime-plaster and vertical timber screen completely hides 4 modular prefab pods (kitchen, cold storage/refrigerated garbage, MEP, luxury WC &amp; 4 A/C shower suites), with water-curtain/ESP grill scrubbers preventing smoke from drifting onto the beach.</span><span class="i18n-zh">沿街弧形微水泥景牆與木格柵徹底隱藏 4 組預製後勤艙與制冷垃圾間，炭烤爐配備水幕+靜電油煙淨化器，杜絕油煙飄向沙灘與鄰側項目。</span></p>
+        </div>
+        <div class="sol-card">
+          <h3><span class="i18n-en">6. Marine AISI 316 &amp; Zero-Plastic Aesthetic</span><span class="i18n-zh">6. AISI 316 海工防腐與零塑料高定美學</span></h3>
+          <p><span class="i18n-en">Strict AISI 316 stainless steel hardware prevents salt-spray rust, while replacing typical plastic loungers and red branded umbrellas with bleached teak, local Antalya travertine, and fringed cream canvas drives a 25%–40% ADR and VIP cabana yield premium.</span><span class="i18n-zh">全場外露五金鎖定 316 船用不鏽鋼防海風鹽霧腐蝕；徹底淘汰塑料躺椅與商業印字傘，以本土安塔利亞洞石與漂白柚木拉開 1.5 級審美代差與客單價溢價。</span></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 04: MATERIALS, MARINE HARDWARE & MEP SCHEDULE -->
+    <section class="sec">
+      <h2 class="sec-title">
+        <span class="sec-num">04</span>
+        <span class="i18n-en">Materials, Marine Hardware &amp; MEP Specification Schedule</span>
+        <span class="i18n-zh">核心建築材料、海工五金與機電設備選型表</span>
+      </h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Code</th>
+              <th><span class="i18n-en">Element</span><span class="i18n-zh">項目部位</span></th>
+              <th><span class="i18n-en">Specification</span><span class="i18n-zh">技術與材料規格</span></th>
+              <th><span class="i18n-en">Engineering Intent</span><span class="i18n-zh">設計與合規要點</span></th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>ST-01</strong></td>
+              <td>Coastal Foundation &amp; Deck</td>
+              <td>Ø89×4mm Hot-Dip Galvanized Screw Piles (2.5m) + Modular Thermo-Ash / Bleached Teak Deck (+450mm)</td>
+              <td>Zero concrete; rapid dry assembly; unobstructed horizon view over Zone D sunbeds</td>
+            </tr>
+            <tr>
+              <td><strong>GL-01</strong></td>
+              <td>Main Pavilion &amp; Dual Roof</td>
+              <td>GL24h Curved Glulam (4.5m bays) + 5% PVDF Waterproof Membrane + 350mm Cavity + Reed/B1 Linen</td>
+              <td>CNC prefabricated; summer stack ventilation + winter Mediterranean storm drainage</td>
+            </tr>
+            <tr>
+              <td><strong>EN-01</strong></td>
+              <td>Winter Wind Curtain &amp; Skirt</td>
+              <td>0.8–1.0mm Marine Crystal PVC Zip-Track (85 km/h rated, concealed motor boxes) + 30mm XPS Under-Deck Skirt</td>
+              <td>Invisible Apr–Oct; 15-min winter deployment; 2-hour full demountability (<em>Kıyı Kanunu</em>)</td>
+            </tr>
+            <tr>
+              <td><strong>HT-01</strong></td>
+              <td>Dual-Season HVAC / Misting</td>
+              <td>18 × 2.2kW IP65 Gold-Tube IR Heaters (40 kW 3-Ph) + 70-Bar AISI 316 Misting w/ Softener + 8 DC Wood Fans</td>
+              <td>20–22°C zero-fog winter heating; -5 to -7°C summer afternoon cooling; hard-water protected</td>
+            </tr>
+            <tr>
+              <td><strong>MT-01</strong></td>
+              <td>360° Island Bar &amp; Surfaces</td>
+              <td>Locally Sourced Honed Antalya/Denizli Travertine + Textured Sand Lime Plaster + AISI 316 Hardware</td>
+              <td>1/3 cost of imported stone with luxury sculptural presence; salt-spray corrosion immune</td>
+            </tr>
+            <tr>
+              <td><strong>MEP-01</strong></td>
+              <td>Power, Water &amp; Acoustics</td>
+              <td>160 kVA / 380V (Akdeniz EDAŞ), 10t Buffer Tank, 5 m³/h Grease Trap, IP66 30° Sea-Angled Directional Audio</td>
+              <td>Blue Flag (<em>Mavi Bayrak</em>) zero-seepage sanitation &amp; Turkish Noise Regulation compliance</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="cta-box">
+      <div>
+        <h3>
+          <span class="i18n-en">Developing a beach club, coastal restaurant, or boutique resort?</span>
+          <span class="i18n-zh">正在籌劃海灘俱樂部、濱海餐廳或精品度假村項目？</span>
+        </h3>
+        <p>
+          <span class="i18n-en">Available for coastal-compliant masterplanning, modular all-season engineering, photorealistic 3D visualization, multilingual RFPs, and turnkey BOQ/ROI modeling.</span>
+          <span class="i18n-zh">承接海岸合規總圖規劃、裝配式全季構造設計、路演級 3D 渲染、多語種招標設計任務書與動態 BOQ/投資測算。</span>
+        </p>
+      </div>
+      <a class="btn-primary" href="mailto:contact@laiarc.com?subject=Project%20Inquiry%3A%20SOLIS%20LARA%20Beach%20Club%20Design">
+        <span class="i18n-en">Inquire With LAIARC Studio →</span>
+        <span class="i18n-zh">聯絡 LAIARC 工作室 →</span>
+      </a>
+    </section>
+  </main>
+
+  <footer>
+    © 2026 LAIARC Studio · <a href="https://www.laiarc.com/projects">www.laiarc.com/projects</a> · <a href="mailto:contact@laiarc.com">contact@laiarc.com</a>
+  </footer>
+
+  <script>
+    (function () {
+      var params = new URLSearchParams(window.location.search);
+      function applyLang(l) {
+        var isZh = l === 'zh';
+        document.body.classList.toggle('lang-zh', isZh);
+        document.documentElement.lang = isZh ? 'zh-CN' : 'en';
+        var enBtn = document.getElementById('lang-en');
+        var zhBtn = document.getElementById('lang-zh');
+        if (enBtn) enBtn.classList.toggle('active', !isZh);
+        if (zhBtn) zhBtn.classList.toggle('active', isZh);
+      }
+      window.setLang = applyLang;
+      if (params.get('lang') === 'zh') applyLang('zh');
+      if (params.get('embed') === '1') document.body.classList.add('embed-mode');
+    })();
+  </script>
+</body>
+</html>

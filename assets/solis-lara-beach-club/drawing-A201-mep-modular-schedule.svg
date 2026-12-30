@@ -1,0 +1,165 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 840" width="1400" height="840">
+  <defs>
+    <style>
+      .bg { fill: #0d1017; }
+      .grid { stroke: #1b2232; stroke-width: 1; }
+      .border { fill: none; stroke: #334155; stroke-width: 2; }
+      .card { fill: #121723; stroke: #334155; stroke-width: 1.6; }
+      .title { font-family: "Segoe UI", Arial, sans-serif; font-size: 20px; font-weight: 800; fill: #f8fafc; letter-spacing: 1px; }
+      .sub { font-family: "Segoe UI", Arial, sans-serif; font-size: 13px; fill: #94a3b8; }
+      .h2 { font-family: "Segoe UI", Arial, sans-serif; font-size: 15px; font-weight: 800; fill: #eab308; }
+      .lbl { font-family: "Segoe UI", Arial, sans-serif; font-size: 13px; font-weight: 700; fill: #f8fafc; }
+      .note { font-family: "Segoe UI", Arial, sans-serif; font-size: 12px; fill: #cbd5e1; }
+      .small { font-family: Consolas, monospace; font-size: 11.5px; fill: #94a3b8; }
+      .cyan { fill: #38bdf8; font-family: Consolas, monospace; font-size: 12px; font-weight: 700; }
+    </style>
+    <pattern id="cadGrid3" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" class="grid"/>
+    </pattern>
+  </defs>
+
+  <rect width="1400" height="840" class="bg"/>
+  <rect x="24" y="24" width="1352" height="792" fill="url(#cadGrid3)" class="border"/>
+
+  <!-- Header -->
+  <rect x="24" y="24" width="1352" height="62" fill="#111622" stroke="#334155" stroke-width="1.5"/>
+  <text x="44" y="52" class="title">SHEET A-201 — MEP LOAD ARCHITECTURE, PREFAB BOH PODS &amp; ZERO-PLASTIC MATERIAL MATRIX</text>
+  <text x="44" y="72" class="sub">160 kVA 380V 3-PHASE DISTRIBUTION • CLOSED-LOOP GREASE &amp; SOFT WATER • MARINE AISI 316 &amp; MEDITERRANEAN EARTH PALETTE</text>
+  <rect x="1220" y="34" width="136" height="42" rx="4" fill="#1f1b10" stroke="#eab308" stroke-width="1.5"/>
+  <text x="1288" y="53" text-anchor="middle" class="h2" font-size="13">MEP / MAT</text>
+  <text x="1288" y="69" text-anchor="middle" class="small">BLUE FLAG STD</text>
+
+  <!-- Left Column: MEP Single-Line Flow (x:56..680) -->
+  <rect x="56" y="114" width="628" height="390" rx="8" class="card"/>
+  <text x="80" y="146" class="h2">01. SITE-WIDE MEP &amp; UTILITY DISTRIBUTION (160 kVA / 380V)</text>
+
+  <!-- Power Grid Box -->
+  <rect x="80" y="170" width="176" height="84" rx="6" fill="#1f1b10" stroke="#eab308" stroke-width="2"/>
+  <text x="168" y="200" text-anchor="middle" class="lbl">AKDENİZ EDAŞ GRID</text>
+  <text x="168" y="220" text-anchor="middle" class="cyan">160 kVA / 380V 3-PH</text>
+  <text x="168" y="240" text-anchor="middle" class="small">~125 kW Connected Load</text>
+
+  <!-- 4 Electrical Branches -->
+  <g stroke="#eab308" stroke-width="1.8" fill="none">
+    <path d="M256,212 L310,212 L310,188 L350,188"/>
+    <path d="M310,212 L310,242 L350,242"/>
+    <path d="M310,212 L310,296 L350,296"/>
+    <path d="M310,212 L310,350 L350,350"/>
+  </g>
+  <rect x="350" y="168" width="310" height="40" rx="4" fill="#1a2233" stroke="#64748b"/>
+  <text x="364" y="193" class="note">M1/M2 Kitchen, Grill Scrubber &amp; Walk-In Cold: 42 kW</text>
+
+  <rect x="350" y="222" width="310" height="40" rx="4" fill="#2a1a12" stroke="#fb923c"/>
+  <text x="364" y="247" class="note">Zone B Winter IR Heaters (Dedicated 3-Ph): 40 kW</text>
+
+  <rect x="350" y="276" width="310" height="40" rx="4" fill="#1a2233" stroke="#64748b"/>
+  <text x="364" y="301" class="note">360° Island Bar Ice, Espresso &amp; Chillers: 18 kW</text>
+
+  <rect x="350" y="330" width="310" height="40" rx="4" fill="#1a2233" stroke="#64748b"/>
+  <text x="364" y="355" class="note">70-Bar Mist, IP66 Sea-Angled Audio &amp; 2700K LED: 25 kW</text>
+
+  <!-- Water & Drainage Strip -->
+  <rect x="80" y="394" width="580" height="90" rx="6" fill="#0d2233" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="98" y="420" class="cyan">CLOSED-LOOP WATER, SOFTENING &amp; GREASE COMPLIANCE (MAVİ BAYRAK)</text>
+  <text x="98" y="444" class="note">• Supply: DN50 Municipal → 10-Ton Concealed Tank → Industrial Softener (Prevents Mist Clogging)</text>
+  <text x="98" y="466" class="note">• Waste: Kitchen &amp; Bar → 5 m³/h Modular Grease Trap → Gezi Yolu Cd. Municipal Sewer (Zero Seepage)</text>
+
+  <!-- Right Column: 40m / 45m / 50m Scaling & Prefab BOH Schedule (x:712..1344) -->
+  <rect x="712" y="114" width="632" height="390" rx="8" class="card"/>
+  <text x="736" y="146" class="h2">02. MODULAR 4.5m GRID MATRIX (40m / 45m / 50m PLOTS)</text>
+
+  <!-- Table Header -->
+  <rect x="736" y="168" width="584" height="34" fill="#1e2433" stroke="#475569"/>
+  <text x="752" y="190" class="lbl">Metric / Parameter</text>
+  <text x="975" y="190" text-anchor="middle" class="lbl">40m Compact</text>
+  <text x="1105" y="190" text-anchor="middle" class="h2" font-size="13">45m Baseline</text>
+  <text x="1245" y="190" text-anchor="middle" class="lbl">50m Grand</text>
+
+  <!-- Table Rows -->
+  <g stroke="#334155" fill="none">
+    <rect x="736" y="202" width="584" height="36"/>
+    <rect x="736" y="238" width="584" height="36"/>
+    <rect x="736" y="274" width="584" height="36"/>
+    <rect x="736" y="310" width="584" height="36"/>
+    <rect x="736" y="346" width="584" height="36"/>
+    <rect x="736" y="382" width="584" height="36"/>
+    <rect x="736" y="418" width="584" height="36"/>
+    <rect x="736" y="454" width="584" height="36"/>
+  </g>
+  <text x="752" y="225" class="note">Total Site Footprint (50m Depth)</text>
+  <text x="975" y="225" text-anchor="middle" class="note">2,000 m²</text>
+  <text x="1105" y="225" text-anchor="middle" class="lbl">2,250 m²</text>
+  <text x="1245" y="225" text-anchor="middle" class="note">2,500 m²</text>
+
+  <text x="752" y="261" class="note">Zone B Glulam Bays (4.5m Module)</text>
+  <text x="975" y="261" text-anchor="middle" class="note">7 Bays (31.5m)</text>
+  <text x="1105" y="261" text-anchor="middle" class="lbl">8 Bays (36.0m)</text>
+  <text x="1245" y="261" text-anchor="middle" class="note">9 Bays (40.5m)</text>
+
+  <text x="752" y="297" class="note">Zone B Dining Seats (All-Season)</text>
+  <text x="975" y="297" text-anchor="middle" class="note">77 Seats</text>
+  <text x="1105" y="297" text-anchor="middle" class="lbl">88 Seats</text>
+  <text x="1245" y="297" text-anchor="middle" class="note">99 Seats</text>
+
+  <text x="752" y="333" class="note">Zone C Private VIP Cabanas (3.5×3.5m)</text>
+  <text x="975" y="333" text-anchor="middle" class="note">6 Units</text>
+  <text x="1105" y="333" text-anchor="middle" class="lbl">8 Units</text>
+  <text x="1245" y="333" text-anchor="middle" class="note">10 Units</text>
+
+  <text x="752" y="369" class="note">Zone D Wide-Spaced Teak Sunbeds</text>
+  <text x="975" y="369" text-anchor="middle" class="note">64 Loungers</text>
+  <text x="1105" y="369" text-anchor="middle" class="lbl">76 Loungers</text>
+  <text x="1245" y="369" text-anchor="middle" class="note">88 Loungers</text>
+
+  <text x="752" y="405" class="note">Zone B Zip-Track Curtain Perimeter</text>
+  <text x="975" y="405" text-anchor="middle" class="note">83 lm</text>
+  <text x="1105" y="405" text-anchor="middle" class="lbl">92 lm</text>
+  <text x="1245" y="405" text-anchor="middle" class="note">101 lm</text>
+
+  <text x="752" y="441" class="note">IP65 Overhead Infrared Heaters (2.2kW)</text>
+  <text x="975" y="441" text-anchor="middle" class="note">16 Units</text>
+  <text x="1105" y="441" text-anchor="middle" class="lbl">18 Units</text>
+  <text x="1245" y="441" text-anchor="middle" class="note">20 Units</text>
+
+  <text x="752" y="477" class="note">Prefabrication + On-Site Dry Assembly</text>
+  <text x="975" y="477" text-anchor="middle" class="note">45 Days</text>
+  <text x="1105" y="477" text-anchor="middle" class="lbl">45 Days</text>
+  <text x="1245" y="477" text-anchor="middle" class="note">45 Days</text>
+
+  <!-- Bottom Full-Width Material Swatch Palette -->
+  <rect x="56" y="532" width="1288" height="260" rx="8" class="card"/>
+  <text x="80" y="566" class="h2">03. MEDITERRANEAN EARTH MATERIAL PALETTE — STRICT ZERO-PLASTIC HOSPITALITY STANDARD</text>
+
+  <!-- 5 Material Swatch Cards -->
+  <g transform="translate(80, 588)">
+    <rect x="0" y="0" width="234" height="178" rx="6" fill="#181e2c" stroke="#475569"/>
+    <rect x="14" y="14" width="206" height="68" rx="4" fill="#d9cbb8"/>
+    <text x="14" y="106" class="lbl">60% WARM LIME PLASTER</text>
+    <text x="14" y="128" class="note">Textured sand micro-cement</text>
+    <text x="14" y="148" class="small">Zone A Screen + Matte Linen</text>
+
+    <rect x="252" y="0" width="234" height="178" rx="6" fill="#181e2c" stroke="#475569"/>
+    <rect x="266" y="14" width="206" height="68" rx="4" fill="#b48a5a"/>
+    <text x="266" y="106" class="lbl">25% BLEACHED TEAK</text>
+    <text x="266" y="128" class="note">Thermo-Ash &amp; GL24h Glulam</text>
+    <text x="266" y="148" class="small">3-Coat Marine UV Oil</text>
+
+    <rect x="504" y="0" width="234" height="178" rx="6" fill="#181e2c" stroke="#475569"/>
+    <rect x="518" y="14" width="206" height="68" rx="4" fill="#c7b299"/>
+    <text x="518" y="106" class="lbl">10% ANTALYA TRAVERTINE</text>
+    <text x="518" y="128" class="note">Honed local Denizli stone</text>
+    <text x="518" y="148" class="small">360° Bar, Basins &amp; Fire Bowls</text>
+
+    <rect x="756" y="0" width="234" height="178" rx="6" fill="#181e2c" stroke="#475569"/>
+    <rect x="770" y="14" width="206" height="68" rx="4" fill="#556b45"/>
+    <text x="770" y="106" class="lbl">5% OLIVE &amp; TERRACOTTA</text>
+    <text x="770" y="128" class="note">Mature potted olive trees</text>
+    <text x="770" y="148" class="small">Handmade Clay + Rosemary</text>
+
+    <rect x="1008" y="0" width="232" height="178" rx="6" fill="#181e2c" stroke="#eab308"/>
+    <rect x="1022" y="14" width="204" height="68" rx="4" fill="#475569"/>
+    <text x="1022" y="106" class="h2" font-size="13">AISI 316 MARINE STEEL</text>
+    <text x="1022" y="128" class="note">Mandatory salt-spray spec</text>
+    <text x="1022" y="148" class="small">Bolts, Clips, Tracks &amp; Mist</text>
+  </g>
+</svg>

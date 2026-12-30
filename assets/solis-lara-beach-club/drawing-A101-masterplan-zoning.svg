@@ -1,0 +1,186 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 840" width="1400" height="840">
+  <defs>
+    <style>
+      .bg { fill: #0d1017; }
+      .grid { stroke: #1b2232; stroke-width: 1; }
+      .border { fill: none; stroke: #334155; stroke-width: 2; }
+      .gold { stroke: #eab308; fill: none; }
+      .gold-fill { fill: #eab308; }
+      .cyan { stroke: #38bdf8; fill: none; }
+      .sand { fill: #1e2430; stroke: #475569; stroke-width: 1.4; }
+      .deck { fill: #26211b; stroke: #eab308; stroke-width: 1.8; }
+      .pod { fill: #1c2433; stroke: #94a3b8; stroke-width: 1.5; }
+      .cabana { fill: #19212c; stroke: #cbd5e1; stroke-width: 1.4; }
+      .title { font-family: "Segoe UI", Arial, sans-serif; font-size: 20px; font-weight: 800; fill: #f8fafc; letter-spacing: 1px; }
+      .sub { font-family: "Segoe UI", Arial, sans-serif; font-size: 13px; fill: #94a3b8; }
+      .lbl { font-family: "Segoe UI", Arial, sans-serif; font-size: 13px; font-weight: 700; fill: #f8fafc; }
+      .lbl-g { font-family: "Segoe UI", Arial, sans-serif; font-size: 13px; font-weight: 700; fill: #eab308; }
+      .dim { font-family: Consolas, monospace; font-size: 12px; fill: #eab308; font-weight: 700; }
+      .note { font-family: "Segoe UI", Arial, sans-serif; font-size: 11.5px; fill: #cbd5e1; }
+      .small { font-family: Consolas, monospace; font-size: 11px; fill: #94a3b8; }
+    </style>
+    <pattern id="cadGrid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" class="grid"/>
+    </pattern>
+  </defs>
+
+  <rect width="1400" height="840" class="bg"/>
+  <rect x="24" y="24" width="1352" height="792" fill="url(#cadGrid)" class="border"/>
+
+  <!-- Top Sheet Header -->
+  <rect x="24" y="24" width="1352" height="62" fill="#111622" stroke="#334155" stroke-width="1.5"/>
+  <text x="44" y="52" class="title">SHEET A-101 — SOLIS LARA FIVE-ZONE MASTERPLAN &amp; COASTAL LAW COMPLIANCE</text>
+  <text x="44" y="72" class="sub">LARA / GÜZELOBA COASTLINE, ANTALYA, TÜRKİYE • 45.0m × 50.0m (2,250 m² BASELINE | 4.5m STRUCTURAL BAY MODULE FOR 40–50m PLOTS)</text>
+  <rect x="1220" y="34" width="136" height="42" rx="4" fill="#1f1b10" stroke="#eab308" stroke-width="1.5"/>
+  <text x="1288" y="53" text-anchor="middle" class="lbl-g">SCALE 1:200</text>
+  <text x="1288" y="69" text-anchor="middle" class="small">KIYI KANUNU 3621</text>
+
+  <!-- Main Plan Area (Road Left -> Sea Right) -->
+  <!-- Road Gezi Yolu Cd. -->
+  <rect x="56" y="130" width="76" height="540" fill="#151923" stroke="#475569" stroke-width="1.5"/>
+  <text x="94" y="400" text-anchor="middle" class="lbl" transform="rotate(-90 94 400)">GEZİ YOLU CD. (COASTAL ACCESS ROAD)</text>
+
+  <!-- Sea -->
+  <rect x="1244" y="130" width="104" height="540" fill="#0c2638" stroke="#38bdf8" stroke-width="1.8"/>
+  <path d="M1244,130 Q1256,220 1242,310 T1248,490 T1244,670" class="cyan" stroke-width="2.5"/>
+  <text x="1296" y="400" text-anchor="middle" class="lbl" fill="#7dd3fc" transform="rotate(90 1296 400)">MEDITERRANEAN SEA (SHALLOW SAND)</text>
+
+  <!-- Overall 50m Depth Dimension Line (Top) -->
+  <line x1="132" y1="108" x2="1244" y2="108" class="gold" stroke-width="1.5"/>
+  <line x1="132" y1="98" x2="132" y2="124" class="gold" stroke-width="1.5"/>
+  <line x1="310" y1="102" x2="310" y2="124" class="gold" stroke-width="1"/>
+  <line x1="622" y1="102" x2="622" y2="124" class="gold" stroke-width="1"/>
+  <line x1="888" y1="102" x2="888" y2="124" class="gold" stroke-width="1"/>
+  <line x1="1132" y1="102" x2="1132" y2="124" class="gold" stroke-width="1"/>
+  <line x1="1244" y1="98" x2="1244" y2="124" class="gold" stroke-width="1.5"/>
+
+  <text x="221" y="102" text-anchor="middle" class="dim">ZONE A: 8.0m (360m²)</text>
+  <text x="466" y="102" text-anchor="middle" class="dim">ZONE B: 14.0m (630m²)</text>
+  <text x="755" y="102" text-anchor="middle" class="dim">ZONE C: 12.0m (540m²)</text>
+  <text x="1010" y="102" text-anchor="middle" class="dim">ZONE D: 11.0m (495m²)</text>
+  <text x="1188" y="102" text-anchor="middle" class="dim">ZONE E: 5.0m</text>
+
+  <!-- ZONE A: 0-8m (x:132..310) -->
+  <rect x="132" y="130" width="178" height="540" class="sand"/>
+  <!-- Curved privacy wall along road -->
+  <path d="M144,142 Q136,142 136,158 L136,348 Q136,362 152,362" fill="none" stroke="#eab308" stroke-width="4"/>
+  <path d="M144,658 Q136,658 136,642 L136,452 Q136,438 152,438" fill="none" stroke="#eab308" stroke-width="4"/>
+  <!-- 4 Modular Prefab Pods -->
+  <rect x="150" y="150" width="144" height="92" rx="4" class="pod"/>
+  <text x="222" y="190" text-anchor="middle" class="lbl">M1 HOT KITCHEN</text>
+  <text x="222" y="208" text-anchor="middle" class="small">12×3m · ESP/Water Scrubber</text>
+
+  <rect x="150" y="254" width="144" height="86" rx="4" class="pod"/>
+  <text x="222" y="292" text-anchor="middle" class="lbl">M2 COLD / FREEZER</text>
+  <text x="222" y="310" text-anchor="middle" class="small">9×3m · Cold Garbage Room</text>
+
+  <rect x="150" y="362" width="144" height="76" rx="4" fill="#231f16" stroke="#eab308" stroke-width="2" stroke-dasharray="6 3"/>
+  <text x="222" y="396" text-anchor="middle" class="lbl-g">AXIAL SEA PORTAL</text>
+  <text x="222" y="414" text-anchor="middle" class="small">4.5m Framed Entry Axis</text>
+
+  <rect x="150" y="458" width="144" height="86" rx="4" class="pod"/>
+  <text x="222" y="496" text-anchor="middle" class="lbl">M3 MEP / SHISHA</text>
+  <text x="222" y="514" text-anchor="middle" class="small">160kVA · 70Bar Mist Pump</text>
+
+  <rect x="150" y="556" width="144" height="94" rx="4" class="pod"/>
+  <text x="222" y="596" text-anchor="middle" class="lbl">M4 LUXURY WC / SHOWER</text>
+  <text x="222" y="614" text-anchor="middle" class="small">6+1 Stalls · 4 A/C Suites</text>
+
+  <!-- ZONE B: 8-22m (x:310..622) -->
+  <rect x="310" y="130" width="312" height="540" class="deck"/>
+  <!-- 8 Glulam Structural Bays (4.5m module) -->
+  <g stroke="#eab308" stroke-opacity="0.28" stroke-width="1.2" stroke-dasharray="5 5">
+    <line x1="330" y1="184" x2="602" y2="184"/>
+    <line x1="330" y1="238" x2="602" y2="238"/>
+    <line x1="330" y1="292" x2="602" y2="292"/>
+    <line x1="330" y1="346" x2="602" y2="346"/>
+    <line x1="330" y1="454" x2="602" y2="454"/>
+    <line x1="330" y1="508" x2="602" y2="508"/>
+    <line x1="330" y1="562" x2="602" y2="562"/>
+    <line x1="330" y1="616" x2="602" y2="616"/>
+  </g>
+  <!-- Zip-Track Perimeter Outline (Cyan Dashed) -->
+  <rect x="328" y="150" width="276" height="500" rx="6" fill="none" stroke="#38bdf8" stroke-width="2.5" stroke-dasharray="10 5"/>
+  <text x="466" y="172" text-anchor="middle" class="lbl-g">ZONE B — ALL-SEASON MAIN PAVILION (+450mm SCREW-PILE DECK)</text>
+  <text x="466" y="190" text-anchor="middle" class="small">8 BAYS × 4.5m GLULAM • 92 lm CONCEALED ZIP-TRACK CURTAINS • 18×IP65 IR HEATERS</text>
+
+  <!-- Dining Zones North & South -->
+  <rect x="348" y="206" width="236" height="106" rx="6" fill="#171b24" stroke="#64748b"/>
+  <text x="466" y="254" text-anchor="middle" class="lbl">NORTH DINING WING (44 SEATS)</text>
+  <text x="466" y="274" text-anchor="middle" class="small">Solid Oak Tables &amp; Woven Rope Chairs</text>
+
+  <!-- 360 Oval Island Bar + DJ -->
+  <rect x="366" y="346" width="150" height="108" rx="54" fill="#3a2c1c" stroke="#eab308" stroke-width="2.5"/>
+  <text x="441" y="395" text-anchor="middle" class="lbl-g">360° TRAVERTINE</text>
+  <text x="441" y="414" text-anchor="middle" class="lbl">ISLAND BAR (14)</text>
+
+  <rect x="530" y="362" width="54" height="76" rx="6" fill="#111827" stroke="#eab308" stroke-width="1.8"/>
+  <text x="557" y="404" text-anchor="middle" class="lbl-g">DJ</text>
+
+  <rect x="348" y="488" width="236" height="106" rx="6" fill="#171b24" stroke="#64748b"/>
+  <text x="466" y="536" text-anchor="middle" class="lbl">SOUTH DINING WING (44 SEATS)</text>
+  <text x="466" y="556" text-anchor="middle" class="small">Unobstructed Sightline Over Zone D</text>
+  <text x="466" y="634" text-anchor="middle" class="small" fill="#7dd3fc">BLUE DASHED = RETRACTABLE MARINE CRYSTAL PVC ZIP-TRACK ENCLOSURE (WINTER)</text>
+
+  <!-- ZONE C: 22-34m (x:622..888) -->
+  <rect x="622" y="130" width="266" height="540" class="sand"/>
+  <!-- 4 Top VIP Cabanas -->
+  <g class="cabana">
+    <rect x="642" y="148" width="52" height="74" rx="4"/>
+    <rect x="702" y="148" width="52" height="74" rx="4"/>
+    <rect x="762" y="148" width="52" height="74" rx="4"/>
+    <rect x="822" y="148" width="52" height="74" rx="4"/>
+  </g>
+  <text x="758" y="190" text-anchor="middle" class="lbl">VIP CABANAS 1–4 (3.5×3.5m)</text>
+
+  <!-- Sunken Fire-Bowl Lounge -->
+  <rect x="652" y="294" width="206" height="212" rx="12" fill="#231c15" stroke="#eab308" stroke-width="2"/>
+  <circle cx="718" cy="400" r="18" fill="#7c2d12" stroke="#f97316" stroke-width="2.5"/>
+  <circle cx="792" cy="400" r="18" fill="#7c2d12" stroke="#f97316" stroke-width="2.5"/>
+  <text x="755" y="344" text-anchor="middle" class="lbl-g">SUNKEN FIRE LOUNGE</text>
+  <text x="755" y="364" text-anchor="middle" class="small">24–30 Pax • Bio-Ethanol Bowls</text>
+  <text x="755" y="468" text-anchor="middle" class="small">18:00–01:00 Sunset Cocktail Hub</text>
+
+  <!-- 4 Bottom VIP Cabanas -->
+  <g class="cabana">
+    <rect x="642" y="578" width="52" height="74" rx="4"/>
+    <rect x="702" y="578" width="52" height="74" rx="4"/>
+    <rect x="762" y="578" width="52" height="74" rx="4"/>
+    <rect x="822" y="578" width="52" height="74" rx="4"/>
+  </g>
+  <text x="758" y="620" text-anchor="middle" class="lbl">VIP CABANAS 5–8 (WINTER CONV.)</text>
+
+  <!-- ZONE D: 34-45m (x:888..1132) -->
+  <rect x="888" y="130" width="244" height="540" class="sand"/>
+  <!-- Twin Flush Boardwalks -->
+  <rect x="888" y="294" width="244" height="22" fill="#3a2c1c" stroke="#eab308" stroke-width="1.2"/>
+  <rect x="888" y="484" width="244" height="22" fill="#3a2c1c" stroke="#eab308" stroke-width="1.2"/>
+  <text x="1010" y="309" text-anchor="middle" class="small" fill="#fef08a">1.8m FLUSH WOOD BOARDWALK (NORTH)</text>
+  <text x="1010" y="499" text-anchor="middle" class="small" fill="#fef08a">1.8m FLUSH WOOD BOARDWALK (SOUTH)</text>
+
+  <!-- Umbrella/Sunbed Circles (3 rows) -->
+  <g fill="#1e293b" stroke="#cbd5e1" stroke-width="1.5">
+    <circle cx="928" cy="212" r="22"/><circle cx="984" cy="212" r="22"/><circle cx="1040" cy="212" r="22"/><circle cx="1096" cy="212" r="22"/>
+    <circle cx="928" cy="400" r="22"/><circle cx="984" cy="400" r="22"/><circle cx="1040" cy="400" r="22"/><circle cx="1096" cy="400" r="22"/>
+    <circle cx="928" cy="588" r="22"/><circle cx="984" cy="588" r="22"/><circle cx="1040" cy="588" r="22"/><circle cx="1096" cy="588" r="22"/>
+  </g>
+  <rect x="920" y="378" width="180" height="44" rx="6" fill="#0d1017" stroke="#eab308" stroke-width="1.5"/>
+  <text x="1010" y="397" text-anchor="middle" class="lbl-g">76 TEAK SUNBEDS</text>
+  <text x="1010" y="413" text-anchor="middle" class="small">38 Fringed Parasols • 2.4m Aisles</text>
+
+  <!-- ZONE E: 45-50m (x:1132..1244) -->
+  <rect x="1132" y="130" width="112" height="540" fill="#18222c" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <!-- Sculptural Timber Arch -->
+  <path d="M1162,366 Q1218,400 1162,434" fill="none" stroke="#eab308" stroke-width="6" stroke-linecap="round"/>
+  <text x="1188" y="346" text-anchor="middle" class="lbl-g">COASTAL</text>
+  <text x="1188" y="458" text-anchor="middle" class="lbl-g">PHOTO ARCH</text>
+  <text x="1188" y="210" text-anchor="middle" class="lbl" transform="rotate(-90 1188 210)">OPEN PUBLIC SHORE</text>
+  <text x="1188" y="575" text-anchor="middle" class="small" transform="rotate(-90 1188 575)">17:30: 14 SUNSET TABLES</text>
+
+  <!-- Bottom Legend & Title Block -->
+  <rect x="56" y="692" width="1292" height="106" rx="6" fill="#111622" stroke="#334155" stroke-width="1.5"/>
+  <text x="76" y="720" class="lbl-g">ARCHITECTURAL COMPLIANCE &amp; SCALING NOTES (LAIARC STUDIO):</text>
+  <text x="76" y="744" class="note">1. TURKISH COASTAL LAW NO. 3621 (KIYI KANUNU): 100% concrete-free galvanized helical screw piles (Ø89mm); bolted demountable GL24h glulam; Zone E open public shore.</text>
+  <text x="76" y="766" class="note">2. MODULAR 4.5m GRID FLEXIBILITY: Scales seamlessly across 40m frontage (7 bays / 6 cabanas / 64 sunbeds), 45m baseline (8 bays / 8 / 76), or 50m (9 bays / 10 / 88).</text>
+  <text x="76" y="788" class="note">3. SEPARATED SERVICE CIRCULATION: East-side BOH delivery &amp; refrigerated garbage route completely isolated from guest axial entry and beachfront boardwalks.</text>
+</svg>
