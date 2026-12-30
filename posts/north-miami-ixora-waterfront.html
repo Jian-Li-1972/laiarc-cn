@@ -1,0 +1,629 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="dark" />
+  <title>2055 Ixora Rd, North Miami — Modern Waterfront Concrete Residence (3D Visualization) | LAIARC</title>
+  <meta name="description" content="Photorealistic Blue Hour Dusk & Daylight exterior and interior 3D architectural visualizations for 2055 Ixora Rd, a three-story board-formed cast-in-place concrete & tropical hardwood waterfront residence in Keystone Point, North Miami, Florida." />
+  <style>
+    :root {
+      --bg-dark: #0a0b0e;
+      --surface: #11141c;
+      --card-bg: #14171f;
+      --card-border: #222634;
+      --accent-gold: #eab308;
+      --accent-gold-dim: rgba(234, 179, 8, 0.14);
+      --text-main: #f8fafc;
+      --text-sub: #94a3b8;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background-color: var(--bg-dark);
+      color: var(--text-main);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", "Microsoft YaHei", sans-serif;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .i18n-zh { display: none !important; }
+    body.lang-zh .i18n-en { display: none !important; }
+    body.lang-zh .i18n-zh { display: inline !important; }
+    body.lang-zh .block-zh { display: block !important; }
+    .block-zh { display: none !important; }
+    body.lang-zh .block-en { display: none !important; }
+
+    body.embed-mode header,
+    body.embed-mode .back-row,
+    body.embed-mode footer { display: none !important; }
+
+    header {
+      background: #000000;
+      padding: 16px 32px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #1f2430;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    .logo {
+      font-size: 20px;
+      font-weight: 800;
+      letter-spacing: 2px;
+      color: #fff;
+      text-decoration: none;
+    }
+    nav {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+    nav a {
+      color: var(--text-sub);
+      text-decoration: none;
+      font-size: 14px;
+      transition: color 0.2s;
+    }
+    nav a:hover { color: #fff; }
+    .shop-nav-btn {
+      color: var(--accent-gold) !important;
+      font-weight: 700;
+      border: 1px solid rgba(234, 179, 8, 0.45);
+      padding: 5px 12px;
+      border-radius: 6px;
+      font-size: 13px;
+    }
+    .shop-nav-btn:hover { background: var(--accent-gold); color: #000 !important; }
+
+    .page-wrap {
+      max-width: 1360px;
+      margin: 0 auto;
+      padding: 24px 20px 72px;
+    }
+    .back-row {
+      margin-bottom: 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .back-btn {
+      color: var(--accent-gold);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 600;
+    }
+    .back-btn:hover { text-decoration: underline; }
+
+    .seg-group {
+      display: inline-flex;
+      border: 1px solid var(--card-border);
+      border-radius: 8px;
+      overflow: hidden;
+      background: var(--card-bg);
+    }
+    .seg-btn {
+      border: none;
+      background: transparent;
+      color: var(--text-sub);
+      padding: 7px 14px;
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .seg-btn + .seg-btn { border-left: 1px solid var(--card-border); }
+    .seg-btn.active { background: var(--accent-gold); color: #0a0b0e; }
+
+    .hero-head {
+      padding-bottom: 22px;
+      border-bottom: 1px solid var(--card-border);
+      margin-bottom: 28px;
+    }
+    .eyebrow {
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--accent-gold);
+      margin-bottom: 8px;
+    }
+    h1 {
+      font-size: clamp(24px, 3.2vw, 38px);
+      font-weight: 800;
+      color: #fff;
+      line-height: 1.22;
+      margin-bottom: 10px;
+    }
+    .lead {
+      font-size: 15px;
+      color: var(--text-sub);
+      max-width: 960px;
+    }
+
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 12px;
+      margin-top: 20px;
+    }
+    @media (max-width: 820px) {
+      .kpi-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    .kpi-card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 12px;
+      padding: 14px 16px;
+    }
+    .kpi-label { font-size: 12px; color: var(--text-sub); }
+    .kpi-val { font-size: 16px; font-weight: 800; color: #fff; margin-top: 4px; }
+    .kpi-sub { font-size: 12px; color: var(--accent-gold); margin-top: 2px; }
+
+    section.sec { margin-top: 42px; }
+    .sec-title {
+      font-size: clamp(19px, 2.2vw, 24px);
+      font-weight: 800;
+      color: #fff;
+      margin-bottom: 6px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .sec-num {
+      color: var(--accent-gold);
+      font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+      font-size: 15px;
+    }
+    .sec-desc {
+      color: var(--text-sub);
+      font-size: 14px;
+      margin-bottom: 18px;
+      max-width: 960px;
+    }
+
+    .hero-feature {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 16px;
+      overflow: hidden;
+      margin-bottom: 18px;
+    }
+    .hero-feature img { width: 100%; height: auto; display: block; }
+    .fig-cap {
+      padding: 12px 18px;
+      background: var(--surface);
+      border-top: 1px solid var(--card-border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      font-size: 13px;
+      color: #cbd5e1;
+    }
+    .fig-cap a {
+      color: var(--accent-gold);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 12.5px;
+    }
+    .fig-cap a:hover { text-decoration: underline; }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+      margin-bottom: 18px;
+    }
+    @media (max-width: 860px) {
+      .grid-2 { grid-template-columns: 1fr; }
+    }
+    .media-card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 14px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+    .media-card img { width: 100%; height: auto; display: block; }
+    .media-card .fig-cap { flex: 1; align-items: flex-end; }
+
+    .table-wrap {
+      overflow-x: auto;
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 14px;
+    }
+    table { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+    th, td {
+      padding: 13px 16px;
+      text-align: left;
+      border-bottom: 1px solid var(--card-border);
+      vertical-align: top;
+    }
+    th {
+      background: var(--surface);
+      color: var(--accent-gold);
+      font-weight: 700;
+      font-size: 12.5px;
+      letter-spacing: 0.4px;
+    }
+    tr:last-child td { border-bottom: none; }
+    td strong { color: #fff; }
+
+    .sol-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+    }
+    @media (max-width: 960px) {
+      .sol-grid { grid-template-columns: 1fr; }
+    }
+    .sol-card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 14px;
+      padding: 18px 20px;
+    }
+    .sol-card h3 { font-size: 15px; color: var(--accent-gold); margin-bottom: 8px; }
+    .sol-card p { font-size: 13.5px; color: var(--text-sub); }
+
+    .cta-box {
+      margin-top: 48px;
+      background: linear-gradient(135deg, #14171f 0%, #1b202d 100%);
+      border: 1px solid var(--card-border);
+      border-radius: 16px;
+      padding: 26px 28px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+    }
+    .cta-box h3 { font-size: 18px; color: #fff; margin-bottom: 4px; }
+    .cta-box p { font-size: 13.5px; color: var(--text-sub); }
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--accent-gold);
+      color: #0a0b0e;
+      font-weight: 700;
+      font-size: 14px;
+      padding: 11px 18px;
+      border-radius: 8px;
+      text-decoration: none;
+    }
+    .btn-primary:hover { filter: brightness(1.08); }
+
+    footer {
+      border-top: 1px solid #1f2430;
+      padding: 28px 20px;
+      text-align: center;
+      color: var(--text-sub);
+      font-size: 13px;
+    }
+    footer a { color: var(--accent-gold); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <header>
+    <a class="logo" href="../">LAIARC</a>
+    <nav>
+      <a href="https://www.laiarc.com/">Main Site (EN)</a>
+      <a href="../projects/?lang=en">Projects</a>
+      <a href="../#blog">Blog</a>
+      <a class="shop-nav-btn" href="mailto:contact@laiarc.com?subject=North%20Miami%20Waterfront%20Visualization%20Inquiry">Contact Studio</a>
+    </nav>
+  </header>
+
+  <main class="page-wrap">
+    <div class="back-row">
+      <a class="back-btn" href="../projects/?lang=en">
+        <span class="i18n-en">← Back to All LAIARC Projects</span>
+        <span class="i18n-zh">← 返回全部 LAIARC 項目專欄</span>
+      </a>
+      <div class="seg-group" role="group" aria-label="Language Switch">
+        <button type="button" id="lang-en" class="seg-btn active" onclick="setLang('en')">EN</button>
+        <button type="button" id="lang-zh" class="seg-btn" onclick="setLang('zh')">中文</button>
+      </div>
+    </div>
+
+    <div class="hero-head">
+      <div class="eyebrow">
+        <span class="i18n-en">WATERFRONT ARCHITECTURAL VISUALIZATION • KEYSTONE POINT, NORTH MIAMI, FL • 2026</span>
+        <span class="i18n-zh">海濱豪宅建築與室內寫實視覺化 • 美國佛羅里達州北邁阿密 • 2026</span>
+      </div>
+      <h1>
+        <span class="i18n-en">2055 Ixora Rd — Modern Board-Formed Concrete Waterfront Residence</span>
+        <span class="i18n-zh">北邁阿密 2055 Ixora Rd — 清水混凝土熱帶海濱豪宅視覺化</span>
+      </h1>
+      <p class="lead">
+        <span class="i18n-en">Photorealistic Blue Hour (Dusk) and Daylight exterior &amp; interior architectural visualizations developed strictly from architectural CAD drawings (site plan, Level 01 floor plan, and four-sided elevations) for a three-story luxury canal-front home in Keystone Point, North Miami, Florida. Showcases rough vertical board-formed cast-in-place concrete, rich tropical hardwood cladding &amp; vertical louvers, multi-zone waterfalls and pools, a full-width private wood dock, and authentic South Florida neighborhood context.</span>
+        <span class="i18n-zh">嚴格依據美國佛羅里達州北邁阿密 Keystone Point 基地之總平面圖、一層平面圖與東南西北四向立面圖打造的 3D 建築與室內寫實效果圖（完整涵蓋黃昏藍調 Dusk 與日間雙時段版本）。精準還原現澆粗糙垂直木紋模板清水混凝土、熱帶硬木飾面與側立面垂直建築格柵、多處瀑布水幕與泳池水景、全寬私人遊艇木碼頭，以及逼真的北邁阿密運河社區環境拼貼。</span>
+      </p>
+
+      <div class="kpi-grid">
+        <div class="kpi-card">
+          <div class="kpi-label"><span class="i18n-en">Level 01 Footprint</span><span class="i18n-zh">一層面積配置</span></div>
+          <div class="kpi-val">2,549 A/C SF</div>
+          <div class="kpi-sub">+ 421 Non-A/C · NGVD +9.0'</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label"><span class="i18n-en">Waterfront &amp; Pools</span><span class="i18n-zh">運河水景與泳池</span></div>
+          <div class="kpi-val">30'×15' Pool + 7'×13' Spa</div>
+          <div class="kpi-sub">33' Rear Setback · Wood Dock</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label"><span class="i18n-en">Primary Living Axis</span><span class="i18n-zh">核心開放空間軸線</span></div>
+          <div class="kpi-val">58'×21' Florida Room</div>
+          <div class="kpi-sub">14'×20' Foyer + Triple Atrium</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label"><span class="i18n-en">Visualization Package</span><span class="i18n-zh">視覺化交付成果</span></div>
+          <div class="kpi-val">4 Dusk + 4 Daylight</div>
+          <div class="kpi-sub">2 Exterior + 2 Interior Angles</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- SECTION 01: BLUE HOUR / DUSK HERO VISUALIZATIONS -->
+    <section class="sec">
+      <h2 class="sec-title">
+        <span class="sec-num">01</span>
+        <span class="i18n-en">Blue Hour / Dusk Hero Visualizations (2 Exterior + 2 Interior)</span>
+        <span class="i18n-zh">黃昏藍調（Blue Hour / Dusk）核心寫實效果圖（2 室外 + 2 室內）</span>
+      </h2>
+      <p class="sec-desc">
+        <span class="i18n-en">Atmospheric Miami twilight lighting balancing deep cobalt-indigo coastal skies against warm 2700K architectural illumination—grazing the rough vertical board-formed concrete walls, illuminating cascading waterfalls and underwater turquoise pools, and revealing the triple-height floating staircase atrium and East vertical louver facade.</span>
+        <span class="i18n-zh">以邁阿密深鈷藍暮光天色碰撞 2700K 溫潤建築洗牆光，立體勾勒粗獷垂直模板清水模凹凸肌理、前院與室內瀑布水幕、發光藍綠泳池與溢流 Spa 瀑布、以及東南側向透視下清晰可見的東立面垂直建築格柵。</span>
+      </p>
+
+      <figure class="hero-feature">
+        <a href="../assets/north-miami-ixora-waterfront/exterior-south-east-dusk.jpg" target="_blank" rel="noopener noreferrer">
+          <img src="../assets/north-miami-ixora-waterfront/exterior-south-east-dusk.jpg" alt="South-East 3/4 Dusk street view of 2055 Ixora Rd showing front facade and East vertical louvers" />
+        </a>
+        <figcaption class="fig-cap">
+          <span>
+            <strong class="i18n-en">Exterior 01 (Dusk) — South-East 3/4 Street View &amp; East Vertical Louvers:</strong>
+            <strong class="i18n-zh">室外效果圖 01（黃昏藍調）— 南向正立面東南 30° 側向透視與東立面格柵：</strong>
+            <span class="i18n-en">30° oblique perspective from Ixora Rd capturing all 3 front concrete bays, LED-lit floating entry slabs over a turquoise reflecting pool, illuminated concrete waterfall wall, horizontal tropical wood double garage door with concrete-strip &amp; grass driveway, and the receding East elevation's L2 continuous dark louvers (with centered square window) and L3 tropical hardwood vertical-slat panel.</span>
+            <span class="i18n-zh">自 Ixora Rd 東南側 30° 取景，完整展現三跨正立面結構、前院線性發光懸浮踏步、清水模瀑布水幕與鏡面水池、條狀白色植草車道與熱帶木雙車庫門，右側精準露出東立面 2F 連續深色垂直建築格柵（含居中方窗）與 3F 大面熱帶木垂直格柵。</span>
+          </span>
+          <a href="../assets/north-miami-ixora-waterfront/exterior-south-east-dusk.jpg" target="_blank" rel="noopener noreferrer">Full Resolution ↗</a>
+        </figcaption>
+      </figure>
+
+      <figure class="hero-feature">
+        <a href="../assets/north-miami-ixora-waterfront/exterior-north-waterfront-dusk.jpg" target="_blank" rel="noopener noreferrer">
+          <img src="../assets/north-miami-ixora-waterfront/exterior-north-waterfront-dusk.jpg" alt="North Rear Canal Waterfront Dusk view with wood dock, pool, overflowing waterfall spa and Keystone Point neighbors" loading="lazy" />
+        </a>
+        <figcaption class="fig-cap">
+          <span>
+            <strong class="i18n-en">Exterior 02 (Dusk) — North Canal Waterfront, Wood Dock &amp; Waterfall Spa:</strong>
+            <strong class="i18n-zh">室外效果圖 02（黃昏藍調）— 北向運河碼頭後立面、發光泳池與溢流 Spa 瀑布：</strong>
+            <span class="i18n-en">Canal-level perspective showcasing the 3-bay rear facade, open-air 3rd-floor wood-soffit rooftop terrace, triple-height glass staircase atrium, luminous turquoise 30'×15' pool and overflowing 7'×13' waterfall spa with fountain arcs, warm bollard-lit tropical hardwood dock, moored boat, and neighboring Keystone Point waterfront homes.</span>
+            <span class="i18n-zh">由北邁阿密深水運河低視角仰望三跨後立面、頂層熱帶木天花露台與三層挑空懸浮梯中庭；前景呈現發光藍綠 30'×15' 泳池、抬高式 7'×13' 溢流 Spa 瀑布與噴泉水弧、立柱暖光熱帶木碼頭及 Keystone Point 紅瓦運河鄰宅。</span>
+          </span>
+          <a href="../assets/north-miami-ixora-waterfront/exterior-north-waterfront-dusk.jpg" target="_blank" rel="noopener noreferrer">Full Resolution ↗</a>
+        </figcaption>
+      </figure>
+
+      <div class="grid-2">
+        <figure class="media-card">
+          <a href="../assets/north-miami-ixora-waterfront/interior-florida-room-dusk.jpg" target="_blank" rel="noopener noreferrer">
+            <img src="../assets/north-miami-ixora-waterfront/interior-florida-room-dusk.jpg" alt="Open-concept Florida Room at Dusk looking toward kitchen, floating staircase, backlit wine cellar and canal" loading="lazy" />
+          </a>
+          <figcaption class="fig-cap">
+            <span>
+              <strong class="i18n-en">Interior 01 (Dusk) — 58'×21' Florida Room, Kitchen &amp; Wine Cellar:</strong>
+              <strong class="i18n-zh">室內效果圖 01（黃昏藍調）— 58'×21' 開放佛羅里達廳、酒窖與運河視野：</strong>
+              <span class="i18n-en">Monolithic limestone waterfall island, recessed tropical wood ceiling coffers with 2700K cove lights, wide-open glass sliders to the 10'×14' covered BBQ, illuminated spa &amp; pool, floating teak staircase, and backlit glass wine cellar &amp; bar.</span>
+              <span class="i18n-zh">西牆極簡廚具與石材瀑布中島、混凝土樑框嵌熱帶木天花與 2700K 線性燈槽，大面推拉門全開銜接戶外 10'×14' BBQ、發光溢流 Spa 與運河暮色，右側配背光恆溫玻璃酒窖與吧台。</span>
+            </span>
+            <a href="../assets/north-miami-ixora-waterfront/interior-florida-room-dusk.jpg" target="_blank" rel="noopener noreferrer">Zoom ↗</a>
+          </figcaption>
+        </figure>
+
+        <figure class="media-card">
+          <a href="../assets/north-miami-ixora-waterfront/interior-foyer-atrium-dusk.jpg" target="_blank" rel="noopener noreferrer">
+            <img src="../assets/north-miami-ixora-waterfront/interior-foyer-atrium-dusk.jpg" alt="Grand Entry Foyer and triple-height floating staircase atrium at Dusk with concrete waterfall wall" loading="lazy" />
+          </a>
+          <figcaption class="fig-cap">
+            <span>
+              <strong class="i18n-en">Interior 02 (Dusk) — 14'×20' Entry Foyer, Waterfall Wall &amp; Triple Atrium:</strong>
+              <strong class="i18n-zh">室內效果圖 02（黃昏藍調）— 14'×20' 入口玄關瀑布牆與三層挑高中庭：</strong>
+              <span class="i18n-en">Direct north axis past the horizontal-slatted teak pivot door featuring the recessed board-formed concrete waterfall curtain washed with warm top-grazing LED light, switchback floating teak stair with under-tread LEDs, glass wine cellar, and full-height canal sightline.</span>
+              <span class="i18n-zh">自水平熱帶木旋轉大門向北直望運河中軸：左側粗獷清水模水幕瀑布牆配頂部洗牆暖燈直瀉黑卵石池，中央為帶踏步底燈的三層挑高懸浮實木梯與通高玻璃帷幕，右側無縫銜接酒窖與吧台。</span>
+            </span>
+            <a href="../assets/north-miami-ixora-waterfront/interior-foyer-atrium-dusk.jpg" target="_blank" rel="noopener noreferrer">Zoom ↗</a>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- SECTION 02: DAYLIGHT COUNTERPARTS & SUNLIGHT MATERIAL STUDY -->
+    <section class="sec">
+      <h2 class="sec-title">
+        <span class="sec-num">02</span>
+        <span class="i18n-en">South Florida Daylight Counterparts — Material &amp; Neighborhood Context Study</span>
+        <span class="i18n-zh">南佛羅里達日間對照系列 — 陽光材質肌理與社區環境拼貼研究</span>
+      </h2>
+      <p class="sec-desc">
+        <span class="i18n-en">All four camera views rendered under crisp South Florida afternoon sunlight to validate facade proportions, board-formed wood-grain concrete texture, natural teak tones, clear glass reflections, and seamless Keystone Point streetscape &amp; canal integration.</span>
+        <span class="i18n-zh">同組四視角在佛羅里達明亮午後日光下的對照版本，用於檢驗立面比例、粗糙垂直木紋模板清水模肌理、天然熱帶木色澤、清玻璃環境反光及社區街景融合精度。</span>
+      </p>
+
+      <div class="grid-2">
+        <figure class="media-card">
+          <a href="../assets/north-miami-ixora-waterfront/exterior-south-front-daylight.jpg" target="_blank" rel="noopener noreferrer">
+            <img src="../assets/north-miami-ixora-waterfront/exterior-south-front-daylight.jpg" alt="Daylight Front South elevation street view of 2055 Ixora Rd" loading="lazy" />
+          </a>
+          <figcaption class="fig-cap">
+            <span><strong class="i18n-en">Exterior 01 (Daylight):</strong><strong class="i18n-zh">室外 01（日間）：</strong> <span class="i18n-en">South Front Street View — Ixora Rd, Keystone Point</span><span class="i18n-zh">南向 Ixora Rd 街道正立面與前院瀑布水池</span></span>
+            <a href="../assets/north-miami-ixora-waterfront/exterior-south-front-daylight.jpg" target="_blank" rel="noopener noreferrer">Zoom ↗</a>
+          </figcaption>
+        </figure>
+
+        <figure class="media-card">
+          <a href="../assets/north-miami-ixora-waterfront/exterior-north-waterfront-daylight.jpg" target="_blank" rel="noopener noreferrer">
+            <img src="../assets/north-miami-ixora-waterfront/exterior-north-waterfront-daylight.jpg" alt="Daylight Rear North waterfront canal view of 2055 Ixora Rd" loading="lazy" />
+          </a>
+          <figcaption class="fig-cap">
+            <span><strong class="i18n-en">Exterior 02 (Daylight):</strong><strong class="i18n-zh">室外 02（日間）：</strong> <span class="i18n-en">North Canal Waterfront, Wood Dock &amp; Pool Deck</span><span class="i18n-zh">北向運河碼頭、30'×15' 泳池與溢流 Spa 瀑布</span></span>
+            <a href="../assets/north-miami-ixora-waterfront/exterior-north-waterfront-daylight.jpg" target="_blank" rel="noopener noreferrer">Zoom ↗</a>
+          </figcaption>
+        </figure>
+
+        <figure class="media-card">
+          <a href="../assets/north-miami-ixora-waterfront/interior-florida-room-daylight.jpg" target="_blank" rel="noopener noreferrer">
+            <img src="../assets/north-miami-ixora-waterfront/interior-florida-room-daylight.jpg" alt="Daylight open-concept Florida Room and kitchen overlooking pool and canal" loading="lazy" />
+          </a>
+          <figcaption class="fig-cap">
+            <span><strong class="i18n-en">Interior 01 (Daylight):</strong><strong class="i18n-zh">室內 01（日間）：</strong> <span class="i18n-en">Sunlit 58'×21' Florida Room, Kitchen &amp; BBQ Terrace</span><span class="i18n-zh">日光開放佛羅里達廳、極簡廚房與運河水景</span></span>
+            <a href="../assets/north-miami-ixora-waterfront/interior-florida-room-daylight.jpg" target="_blank" rel="noopener noreferrer">Zoom ↗</a>
+          </figcaption>
+        </figure>
+
+        <figure class="media-card">
+          <a href="../assets/north-miami-ixora-waterfront/interior-foyer-atrium-daylight.jpg" target="_blank" rel="noopener noreferrer">
+            <img src="../assets/north-miami-ixora-waterfront/interior-foyer-atrium-daylight.jpg" alt="Daylight Grand Entry Foyer and triple-height floating staircase atrium" loading="lazy" />
+          </a>
+          <figcaption class="fig-cap">
+            <span><strong class="i18n-en">Interior 02 (Daylight):</strong><strong class="i18n-zh">室內 02（日間）：</strong> <span class="i18n-en">Grand Entry Foyer, Waterfall Curtain &amp; Glass Atrium</span><span class="i18n-zh">日光玄關清水模瀑布牆與三層挑高玻璃中庭</span></span>
+            <a href="../assets/north-miami-ixora-waterfront/interior-foyer-atrium-daylight.jpg" target="_blank" rel="noopener noreferrer">Zoom ↗</a>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- SECTION 03: SIX ARCHITECTURAL & VISUALIZATION HIGHLIGHTS -->
+    <section class="sec">
+      <h2 class="sec-title">
+        <span class="sec-num">03</span>
+        <span class="i18n-en">Six Architectural Fidelity &amp; Visualization Execution Highlights</span>
+        <span class="i18n-zh">六大建築圖說還原與寫實視覺化核心亮點</span>
+      </h2>
+      <div class="sol-grid">
+        <div class="sol-card">
+          <h3><span class="i18n-en">1. Rough Board-Formed Cast-in-Place Concrete</span><span class="i18n-zh">1. 現澆粗糙垂直木紋模板清水混凝土</span></h3>
+          <p><span class="i18n-en">Every structural beam, column, and solid shear wall features high-relief vertical wood-grain formwork texture—accentuated by raking Florida sunlight by day and warm architectural grazing LEDs at dusk.</span><span class="i18n-zh">全棟結構樑柱與實牆精細表現垂直木紋模板現澆清水模凹凸肌理，日間藉斜射陽光、黃昏藉建築洗牆燈呈現濃厚雕塑質感。</span></p>
+        </div>
+        <div class="sol-card">
+          <h3><span class="i18n-en">2. East &amp; West Privacy Louver Facades</span><span class="i18n-zh">2. 東、西側立面垂直建築格柵與熱帶木</span></h3>
+          <p><span class="i18n-en">Respecting the tight 7.5' side setbacks of Keystone Point, the East and West elevations wrap Levels 2–3 in continuous architectural vertical louvers plus a warm tropical wood feature panel on the 3rd-floor East facade.</span><span class="i18n-zh">針對 7.5' 緊湊側向退縮距離，東西立面二、三層包覆連續垂直建築格柵確保鄰里隱私，並於東立面三層中央嵌入大面熱帶木垂直格柵。</span></p>
+        </div>
+        <div class="sol-card">
+          <h3><span class="i18n-en">3. Multi-Zone Waterfalls, Spa &amp; Pools</span><span class="i18n-zh">3. 四重互動水景：瀑布、噴泉、Spa 與泳池</span></h3>
+          <p><span class="i18n-en">Four coordinated water elements tie street to canal: front entry reflecting pool with concrete waterfall wall, indoor foyer water-curtain slot, raised overflowing 7'×13' Spa with fountain arcs, and 30'×15' canal-front pool.</span><span class="i18n-zh">貫穿南北基地的四重水景系統：前院鏡面水池與瀑布牆、玄關室內清水模水幕、抬高式 7'×13' 溢流噴泉 Spa 與 30'×15' 臨水泳池。</span></p>
+        </div>
+        <div class="sol-card">
+          <h3><span class="i18n-en">4. Authentic Keystone Point Canal Collage</span><span class="i18n-zh">4. Keystone Point 實地運河社區環境融合</span></h3>
+          <p><span class="i18n-en">Contextually grounded in North Miami (FL 33181) with deep-water canal reflections, private hardwood boat dock, neighboring 1950s terracotta-roof stucco &amp; modern waterfront estates, clusia hedges, and royal palms.</span><span class="i18n-zh">精準還原北邁阿密 Keystone Point 運河社區脈絡：深水運河、私人熱帶硬木碼頭、鄰近經典紅瓦灰泥與現代鄰宅、密植綠籬與皇家棕櫚。</span></p>
+        </div>
+        <div class="sol-card">
+          <h3><span class="i18n-en">5. Seamless 58'×21' Indoor–Outdoor Hub</span><span class="i18n-zh">5. 58'×21' 佛羅里達廳無界室內外生活</span></h3>
+          <p><span class="i18n-en">Full-width pocket sliders dissolve the boundary between the minimalist kitchen/island, oatmeal bouclé lounge, backlit glass wine cellar &amp; bar, covered 10'×14' BBQ summer kitchen, and slatted pergola pool deck.</span><span class="i18n-zh">通寬口袋式推拉玻璃門將極簡中島廚房、休憩廳、恆溫玻璃酒窖吧台與戶外 10'×14' 有頂棚 BBQ、木格柵花架及泳池甲板融為一體。</span></p>
+        </div>
+        <div class="sol-card">
+          <h3><span class="i18n-en">6. Cross-Angle Spatial &amp; Material Continuity</span><span class="i18n-zh">6. 跨視角單一 3D 模型級高度一致性</span></h3>
+          <p><span class="i18n-en">All 8 renders lock identical bay divisions, slim dark charcoal mullions, cantilevered switchback teak staircase geometry, backlit wine cellar, concrete tones, and neighboring rooftops across every angle and lighting mood.</span><span class="i18n-zh">全套 8 張效果圖在三跨立面分割、深炭灰極窄窗框、懸浮實木折梯、背光酒窖、混凝土色階與鄰宅天際線上均保持極高跨視角一致度。</span></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 04: ARCHITECTURAL & VISUALIZATION SPECIFICATION TABLE -->
+    <section class="sec">
+      <h2 class="sec-title">
+        <span class="sec-num">04</span>
+        <span class="i18n-en">Architectural &amp; Visualization Technical Specification (2055 Ixora Rd)</span>
+        <span class="i18n-zh">建築圖說對應與視覺化材質技術表（2055 Ixora Rd）</span>
+      </h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th><span class="i18n-en">Component</span><span class="i18n-zh">項目分部</span></th>
+              <th><span class="i18n-en">Drawing Basis (DEC / 02 / 2025)</span><span class="i18n-zh">圖說與基地依據</span></th>
+              <th><span class="i18n-en">Material &amp; Visualization Execution</span><span class="i18n-zh">材質與燈光後製標準</span></th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Site &amp; Setbacks</strong></td>
+              <td>2055 Ixora Rd, North Miami, FL 33181 · 25' Front / 33' Rear / 7.5' Sides · NGVD +9.0'</td>
+              <td>White concrete strip pavers w/ manicured green grass joints (2-car driveway), stepping-stone entry bridge, clusia privacy hedges, royal palms &amp; full-width ipe boat dock</td>
+            </tr>
+            <tr>
+              <td><strong>Primary Structure &amp; Concrete</strong></td>
+              <td>3-Story, 3-Bay Modern Box Composition (North, South, East &amp; West Elevations)</td>
+              <td>Cast-in-place exposed architectural concrete with rough vertical wood-grain board-formed texture; razor-sharp 24mm tilt-shift verticals</td>
+            </tr>
+            <tr>
+              <td><strong>Tropical Wood &amp; Louvers</strong></td>
+              <td>South Entry Pivot &amp; Garage Doors · Level 3 Loggia Soffit · East &amp; West Side Louvers</td>
+              <td>Warm teak/ipe horizontal slatted garage &amp; pivot entry doors, warm recessed interior wood-slat ceilings, dark-bronze continuous vertical louvers &amp; L3 East wood-slat panel</td>
+            </tr>
+            <tr>
+              <td><strong>Water Features &amp; Pool</strong></td>
+              <td>Front Reflecting Pool &amp; Waterfall · Foyer Waterfall Wall · 7'×13' Spa · 30'×15' Pool</td>
+              <td>Cascading textured concrete water curtains, overflowing infinity-edge spa with fountain arcs, crystal turquoise underwater LED pool lighting &amp; canal reflections</td>
+            </tr>
+            <tr>
+              <td><strong>Interiors &amp; Lighting</strong></td>
+              <td>Florida Room (58'×21'), Foyer (14'×20'), Triple Atrium, Wine Cellar, Bar, BBQ (10'×14')</td>
+              <td>Honed limestone slabs &amp; waterfall kitchen island, cantilevered teak/steel switchback stair w/ under-tread LEDs, 2700K ceiling coves &amp; amber backlit wine cellar</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="cta-box">
+      <div>
+        <h3>
+          <span class="i18n-en">Need photorealistic architectural visualizations for a luxury coastal residence?</span>
+          <span class="i18n-zh">需要高品質海濱住宅、現代別墅或商業空間 3D 寫實效果圖？</span>
+        </h3>
+        <p>
+          <span class="i18n-en">LAIARC Studio delivers CAD-faithful 3D modeling, Daylight &amp; Blue Hour Dusk rendering, site-accurate neighborhood collage integration, and iterative Photoshop post-production.</span>
+          <span class="i18n-zh">LAIARC 工作室承接依據平面／立面／總圖建模、日間與黃昏藍調雙時段渲染、社區實景精準拼貼與多輪 Photoshop 精修交付。</span>
+        </p>
+      </div>
+      <a class="btn-primary" href="mailto:contact@laiarc.com?subject=Project%20Inquiry%3A%20North%20Miami%20Waterfront%20Visualization">
+        <span class="i18n-en">Inquire With LAIARC Studio →</span>
+        <span class="i18n-zh">聯絡 LAIARC 工作室 →</span>
+      </a>
+    </section>
+  </main>
+
+  <footer>
+    © 2026 LAIARC Studio · <a href="https://www.laiarc.com/projects">www.laiarc.com/projects</a> · <a href="mailto:contact@laiarc.com">contact@laiarc.com</a>
+  </footer>
+
+  <script>
+    (function () {
+      var params = new URLSearchParams(window.location.search);
+      function applyLang(l) {
+        var isZh = l === 'zh';
+        document.body.classList.toggle('lang-zh', isZh);
+        document.documentElement.lang = isZh ? 'zh-CN' : 'en';
+        var enBtn = document.getElementById('lang-en');
+        var zhBtn = document.getElementById('lang-zh');
+        if (enBtn) enBtn.classList.toggle('active', !isZh);
+        if (zhBtn) zhBtn.classList.toggle('active', isZh);
+      }
+      window.setLang = applyLang;
+      if (params.get('lang') === 'zh') applyLang('zh');
+      if (params.get('embed') === '1') document.body.classList.add('embed-mode');
+    })();
+  </script>
+</body>
+</html>

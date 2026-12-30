@@ -8,6 +8,71 @@
   ],
   "projects": [
     {
+      "id": "north-miami-ixora-waterfront",
+      "featured": true,
+      "category": "residential",
+      "year": "2026",
+      "location": {
+        "en": "Keystone Point, North Miami, Florida, USA",
+        "zh": "美國佛羅里達州 · 北邁阿密 Keystone Point"
+      },
+      "title": {
+        "en": "2055 Ixora Rd — Modern Board-Formed Concrete Waterfront Residence",
+        "zh": "北邁阿密 2055 Ixora Rd — 清水混凝土熱帶海濱豪宅"
+      },
+      "subtitle": {
+        "en": "3-Story Cast-in-Place Concrete & Tropical Hardwood Canal Estate, Multi-Zone Waterfalls & Pools, East Vertical Louvers & Blue Hour 3D Visualization",
+        "zh": "三層粗獷垂直木紋模板清水模與熱帶硬木運河宅、四重瀑布水景與溢流 Spa、東立面垂直格柵及黃昏藍調 3D 寫實效果圖"
+      },
+      "summary": {
+        "en": "Photorealistic Blue Hour (Dusk) and Daylight exterior & interior architectural visualizations created strictly from full architectural CAD drawings (site plan, Level 01 floor plan, and four-sided elevations) for a three-story luxury canal-front residence in Keystone Point, North Miami, Florida. Features rough vertical board-formed cast-in-place concrete, rich tropical hardwood soffits & slatted garage/entry doors, continuous vertical privacy louvers along the side elevations, a 58'×21' open-concept Florida Room, backlit glass Wine Cellar & Bar, triple-height floating staircase glass atrium, indoor & front waterfall curtains, an overflowing 7'×13' waterfall Spa spilling into a 30'×15' pool, and a full-width wood boat dock seamlessly integrated into the authentic North Miami waterfront neighborhood.",
+        "zh": "嚴格依據美國佛羅里達州北邁阿密 Keystone Point 基地總圖、一層平面圖與四向立面圖打造的 3D 建築與室內寫實視覺化作品（含黃昏藍調 Dusk 與日間雙時段版本）。精細呈現現澆粗糙垂直木紋模板清水混凝土、熱帶硬木天花／車庫門與側立面連續垂直建築格柵、58'×21' 開放式佛羅里達廳、恆溫背光玻璃酒窖吧台、三層挑高懸浮實木梯中庭、前院與室內瀑布水幕、抬高式 7'×13' 溢流噴泉 Spa 與 30'×15' 泳池，並透過真實感環境融合呈現私人熱帶木碼頭與北邁阿密運河社區脈絡。"
+      },
+      "specs": [
+        { "label": { "en": "Level 01 Area", "zh": "一層空間規模" }, "value": { "en": "2,549 A/C + 421 Non-A/C SF", "zh": "2,549 空調 + 421 非空調 SF" } },
+        { "label": { "en": "Water Features", "zh": "多處水景配置" }, "value": { "en": "30'×15' Pool + 7'×13' Spa", "zh": "30'×15' 泳池 + 7'×13' 溢流 Spa" } },
+        { "label": { "en": "Signature Palette", "zh": "核心材質體系" }, "value": { "en": "Board-Formed Concrete + Teak", "zh": "垂直模板清水模 + 熱帶硬木格柵" } },
+        { "label": { "en": "Render Deliverables", "zh": "視覺化交付成果" }, "value": { "en": "4 Dusk + 4 Daylight (Ext/Int)", "zh": "4 黃昏藍調 + 4 日間（室內外）" } }
+      ],
+      "tags": {
+        "en": ["Board-Formed Concrete", "Tropical Hardwood & Louvers", "Blue Hour Dusk Lighting", "Multi-Zone Waterfalls", "Keystone Point Waterfront", "Photorealistic 3D Viz"],
+        "zh": ["粗糙垂直模板清水模", "熱帶木飾面與垂直格柵", "黃昏藍調建築燈光", "多處瀑布與溢流 Spa", "北邁阿密運河社區拼貼", "室內外 3D 寫實效果圖"]
+      },
+      "cover": "../assets/north-miami-ixora-waterfront/exterior-south-east-dusk.jpg",
+      "interactiveUrl": "../posts/north-miami-ixora-waterfront.html?lang=en",
+      "interactiveEmbedUrl": "../posts/north-miami-ixora-waterfront.html?lang=en&embed=1",
+      "ctaLabel": {
+        "en": "Open Full Dusk & Daylight Gallery ↗",
+        "zh": "開啟完整黃昏與日間 8 圖方案 ↗"
+      },
+      "gallery": [
+        {
+          "src": "../assets/north-miami-ixora-waterfront/exterior-south-east-dusk.jpg",
+          "label": { "en": "Exterior 01 (Dusk) — South-East 3/4 Street View & East Vertical Louvers", "zh": "室外 01（黃昏藍調）— 南向正立面東南 30° 透視與東立面格柵" }
+        },
+        {
+          "src": "../assets/north-miami-ixora-waterfront/exterior-north-waterfront-dusk.jpg",
+          "label": { "en": "Exterior 02 (Dusk) — North Canal Waterfront, Wood Dock & Waterfall Spa", "zh": "室外 02（黃昏藍調）— 北向運河碼頭、發光泳池與溢流 Spa 瀑布" }
+        },
+        {
+          "src": "../assets/north-miami-ixora-waterfront/interior-florida-room-dusk.jpg",
+          "label": { "en": "Interior 01 (Dusk) — 58'×21' Florida Room, Kitchen, Wine Cellar & Canal", "zh": "室內 01（黃昏藍調）— 開放佛羅里達廳、酒窖吧台與運河視野" }
+        },
+        {
+          "src": "../assets/north-miami-ixora-waterfront/interior-foyer-atrium-dusk.jpg",
+          "label": { "en": "Interior 02 (Dusk) — Grand Entry Foyer, Concrete Waterfall & Triple Atrium", "zh": "室內 02（黃昏藍調）— 入口玄關清水模瀑布牆與三層挑高中庭" }
+        },
+        {
+          "src": "../assets/north-miami-ixora-waterfront/exterior-south-front-daylight.jpg",
+          "label": { "en": "Exterior 01 (Daylight) — South Front Elevation & Entry Water Feature", "zh": "室外 01（日間對照）— 南向 Ixora Rd 街道正立面與前院水景" }
+        },
+        {
+          "src": "../assets/north-miami-ixora-waterfront/exterior-north-waterfront-daylight.jpg",
+          "label": { "en": "Exterior 02 (Daylight) — North Canal Waterfront & Keystone Point Context", "zh": "室外 02（日間對照）— 北向運河碼頭、泳池甲板與鄰宅社區環境" }
+        }
+      ]
+    },
+    {
       "id": "dublin-1930s-rear-extension",
       "featured": true,
       "category": "residential",
